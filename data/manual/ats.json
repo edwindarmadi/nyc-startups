@@ -48,5 +48,10 @@
  "codex": [
   "ashby",
   "codex"
+ ],
+ "extend-cards": null,
+ "tare": [
+  "lever",
+  "tare"
  ]
 }

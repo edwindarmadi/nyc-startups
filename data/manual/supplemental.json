@@ -1,1711 +1,1844 @@
 [
-  {
-    "id": "blocpower",
-    "name": "BlocPower",
-    "website": "https://www.blocpower.io",
-    "description": "Electrifies and decarbonizes buildings in low-income and underserved communities, with financing, BlocMaps software, and green-jobs training.",
-    "sectors": [
-      "Climate",
-      "Energy"
-    ],
-    "stage": "Series B",
-    "last_round": {
-      "amount": "$150M ($24M+ Series B equity + $130M debt)",
-      "date": "2023-03-01",
-      "url": "https://www.prnewswire.com/news-releases/blocpower-announces-150-million-financing-is-honored-by-vice-president-harris-unveils-corporate-rebrand-301758688.html"
-    },
-    "hq_hint": "Brooklyn, NY (CNBC, Mar 2023: 'Brooklyn-based climate tech company')",
-    "hq_hint_url": "https://www.cnbc.com/2023/03/02/microsoft-kimbal-musk-invest-in-climate-tech-company-blocpower.html",
-    "focus": [
-      "climate"
-    ],
-    "linkedin": "https://www.linkedin.com/company/blocpower"
-  },
-  {
-    "id": "dandelion-energy",
-    "name": "Dandelion Energy",
-    "website": "https://dandelionenergy.com",
-    "description": "Residential geothermal heating and cooling: drills ground loops and installs geothermal heat pumps for homes and builders.",
-    "sectors": [
-      "Climate",
-      "Energy"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$40M Series C",
-      "date": "2024-09-24",
-      "url": "https://dandelionenergy.com/dandelion-energy-closes-40m-series-c-funding-round-to-expand-geothermal-offerings-nationwide"
-    },
-    "focus": [
-      "climate"
-    ],
-    "linkedin": "https://www.linkedin.com/company/dandelion-geothermal"
-  },
-  {
-    "id": "voltpost",
-    "name": "Voltpost",
-    "website": "https://www.voltpost.com",
-    "description": "Retrofits existing lampposts into modular curbside EV charging stations, with an app for reservations and payment.",
-    "sectors": [
-      "Climate",
-      "Transportation"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$3.6M Seed",
-      "date": "2023-07-24",
-      "url": "https://techcrunch.com/2023/07/24/ev-charging-voltpost-3-6m-seed-round/"
-    },
-    "hq_hint": "New York City (TechCrunch: 'a New York City–based startup')",
-    "hq_hint_url": "https://techcrunch.com/2023/07/24/ev-charging-voltpost-3-6m-seed-round/",
-    "focus": [
-      "climate"
-    ],
-    "linkedin": "https://www.linkedin.com/company/voltpost"
-  },
-  {
-    "id": "itselectric",
-    "name": "itselectric",
-    "website": "https://itselectric.us",
-    "description": "Curbside Level-2 EV chargers that draw spare power from adjacent buildings, installed at no cost to cities or property owners.",
-    "sectors": [
-      "Climate",
-      "Transportation"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$6.5M Seed",
-      "date": "2024-07-16",
-      "url": "https://www.prnewswire.com/news-releases/itselectric-announces-6-5m-seed-to-accelerate-deployment-of-curbside-ev-charging-in-cities-across-the-us-302197767.html"
-    },
-    "hq_hint": "Brooklyn, NY (press release: 'a Brooklyn-based electric vehicle curbside charging company')",
-    "hq_hint_url": "https://www.prnewswire.com/news-releases/itselectric-announces-6-5m-seed-to-accelerate-deployment-of-curbside-ev-charging-in-cities-across-the-us-302197767.html",
-    "focus": [
-      "climate"
-    ],
-    "linkedin": "https://www.linkedin.com/company/itselectric"
-  },
-  {
-    "id": "sealed",
-    "name": "Sealed",
-    "website": "https://www.sealed.com",
-    "description": "Software (Sealed Pro) that helps contractors handle rebates for home electrification and weatherization projects.",
-    "sectors": [
-      "Climate",
-      "Energy"
-    ],
-    "stage": "Series B",
-    "last_round": {
-      "amount": "$30M Series B extension",
-      "date": "2024-03-14",
-      "url": "https://www.alleywatch.com/2024/03/sealed-residential-home-energy-electrification-weatherization-rebate-platform-contractors-lauren-salz/"
-    },
-    "hq_hint": "New York (AlleyWatch NYC funding coverage)",
-    "hq_hint_url": "https://www.alleywatch.com/2024/03/sealed-residential-home-energy-electrification-weatherization-rebate-platform-contractors-lauren-salz/",
-    "focus": [
-      "climate"
-    ],
-    "linkedin": "https://www.linkedin.com/company/sealed"
-  },
-  {
-    "id": "revel",
-    "name": "Revel",
-    "website": "https://gorevel.com",
-    "description": "Builds and operates public EV fast-charging hubs and an all-electric rideshare fleet in New York City.",
-    "sectors": [
-      "Climate",
-      "Transportation"
-    ],
-    "stage": "unknown",
-    "last_round": {
-      "amount": "Up to $60M debt (NY Green Bank)",
-      "date": "2025-02-10",
-      "url": "https://techcrunch.com/2025/02/10/revel-nabs-60m-in-new-york-state-funding-to-build-more-ev-chargers/"
-    },
-    "focus": [
-      "climate"
-    ],
-    "linkedin": "https://www.linkedin.com/company/reveltransit"
-  },
-  {
-    "id": "gotham-greens",
-    "name": "Gotham Greens",
-    "website": "https://www.gothamgreens.com",
-    "description": "Grows produce in climate-controlled urban greenhouses and sells salads, herbs and sauces to grocers nationwide.",
-    "sectors": [
-      "Climate",
-      "Food"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$310M Series E",
-      "date": "2022-09-12",
-      "url": "https://www.globenewswire.com/news-release/2022/09/12/2513846/0/en/Gotham-Greens-Raises-310-Million-in-Fresh-Funding-To-Accelerate-National-Greenhouse-Expansion.html"
-    },
-    "focus": [
-      "climate"
-    ],
-    "linkedin": "https://www.linkedin.com/company/gotham-greens-farms"
-  },
-  {
-    "id": "arbor",
-    "name": "Arbor",
-    "website": "https://www.joinarbor.com",
-    "description": "Helps households save on home energy by automatically finding and switching them to cheaper or cleaner electricity plans.",
-    "sectors": [
-      "Climate",
-      "Energy",
-      "Consumer"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$9M Seed",
-      "date": "2023-09-07",
-      "url": "https://www.axios.com/pro/climate-deals/2023/09/07/first-round-capital-backs-energy-startup-arbor-in-9m-round"
-    },
-    "focus": [
-      "climate",
-      "fair_finance"
-    ],
-    "linkedin": "https://www.linkedin.com/company/joinarbor"
-  },
-  {
-    "id": "ninedot-energy",
-    "name": "NineDot Energy",
-    "website": "https://nine.energy",
-    "description": "Develops and operates community-scale battery energy storage projects across New York City.",
-    "sectors": [
-      "Climate",
-      "Energy"
-    ],
-    "stage": "unknown",
-    "last_round": {
-      "amount": "$431M debt financing (Natixis)",
-      "date": "2026-02-09",
-      "url": "https://www.businesswire.com/news/home/20260209595778/en/NineDot-Energy-Completes-%24431-Million-Financing-With-Natixis-Corporate-Investment-Banking-For-28-Battery-Energy-Storage-Projects-In-New-York-City"
-    },
-    "focus": [
-      "climate"
-    ],
-    "linkedin": "https://www.linkedin.com/company/ninedotenergy"
-  },
-  {
-    "id": "cleancapital",
-    "name": "CleanCapital",
-    "website": "https://cleancapital.com",
-    "description": "Invests in, acquires and operates distributed solar and energy-storage projects.",
-    "sectors": [
-      "Climate",
-      "Energy",
-      "Fintech"
-    ],
-    "stage": "unknown",
-    "last_round": {
-      "amount": "$300M HoldCo debt facility (Infranity)",
-      "date": null,
-      "url": "https://cleancapital.com/resources/cleancapital-infranity-secure-300m-holdco-facility-to-accelerate-renewable-energy-growth/"
-    },
-    "focus": [
-      "climate"
-    ],
-    "linkedin": "https://www.linkedin.com/company/cleancapital"
-  },
-  {
-    "id": "esusu",
-    "name": "Esusu",
-    "website": "https://www.esusurent.com",
-    "description": "Reports on-time rent payments to credit bureaus so renters can build credit, plus rent-installment and rental-data tools.",
-    "sectors": [
-      "Fintech",
-      "Real Estate"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$50M Series C",
-      "date": "2025-12-11",
-      "url": "https://www.cnbc.com/2025/12/11/esusu-funding-renters-credit-scores.html"
-    },
-    "focus": [
-      "fair_finance"
-    ],
-    "linkedin": "https://www.linkedin.com/company/esusu"
-  },
-  {
-    "id": "propel",
-    "name": "Propel",
-    "website": "https://www.propel.app",
-    "description": "Free app for SNAP/EBT households to check benefit balances, track spending, find savings and manage money.",
-    "sectors": [
-      "Fintech",
-      "Consumer"
-    ],
-    "stage": "Series B",
-    "last_round": {
-      "amount": "$50M Series B",
-      "date": null,
-      "url": "https://medium.com/@JoinPropel/propel-raises-50m-series-b-to-help-americans-with-low-income-make-it-through-the-month-every-3b7ea2ad3d54"
-    },
-    "hq_hint": "Brooklyn, NY (Technical.ly: 'Brooklyn food stamp startup')",
-    "hq_hint_url": "https://technical.ly/uncategorized/brooklyn-food-stamp-startup-raises-4-million-andreessen-horowitz-kevin-durant/",
-    "focus": [
-      "fair_finance",
-      "civic"
-    ],
-    "linkedin": "https://www.linkedin.com/company/propel-inc"
-  },
-  {
-    "id": "stash",
-    "name": "Stash",
-    "website": "https://www.stash.com",
-    "description": "Subscription investing and banking app for everyday savers, with an AI 'Money Coach' for financial guidance.",
-    "sectors": [
-      "Fintech",
-      "Consumer"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$146M Series H",
-      "date": "2025-05-12",
-      "url": "https://www.prnewswire.com/news-releases/with-4-3b-under-management-stash-secures-146m-series-h-to-lead-the-next-era-of-ai-driven-financial-guidance-302451796.html"
-    },
-    "focus": [
-      "fair_finance",
-      "ai_everyday"
-    ],
-    "linkedin": "https://www.linkedin.com/company/stashinvest"
-  },
-  {
-    "id": "betterment",
-    "name": "Betterment",
-    "website": "https://www.betterment.com",
-    "description": "Automated investing, retirement and cash accounts with low fees for individuals and advisors.",
-    "sectors": [
-      "Fintech",
-      "Consumer"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$60M Series F (+$100M credit facility)",
-      "date": null,
-      "url": "https://www.prnewswire.com/news-releases/betterment-raises-160-million-in-growth-capital-301387762.html"
-    },
-    "focus": [
-      "fair_finance"
-    ],
-    "linkedin": "https://www.linkedin.com/company/betterment"
-  },
-  {
-    "id": "ellevest",
-    "name": "Ellevest",
-    "website": "https://www.ellevest.com",
-    "description": "Financial planning and wealth management built for women.",
-    "sectors": [
-      "Fintech",
-      "Consumer"
-    ],
-    "stage": "Series B",
-    "last_round": {
-      "amount": "$53M Series B",
-      "date": null,
-      "url": "https://www.prnewswire.com/news-releases/ellevest-raises-53m-in-series-b-funding-round-backed-by-a-powerful-roster-of-women-investors-301518563.html"
-    },
-    "focus": [
-      "fair_finance"
-    ],
-    "linkedin": "https://www.linkedin.com/company/ellevest"
-  },
-  {
-    "id": "landis",
-    "name": "Landis",
-    "website": "https://www.landis.com",
-    "description": "Rent-to-own platform: buys a home you choose, rents it to you while you build credit and savings, then sells it to you at a preset price.",
-    "sectors": [
-      "Fintech",
-      "Real Estate"
-    ],
-    "stage": "Series B",
-    "last_round": {
-      "amount": "$40M Series B",
-      "date": "2022-10-18",
-      "url": "https://techcrunch.com/2022/10/18/landis-grabs-40m-to-turn-renters-into-homeowners/"
-    },
-    "focus": [
-      "fair_finance"
-    ],
-    "linkedin": "https://www.linkedin.com/company/landishq"
-  },
-  {
-    "id": "brigit",
-    "name": "Brigit",
-    "website": "https://www.hellobrigit.com",
-    "description": "Financial-health app offering cash advances, credit building and budgeting tools; acquired by Upbound Group.",
-    "sectors": [
-      "Fintech",
-      "Consumer"
-    ],
-    "stage": "acquired",
-    "last_round": {
-      "amount": "Acquired by Upbound Group",
-      "date": "2025-01-31",
-      "url": "https://investor.upbound.com/news-releases/news-release-details/upbound-group-closes-acquisition-brigit-leading-financial-health"
-    },
-    "focus": [
-      "fair_finance"
-    ],
-    "linkedin": "https://www.linkedin.com/company/hellobrigit"
-  },
-  {
-    "id": "unite-us",
-    "name": "Unite Us",
-    "website": "https://uniteus.com",
-    "description": "Social care network that connects health systems, governments and community organizations to coordinate services like food and housing.",
-    "sectors": [
-      "Healthcare",
-      "GovTech"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$150M Series C",
-      "date": "2021-03-16",
-      "url": "https://uniteus.com/press/unite-us-announces-it-has-raised-150m-to-scale-nationwide-social-care-infrastructure/"
-    },
-    "focus": [
-      "civic"
-    ],
-    "linkedin": "https://www.linkedin.com/company/uniteus"
-  },
-  {
-    "id": "mark43",
-    "name": "Mark43",
-    "website": "https://mark43.com",
-    "description": "Cloud-native records management, dispatch and analytics software for police and public-safety agencies.",
-    "sectors": [
-      "GovTech"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$101M Series E",
-      "date": "2021-07-12",
-      "url": "https://mark43.com/press/mark43-announces-101m-in-series-e-funding-led-by-the-spruce-house-partnership-and-tiger-global-management/"
-    },
-    "focus": [
-      "civic"
-    ],
-    "linkedin": "https://www.linkedin.com/company/mark43"
-  },
-  {
-    "id": "citizen",
-    "name": "Citizen",
-    "website": "https://citizen.com",
-    "description": "Real-time neighborhood safety alerts app.",
-    "sectors": [
-      "Consumer",
-      "GovTech"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$31.9M Series C-II",
-      "date": "2025-01-06",
-      "url": "https://alleywatch.com/2025/01/the-alleywatch-startup-daily-funding-report-1-7-2025/"
-    },
-    "focus": [
-      "civic"
-    ],
-    "linkedin": "https://www.linkedin.com/company/citizen-app"
-  },
-  {
-    "id": "polimorphic",
-    "name": "Polimorphic",
-    "website": "https://www.polimorphic.com",
-    "description": "AI front desk, case management and CRM software that helps local governments serve residents online in 75+ languages.",
-    "sectors": [
-      "GovTech",
-      "AI"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$18.6M Series A",
-      "date": "2025-07-09",
-      "url": "https://www.businesswire.com/news/home/20250709269358/en/Polimorphic-Announces-%2418.6-Million-Series-A-Led-by-General-Catalyst-to-Drive-Government-Efficiency-with-AI"
-    },
-    "hq_hint": "New York (press release dateline and 'New York-based startup')",
-    "hq_hint_url": "https://www.polimorphic.com/articles/ai-startup-polimorphic-raises-18-6-million-led-by-general-catalyst",
-    "focus": [
-      "civic",
-      "ai_everyday"
-    ],
-    "linkedin": "https://www.linkedin.com/company/polimorphic"
-  },
-  {
-    "id": "via",
-    "name": "Via",
-    "website": "https://ridewithvia.com",
-    "description": "Software and operations for public transit agencies and cities: on-demand transit, paratransit, school transport and planning (owns Citymapper).",
-    "sectors": [
-      "GovTech",
-      "Transportation"
-    ],
-    "stage": "public",
-    "last_round": {
-      "amount": "$493M IPO (NYSE: VIA)",
-      "date": "2025-09-12",
-      "url": "https://www.reuters.com/technology/via-transportation-raises-493-million-us-ipo-valued-365-billion-2025-09-12/"
-    },
-    "focus": [
-      "civic",
-      "climate"
-    ],
-    "linkedin": "https://www.linkedin.com/company/ridewithvia"
-  },
-  {
-    "id": "prism-data",
-    "name": "Prism Data",
-    "website": "https://www.prismdata.com/",
-    "description": "Cash-flow underwriting and credit analytics: scores consumers and small businesses from bank-transaction data to expand fair access to credit.",
-    "sectors": [
-      "Fintech"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$20M Series A",
-      "date": "2026-10-19",
-      "url": "https://www.prismdata.com/blog/prism-data-raises-20-million-in-funding-amid-rapid-adoption-of-its-cash-flow-underwriting-technology/"
-    },
-    "hq_hint": "New York, NY (PitchBook: corporate office New York, NY 10003)",
-    "hq_hint_url": "https://pitchbook.com/profiles/company/489781-00",
-    "linkedin": "https://www.linkedin.com/company/prismdata",
-    "careers_url": "https://www.prismdata.com/careers/",
-    "focus": [
-      "fair_finance"
-    ]
-  },
-  {
-    "id": "novele",
-    "name": "Novele",
-    "website": "https://www.novele.com/",
-    "description": "AI energy management plus distributed battery storage that turns commercial buildings into grid assets.",
-    "sectors": [
-      "Climate"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$17M Series A",
-      "date": "2026-10-05",
-      "url": "https://www.esgtoday.com/novele-raises-17-million-to-turn-buildings-into-distributed-energy-assets/"
-    },
-    "hq_hint": "New York, NY (ESG Today: 'New York City-based Novele')",
-    "hq_hint_url": "https://www.esgtoday.com/novele-raises-17-million-to-turn-buildings-into-distributed-energy-assets/",
-    "linkedin": "https://www.linkedin.com/company/novele",
-    "careers_url": "https://www.novele.com/careers",
-    "focus": [
-      "climate"
-    ]
-  },
-  {
-    "id": "pathways",
-    "name": "Pathways",
-    "website": "https://pathwaysai.co/",
-    "description": "AI agents that turn manufacturers' operational data into verified Environmental Product Declarations to decarbonize building materials.",
-    "sectors": [
-      "Climate"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$6M Seed",
-      "date": "2026-10-15",
-      "url": "https://concreteproducts.com/index.php/2026/10/15/titan-group-heidelberg-materials-back-epd-tech-developer-pathways/"
-    },
-    "hq_hint": "New York, NY (press release: 'Pathways, a New York-based AI platform')",
-    "hq_hint_url": "https://pathwaysai.co/news/seed-announcement",
-    "linkedin": "https://www.linkedin.com/company/pathways-ai",
-    "careers_url": null,
-    "focus": [
-      "climate"
-    ]
-  },
-  {
-    "id": "govwell",
-    "name": "GovWell",
-    "website": "https://govwell.com/",
-    "description": "AI operating system for local government permitting, licensing, inspections and code enforcement.",
-    "sectors": [
-      "GovTech"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$25M Series A",
-      "date": "2026-05-14",
-      "url": "https://www.insightpartners.com/ideas/govwell-raises-25m-series-a-led-by-insight-partners-to-build-the-ai-operating-system-for-modern-government/"
-    },
-    "hq_hint": "New York, NY (Insight Partners release: 'GovWell is headquartered in New York City')",
-    "hq_hint_url": "https://www.insightpartners.com/ideas/govwell-raises-25m-series-a-led-by-insight-partners-to-build-the-ai-operating-system-for-modern-government/",
-    "linkedin": null,
-    "careers_url": "https://jobs.ashbyhq.com/GovWell",
-    "focus": [
-      "civic"
-    ]
-  },
-  {
-    "id": "govdash",
-    "name": "GovDash",
-    "website": "https://www.govdash.com/",
-    "description": "AI platform that helps companies find, win and manage government contracts.",
-    "sectors": [
-      "GovTech"
-    ],
-    "stage": "Series B",
-    "last_round": {
-      "amount": "$30M Series B",
-      "date": "2026-01-15",
-      "url": "https://www.axios.com/pro/fintech-deals/2026/01/15/govdash-30m-government-contracts"
-    },
-    "linkedin": "https://www.linkedin.com/company/govdash",
-    "careers_url": "https://jobs.ashbyhq.com/govdash",
-    "focus": [
-      "civic"
-    ]
-  },
-  {
-    "id": "snag",
-    "name": "snag",
-    "website": "https://snagsublets.com/",
-    "description": "Verified marketplace for rooms, sublets and lease takeovers with ID checks, escrowed rent and AI-generated listings, aimed at affordable flexible housing for young renters.",
-    "sectors": [
-      "PropTech"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$4M Seed",
-      "date": "2026-09-22",
-      "url": "https://www.alleywatch.com/2026/09/the-alleywatch-startup-daily-funding-report-9-22-2026/"
-    },
-    "hq_hint": "Brooklyn, NY (AlleyWatch: 'The Brooklyn-based marketplace')",
-    "hq_hint_url": "https://www.alleywatch.com/2026/10/snag-sublets-nyc-lease-takeover-marketplace-flexible-rentals-selin-sonmez/",
-    "linkedin": null,
-    "careers_url": null,
-    "focus": [
-      "ai_everyday"
-    ]
-  },
-  {
-    "id": "mural",
-    "name": "Mural",
-    "website": "https://www.muralpay.com",
-    "description": "Stablecoin-powered cross-border payments infrastructure and compliant system of record for moving money between the US and emerging markets.",
-    "sectors": [
-      "Fintech"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$15M Series A",
-      "date": "2026-10-23",
-      "url": "https://www.alleywatch.com/2026/10/mural-stablecoin-cross-border-payments-fintech-infrastructure-sinclair-toffa/"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; AlleyWatch: New York-based)",
-    "hq_hint_url": "https://www.alleywatch.com/2026/10/mural-stablecoin-cross-border-payments-fintech-infrastructure-sinclair-toffa/",
-    "linkedin": "https://www.linkedin.com/company/muralpay",
-    "careers_url": "https://jobs.ashbyhq.com/careers.mural",
-    "focus": [
-      "fair_finance"
-    ]
-  },
-  {
-    "id": "coral",
-    "name": "Coral",
-    "website": "https://www.startcoral.com",
-    "description": "Climate fintech that lets HVAC contractors confirm heat-pump rebate eligibility in seconds and give homeowners the rebate as an instant upfront discount, paying contractors within 24 hours.",
-    "sectors": [
-      "Climate",
-      "Fintech"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$7.5M Seed",
-      "date": "2026-03-06",
-      "url": "https://www.startcoral.com/blog/coral-seed-funding-announcement"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York, NY)",
-    "hq_hint_url": "https://www.linkedin.com/company/startcoral",
-    "linkedin": "https://www.linkedin.com/company/startcoral",
-    "careers_url": null,
-    "focus": [
-      "climate",
-      "fair_finance"
-    ]
-  },
-  {
-    "id": "pythag-tech",
-    "name": "Pythag Tech",
-    "website": "https://www.pythagtech.com",
-    "description": "Data and machine-learning platform that designs optimized, scalable production processes for cultivated meat, licensed to large food companies.",
-    "sectors": [
-      "Climate",
-      "AI",
-      "FoodTech"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$4.25M Seed",
-      "date": "2026-10-22",
-      "url": "https://www.finsmes.com/2026/10/pythag-tech-raises-4-25m-in-seed-funding.html"
-    },
-    "hq_hint": "New York, NY (FinSMEs: 'NYC-based Pythag Tech')",
-    "hq_hint_url": "https://www.finsmes.com/2026/10/pythag-tech-raises-4-25m-in-seed-funding.html",
-    "linkedin": "https://www.linkedin.com/company/pythag-tech",
-    "careers_url": null,
-    "focus": [
-      "climate"
-    ]
-  },
-  {
-    "id": "qualitate",
-    "name": "Qualitate",
-    "website": "https://www.qualitate.io",
-    "description": "AI-native primary-intelligence platform that autonomously runs long-form expert interviews and turns them into structured, queryable evidence for investors and businesses.",
-    "sectors": [
-      "AI",
-      "Fintech"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$25M Series A",
-      "date": "2026-10-20",
-      "url": "https://www.qualitate.io/news/qualitate-announces-25m-series-a"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York, NY; NYBJ: Financial District)",
-    "hq_hint_url": "https://www.bizjournals.com/newyork/news/2026/10/22/qualitate-raises-25m.html",
-    "linkedin": "https://www.linkedin.com/company/qualitate-io",
-    "careers_url": "https://jobs.ashbyhq.com/qualitate",
-    "focus": []
-  },
-  {
-    "id": "predicate",
-    "name": "Predicate",
-    "website": "https://predicate.io",
-    "description": "Onchain compliance platform that embeds policy controls into digital assets to block sanctioned and high-risk activity.",
-    "sectors": [
-      "Fintech",
-      "Crypto",
-      "Compliance"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$8M Series A",
-      "date": "2026-10-28",
-      "url": "https://www.alleywatch.com/2026/10/the-new-york-startup-daily-funding-report-10-28-2026/"
-    },
-    "linkedin": "https://www.linkedin.com/company/aethosnetwork",
-    "careers_url": "https://jobs.predicate.io/",
-    "focus": []
-  },
-  {
-    "id": "overwatch-data",
-    "name": "Overwatch Data",
-    "website": "https://www.overwatchdata.ai",
-    "description": "AI-native threat intelligence and risk operations: AI agents surface cybercrime and fraud signals for security, fraud and risk teams.",
-    "sectors": [
-      "Cybersecurity",
-      "Fraud",
-      "AI"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$15M Series A",
-      "date": "2026-10-26",
-      "url": "https://fortune.com/2026/10/26/ai-giving-cybercrime-makeover-startup-raised-15-million-to-fight-back-overwatch/"
-    },
-    "hq_hint": "Brooklyn, NY (Fortune: 'the New York-based company'; SEC Form D address 123 7th Ave, Brooklyn)",
-    "hq_hint_url": "https://fortune.com/2026/10/26/ai-giving-cybercrime-makeover-startup-raised-15-million-to-fight-back-overwatch/",
-    "linkedin": "https://www.linkedin.com/company/overwatchdata",
-    "careers_url": "https://job-boards.greenhouse.io/overwatch",
-    "focus": []
-  },
-  {
-    "id": "hyphenate",
-    "name": "Hyphenate",
-    "website": "https://hyphenate.ai",
-    "description": "Autonomous finance platform whose AI agents run order-to-cash, treasury, reconciliation and accounting workflows for the office of the CFO.",
-    "sectors": [
-      "Fintech",
-      "AI"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$45M Series A",
-      "date": "2026-10-27",
-      "url": "https://hyphenate.ai/press/hyphenate-series-a-fundraise"
-    },
-    "hq_hint": "New York, NY (press release dateline 'New York City, NY'; AlleyWatch NYC funding report)",
-    "hq_hint_url": "https://www.alleywatch.com/2026/10/the-new-york-startup-daily-funding-report-10-28-2026/",
-    "careers_url": "https://jobs.ashbyhq.com/hyphenate",
-    "focus": []
-  },
-  {
-    "id": "ultra-robotics",
-    "name": "Ultra",
-    "website": "https://ultra.tech",
-    "description": "Industrial AI robots for e-commerce warehouses, starting with order packing; leased robots-as-a-service.",
-    "sectors": [
-      "Robotics",
-      "AI",
-      "Logistics"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$50M Series A",
-      "date": "2026-10-27",
-      "url": "https://www.alleywatch.com/2026/10/ultra-robotics-warehouse-robots-as-a-service-order-packing-logistics-ecommerce-fufillment-automation-jon-miller-schwartz/"
-    },
-    "hq_hint": "Brooklyn, NY (AlleyWatch: 'currently based at Industry City in Brooklyn's Sunset Park')",
-    "hq_hint_url": "https://www.alleywatch.com/2026/10/ultra-robotics-warehouse-robots-as-a-service-order-packing-logistics-ecommerce-fufillment-automation-jon-miller-schwartz/",
-    "linkedin": "https://www.linkedin.com/company/ultraroboticsco",
-    "careers_url": "https://jobs.gem.com/ultra",
-    "focus": []
-  },
-  {
-    "id": "carbonai",
-    "name": "CarbonAI",
-    "website": "https://carboncre.ai",
-    "description": "AI agents for commercial real estate lenders: underwriting, due diligence, investment memos and post-close loan surveillance with an audit trail to source documents.",
-    "sectors": [
-      "Fintech",
-      "Real Estate",
-      "AI"
-    ],
-    "stage": "unknown",
-    "last_round": {
-      "amount": "$12M (total funding; round type not disclosed)",
-      "date": "2026-10-15",
-      "url": "https://finance.yahoo.com/real-estate/articles/carbonai-raises-12m-bring-ai-130000246.html"
-    },
-    "linkedin": "https://www.linkedin.com/company/carboncre",
-    "careers_url": null,
-    "focus": []
-  },
-  {
-    "id": "mostest",
-    "name": "Mostest",
-    "website": "https://www.joinmostest.com",
-    "description": "AI-powered event booking platform connecting planners with hotels, restaurants and venues, plus concierge event planning.",
-    "sectors": [
-      "Consumer",
-      "Hospitality",
-      "AI"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$4M Seed",
-      "date": "2026-10-27",
-      "url": "https://www.einpresswire.com/article/952431264/capital-q-ventures-portfolio-company-mostest-raises-oversubscribed-4m-seed-round-to-accelerate-ai-driven-event-booking"
-    },
-    "linkedin": "https://www.linkedin.com/company/joinmostest",
-    "careers_url": null,
-    "focus": []
-  },
-  {
-    "id": "crew-carbon",
-    "name": "CREW Carbon",
-    "website": "https://crewcarbon.com",
-    "description": "Helps wastewater utilities improve treatment performance and cut costs while permanently removing CO2 in the same process.",
-    "sectors": [
-      "Climate",
-      "Water",
-      "Carbon removal"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$25M Series A ($19M equity + $6M non-dilutive)",
-      "date": "2026-05-15",
-      "url": "https://apventures.com/news/ap-ventures-invests-in-wastewater-driven-carbon-removal-company-crew-carbon"
-    },
-    "hq_hint": "Brooklyn, NY (AP Ventures release: 'BROOKLYN, NY — CREW Carbon', 'New York-based CREW Carbon')",
-    "hq_hint_url": "https://apventures.com/news/ap-ventures-invests-in-wastewater-driven-carbon-removal-company-crew-carbon",
-    "linkedin": "https://www.linkedin.com/company/crew-carbon",
-    "careers_url": "https://jobs.ashbyhq.com/crewcarbon",
-    "focus": [
-      "climate"
-    ]
-  },
-  {
-    "id": "shadow-power",
-    "name": "Shadow Power",
-    "website": "https://www.shadowpower.com",
-    "description": "Deploys, owns and manages customer-sited batteries at no up-front cost and aggregates them into utility-grade virtual power plants.",
-    "sectors": [
-      "Climate",
-      "Energy"
-    ],
-    "stage": "unknown",
-    "last_round": {
-      "amount": "unknown",
-      "date": null,
-      "url": null
-    },
-    "linkedin": "https://www.linkedin.com/company/shadow-power-inc",
-    "careers_url": null,
-    "focus": [
-      "climate"
-    ]
-  },
-  {
-    "id": "beyond-reach-labs",
-    "name": "Beyond Reach Labs",
-    "website": "https://www.beyondreachlabs.com",
-    "description": "Builds Flarewing, a deployable solar array for satellites and orbital data centers, manufactured at Industry City in Brooklyn.",
-    "sectors": [
-      "Aerospace",
-      "Energy",
-      "Hardware"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$10M Seed",
-      "date": "2026-10-06",
-      "url": "https://www.alleywatch.com/2026/10/beyond-reach-labs-space-solar-power-deployable-solar-arrays-orbital-data-centers-flarewing-mitchell-fogelson/"
-    },
-    "linkedin": "https://www.linkedin.com/company/beyond-reach-labs-inc",
-    "careers_url": "https://jobs.ashbyhq.com/beyondreachlabs",
-    "focus": []
-  },
-  {
-    "id": "iridium-credit",
-    "name": "Iridium Credit",
-    "website": "https://www.iridiumcredit.com",
-    "description": "Verification infrastructure for invoice finance: agents check every funded invoice against source documents, confirm with the debtor and follow it through collections to catch fraud.",
-    "sectors": [
-      "Fintech",
-      "Fraud",
-      "AI"
-    ],
-    "stage": "unknown",
-    "last_round": {
-      "amount": "$3M (round type not disclosed)",
-      "date": "2026-10-07",
-      "url": "https://www.iridiumcredit.com/newsroom/iridium-credit-raises-3m/"
-    },
-    "linkedin": "https://www.linkedin.com/company/iridiumcredit",
-    "careers_url": "https://www.iridiumcredit.com/careers/",
-    "focus": []
-  },
-  {
-    "id": "dalet-labs",
-    "name": "Dalet Labs",
-    "website": "https://daletlabs.com",
-    "description": "Makes Scene, an iPhone shopping app with a personalized feed of AI-generated images that link to real products from fashion, home and sports brands.",
-    "sectors": [
-      "Consumer",
-      "AI",
-      "E-commerce"
-    ],
-    "stage": "pre-seed",
-    "last_round": {
-      "amount": "$7M Pre-seed",
-      "date": null,
-      "url": "https://www.businessinsider.com/dalet-labs-raises-preseed-millions-shopping-app-scene-pitch-deck-2026-10"
-    },
-    "hq_hint": "New York, NY (Business Insider: 'The New York-based startup')",
-    "hq_hint_url": "https://www.businessinsider.com/dalet-labs-raises-preseed-millions-shopping-app-scene-pitch-deck-2026-10",
-    "careers_url": null,
-    "focus": [
-      "ai_everyday"
-    ]
-  },
-  {
-    "id": "ontra-mobility",
-    "name": "Ontra Mobility",
-    "website": "https://www.ontramobility.com",
-    "description": "AI transit planning: helps cities and transit agencies raise ridership with data-driven route/schedule planning and real-time optimization (piloted with MTA LIRR and NYC Transit).",
-    "sectors": [
-      "Govtech",
-      "Transportation",
-      "AI"
-    ],
-    "stage": "unknown",
-    "last_round": {
-      "amount": "unknown",
-      "date": null,
-      "url": null
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; Y Combinator profile: New York City)",
-    "hq_hint_url": "https://www.ycombinator.com/companies/ontra-mobility",
-    "linkedin": "https://www.linkedin.com/company/ontra-mobility",
-    "careers_url": null,
-    "focus": [
-      "civic",
-      "climate"
-    ]
-  },
-  {
-    "id": "kalshi",
-    "name": "Kalshi",
-    "website": "https://kalshi.com",
-    "description": "CFTC-regulated exchange where people trade on the outcomes of real-world events (prediction markets).",
-    "sectors": [
-      "Fintech",
-      "Prediction markets"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$1B Series G",
-      "date": "2026-10-29",
-      "url": "https://www.alleywatch.com/2026/10/the-new-york-startup-daily-funding-report-10-29-2026/"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; Tech Startups: 'New York-based Kalshi')",
-    "hq_hint_url": "https://techstartups.com/2026/10/30/startup-funding-news-today-october-30-2026-kalshi-cohere-bites-dulo-opentrons-firehawk-defense-more/",
-    "linkedin": "https://www.linkedin.com/company/kalshi",
-    "careers_url": "https://jobs.ashbyhq.com/kalshi",
-    "focus": []
-  },
-  {
-    "id": "opentrons",
-    "name": "Opentrons",
-    "website": "https://opentrons.com",
-    "description": "Open, affordable lab-automation robots and software for life-science labs, now aimed at standardizing AI-driven experiments.",
-    "sectors": [
-      "Biotech",
-      "Robotics",
-      "AI"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$40M Series E",
-      "date": "2026-10-29",
-      "url": "https://www.businesswire.com/news/home/20261029104545/en/Opentrons-Announces-%2440M-Series-E-Round-to-Standardize-AI-Driven-Science-on-Its-Robots"
-    },
-    "hq_hint": "Long Island City, Queens, NY (press release dateline 'LONG ISLAND CITY, N.Y.'; AlleyWatch: 'Long Island City-based Opentrons')",
-    "hq_hint_url": "https://opentrons.com/archives/news/opentrons-announces-40m-series-e-round-to-standardize-ai-driven-science-on-its-robots",
-    "linkedin": "https://www.linkedin.com/company/opentrons-labworks-inc",
-    "careers_url": "https://opentrons.com/about/jobs/",
-    "focus": []
-  },
-  {
-    "id": "sharewillow",
-    "name": "ShareWillow",
-    "website": "https://www.sharewillow.com",
-    "description": "Performance-pay platform for HVAC, plumbing and other home-service businesses: AI agents calculate technician payouts and techs see what each job paid them in real time.",
-    "sectors": [
-      "Fintech",
-      "HR / Payroll",
-      "AI"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$8.5M Seed",
-      "date": "2026-10-29",
-      "url": "https://www.alleywatch.com/2026/10/sharewillow-home-field-service-technicians-performance-pay-platform-ai-agents-skilled-trades-ryan-shank/"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; SEC Form D: ShareWillow Compensation Inc., New York, NY)",
-    "hq_hint_url": "https://www.alleywatch.com/2026/10/the-new-york-startup-daily-funding-report-10-29-2026/",
-    "linkedin": "https://www.linkedin.com/company/sharewillow",
-    "careers_url": null,
-    "focus": []
-  },
-  {
-    "id": "vycarb",
-    "name": "Vycarb",
-    "website": "https://vycarb.com",
-    "description": "Measurable carbon capture and storage using water: converts industrial CO2 into stable bicarbonate, with real-time carbon sensing (pilot on the East River at Brooklyn Navy Yard).",
-    "sectors": [
-      "Climate",
-      "Carbon removal"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$5M Seed",
-      "date": "2025-10-06",
-      "url": "https://techfundingnews.com/vycarb-raises-5m-scale-sensor-driven-carbon-storage/"
-    },
-    "hq_hint": "Brooklyn, NY (LinkedIn HQ: Brooklyn; TFN: 'Vycarb, a Brooklyn-based climate tech startup')",
-    "hq_hint_url": "https://techfundingnews.com/vycarb-raises-5m-scale-sensor-driven-carbon-storage/",
-    "linkedin": "https://www.linkedin.com/company/vycarb",
-    "careers_url": null,
-    "focus": [
-      "climate"
-    ]
-  },
-  {
-    "id": "kashable",
-    "name": "Kashable",
-    "website": "https://kashable.com",
-    "description": "Employer-sponsored low-cost loans repaid through payroll, plus credit monitoring and coaching, as an alternative to payday loans and high-interest cards.",
-    "sectors": [
-      "Fintech",
-      "Lending",
-      "Financial wellness"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$60M Series C",
-      "date": "2026-04-27",
-      "url": "https://news.crunchbase.com/fintech/kashable-secures-60m-seriesc-goldman-sachs/"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; Crunchbase News: 'New York-based Kashable')",
-    "hq_hint_url": "https://news.crunchbase.com/fintech/kashable-secures-60m-seriesc-goldman-sachs/",
-    "linkedin": "https://www.linkedin.com/company/kashable",
-    "careers_url": "https://kashable.com/careers",
-    "focus": [
-      "fair_finance"
-    ]
-  },
-  {
-    "id": "confido-health",
-    "name": "Confido Health",
-    "website": "https://www.confido.health",
-    "description": "CareOS: AI agents that handle outpatient practices' scheduling, insurance verification, prior auth, refills and patient balances across phone, text, email and fax.",
-    "sectors": [
-      "Healthcare",
-      "AI"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$12.5M Series A extension (Series A total $22.5M)",
-      "date": "2026-10-28",
-      "url": "https://www.alleywatch.com/2026/10/confido-health-agentic-ai-healthcare-operations-patient-access-automation-revenue-cycle-careos-chetan-reddy/"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; covered by AlleyWatch as a NYC startup)",
-    "hq_hint_url": "https://www.alleywatch.com/2026/10/confido-health-agentic-ai-healthcare-operations-patient-access-automation-revenue-cycle-careos-chetan-reddy/",
-    "linkedin": "https://www.linkedin.com/company/confido-health",
-    "careers_url": "https://www.confido.health/careers",
-    "focus": []
-  },
-  {
-    "id": "traversal",
-    "name": "Traversal",
-    "website": "https://www.traversal.com",
-    "description": "AI SRE platform that diagnoses and remediates production incidents for enterprise engineering teams.",
-    "sectors": [
-      "AI",
-      "Developer Tools",
-      "Enterprise"
-    ],
-    "stage": "Series B",
-    "last_round": {
-      "amount": "$120M Series B",
-      "date": "2026-11-03",
-      "url": "https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; office at 151 West 26th Street; AlleyWatch NYC funding report)",
-    "hq_hint_url": "https://www.alleywatch.com/2026/11/the-alleywatch-startup-daily-funding-report-11-4-2026/",
-    "linkedin": "https://www.linkedin.com/company/traversal-ai",
-    "careers_url": "https://www.traversal.com/careers",
-    "focus": []
-  },
-  {
-    "id": "clark",
-    "name": "Clark",
-    "website": "https://getclark.com",
-    "description": "AI platform for CPA firms: autonomous AI employees (Clerks) that perform audit fieldwork, testing and workpapers.",
-    "sectors": [
-      "AI",
-      "Fintech",
-      "Enterprise"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$11M Seed",
-      "date": "2026-11-02",
-      "url": "https://www.prnewswire.com/news-releases/clark-launches-autonomous-ai-employees-for-audit-and-raises-11m-seed-round-bringing-total-funding-to-16m-302925250.html"
-    },
-    "hq_hint": "New York, NY (PR Newswire: 'headquartered in New York'; LinkedIn HQ: New York; 447 Broadway)",
-    "hq_hint_url": "https://www.prnewswire.com/news-releases/clark-launches-autonomous-ai-employees-for-audit-and-raises-11m-seed-round-bringing-total-funding-to-16m-302925250.html",
-    "linkedin": "https://www.linkedin.com/company/clark-accounting",
-    "careers_url": "https://getclark.com/careers",
-    "focus": []
-  },
-  {
-    "id": "logos",
-    "name": "Logos",
-    "website": "https://www.logosfi.com",
-    "description": "Evidence layer for financial institutions to verify and accept tokenized assets and stablecoins against their own policies.",
-    "sectors": [
-      "Fintech",
-      "Blockchain"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$3.4M Seed",
-      "date": "2026-11-02",
-      "url": "https://www.alleywatch.com/2026/11/the-alleywatch-startup-daily-funding-report-11-2-2026/"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; principal office 12 E 49th St per company Terms; Form D New York)",
-    "hq_hint_url": "https://www.fintechfutures.com/fintech-start-ups/ex-swift-cio-launches-digital-asset-evidence-layer-logos",
-    "linkedin": "https://www.linkedin.com/company/logosfi",
-    "careers_url": null,
-    "focus": [
-      "fair_finance"
-    ]
-  },
-  {
-    "id": "summer",
-    "name": "Summer",
-    "website": "https://www.meetsummer.com",
-    "description": "Workplace benefits platform that helps employers offer student loan repayment assistance and education benefits.",
-    "sectors": [
-      "Fintech",
-      "HR Tech"
-    ],
-    "stage": "unknown",
-    "last_round": {
-      "amount": "$1.6M",
-      "date": "2026-11-02",
-      "url": "https://www.alleywatch.com/2026/11/the-alleywatch-startup-daily-funding-report-11-2-2026/"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; careers page lists 199 Water Street 34th Floor)",
-    "hq_hint_url": "https://www.meetsummer.com/careers",
-    "linkedin": "https://www.linkedin.com/company/savewithsummer",
-    "careers_url": "https://www.meetsummer.com/careers",
-    "focus": [
-      "fair_finance"
-    ]
-  },
-  {
-    "id": "ramp",
-    "name": "Ramp",
-    "website": "https://ramp.com",
-    "description": "Finance operations platform: corporate cards, expense management, bill pay and AI spend tools that help businesses save time and money.",
-    "sectors": [
-      "Fintech",
-      "Enterprise"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$1.85B Series G",
-      "date": "2026-10-15",
-      "url": "https://ramp.com/blog/ramp-at-60-billion"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; 28 West 23rd Street per company blog)",
-    "hq_hint_url": "https://ramp.com/blog/ramp-at-60-billion",
-    "linkedin": "https://www.linkedin.com/company/ramp",
-    "careers_url": "https://ramp.com/careers",
-    "focus": [
-      "fair_finance"
-    ]
-  },
-  {
-    "id": "capitolis",
-    "name": "Capitolis",
-    "website": "https://capitolis.com",
-    "description": "Capital markets fintech for banks and institutions: capital marketplace and portfolio optimization; acquiring eSecLending.",
-    "sectors": [
-      "Fintech",
-      "Capital Markets"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$120M Series E",
-      "date": "2026-10-06",
-      "url": "https://capitolis.com/capitolis-announces-220-million-in-financing-including-120-million-series-e-at-1-9-billion-valuation-from-bank-of-america-barclays-bnp-paribas-citi-j-p-morgan-nomura-state-street-ubs-tra/"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; 11 West 42nd Street per company contact)",
-    "hq_hint_url": "https://capitolis.com/capitolis-announces-220-million-in-financing-including-120-million-series-e-at-1-9-billion-valuation-from-bank-of-america-barclays-bnp-paribas-citi-j-p-morgan-nomura-state-street-ubs-tra/",
-    "linkedin": "https://www.linkedin.com/company/capitolis.com",
-    "careers_url": "https://capitolis.com/careers/",
-    "focus": [
-      "fair_finance"
-    ]
-  },
-  {
-    "id": "minerva",
-    "name": "Minerva",
-    "website": "https://www.minerva.io",
-    "description": "AI platform for consumer marketing: agentic data engineering and campaign tools that unlock first-party customer data.",
-    "sectors": [
-      "AI",
-      "Marketing"
-    ],
-    "stage": "unknown",
-    "last_round": {
-      "amount": "$20M",
-      "date": "2026-06-09",
-      "url": "https://www.minerva.io/blog/introducing-minerva"
-    },
-    "hq_hint": "Brooklyn, NY (LinkedIn HQ: Brooklyn; Form D lists Brooklyn, NY)",
-    "hq_hint_url": "https://www.minerva.io/blog/introducing-minerva",
-    "linkedin": "https://www.linkedin.com/company/tryminerva",
-    "careers_url": "https://www.minerva.io/company#careers",
-    "focus": [
-      "ai_everyday"
-    ]
-  },
-  {
-    "id": "kalepa",
-    "name": "Kalepa",
-    "website": "https://www.kalepa.com",
-    "description": "AI platform that automates underwriting, pricing and portfolio management for commercial insurers.",
-    "sectors": [
-      "AI",
-      "Insurtech"
-    ],
-    "stage": "Series B",
-    "last_round": {
-      "amount": "$75M Series B",
-      "date": "2026-11-05",
-      "url": "https://alleywatch.com/2026/11/the-new-york-startup-daily-funding-report-11-5-2026/"
-    },
-    "hq_hint": "New York (AlleyWatch: 'New York-based Kalepa')",
-    "hq_hint_url": "https://alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/",
-    "linkedin": "https://www.linkedin.com/company/kalepa",
-    "careers_url": null,
-    "focus": []
-  },
-  {
-    "id": "cowboy",
-    "name": "Cowboy",
-    "website": "https://cowboy.inc",
-    "description": "App store for developers to build, deploy and monetize AI agents.",
-    "sectors": [
-      "AI"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$5M Seed",
-      "date": "2026-11-04",
-      "url": "https://www.businesswire.com/news/home/20261104730692/en/Cowboy-Raises-%245-Million-in-Seed-Funding-to-Help-Developers-Own-Control-and-Monetize-AI"
-    },
-    "hq_hint": "New York (Business Wire dateline NEW YORK; Dealroom: 'a New York startup')",
-    "hq_hint_url": "https://www.businesswire.com/news/home/20261104730692/en/Cowboy-Raises-%245-Million-in-Seed-Funding-to-Help-Developers-Own-Control-and-Monetize-AI",
-    "linkedin": null,
-    "careers_url": null,
-    "focus": []
-  },
-  {
-    "id": "numica",
-    "name": "Numica",
-    "website": "https://www.numica.com",
-    "description": "Accounting and tax services for companies and individuals.",
-    "sectors": [
-      "Fintech"
-    ],
-    "stage": "unknown",
-    "last_round": {
-      "amount": "$21M",
-      "date": "2026-11-07",
-      "url": "https://alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/"
-    },
-    "hq_hint": "New York (AlleyWatch: 'New York-based Numica')",
-    "hq_hint_url": "https://alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/",
-    "linkedin": "https://www.linkedin.com/company/numica",
-    "careers_url": null,
-    "focus": []
-  },
-  {
-    "id": "sentra",
-    "name": "Sentra",
-    "website": "https://www.sentra.io",
-    "description": "Data security platform that discovers, classifies and protects sensitive enterprise data.",
-    "sectors": [
-      "Security",
-      "AI"
-    ],
-    "stage": "unknown",
-    "last_round": {
-      "amount": "$150M",
-      "date": "2026-11-07",
-      "url": "https://alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/"
-    },
-    "hq_hint": "New York (AlleyWatch: 'New York-based Sentra')",
-    "hq_hint_url": "https://alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/",
-    "linkedin": null,
-    "careers_url": null,
-    "focus": []
-  },
-  {
-    "id": "earthmera",
-    "name": "EarthMera",
-    "website": "https://www.earthmera.com/en/",
-    "description": "Sustainability app where AI verifies everyday eco-actions, quantifies the CO2 saved and turns it into rewards and reportable impact data for brands and events.",
-    "sectors": [
-      "Climate",
-      "AI",
-      "Consumer"
-    ],
-    "stage": "pre-seed",
-    "last_round": {
-      "amount": "$1M Pre-seed",
-      "date": "2026-11-12",
-      "url": "https://www.trysignalbase.com/news/funding/earthmera-raises-1m-pre-seed-funding"
-    },
-    "hq_hint": "Brooklyn, NY (LinkedIn HQ: Brooklyn, New York)",
-    "hq_hint_url": "https://www.linkedin.com/company/earthmera",
-    "linkedin": "https://www.linkedin.com/company/earthmera",
-    "careers_url": null,
-    "focus": [
-      "climate",
-      "ai_everyday"
-    ]
-  },
-  {
-    "id": "ridero",
-    "name": "Ridero",
-    "website": "https://ridero.ai",
-    "description": "AI-powered auto-finance infrastructure that lets lenders and dealers offer leasing and balloon financing as more affordable alternatives to conventional car loans.",
-    "sectors": [
-      "Fintech",
-      "AI"
-    ],
-    "stage": "pre-seed",
-    "last_round": {
-      "amount": "$2.7M Pre-seed",
-      "date": "2026-11-09",
-      "url": "https://www.prnewswire.com/news-releases/ridero-raises-2-7-million-to-tackle-vehicle-affordability-through-ai-powered-financial-infrastructure-302933733.html"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; PR Newswire dateline NEW YORK)",
-    "hq_hint_url": "https://www.linkedin.com/company/rideroai",
-    "linkedin": "https://www.linkedin.com/company/rideroai",
-    "careers_url": null,
-    "focus": [
-      "fair_finance"
-    ]
-  },
-  {
-    "id": "nidus",
-    "name": "Nidus",
-    "website": "https://nidus.tech",
-    "description": "Robotics company deploying embodied-AI models on industrial robots inside US defense factories, starting with wire-harness automation.",
-    "sectors": [
-      "Robotics",
-      "AI",
-      "Defense"
-    ],
-    "stage": "unknown",
-    "last_round": {
-      "amount": "$30M",
-      "date": "2026-11-10",
-      "url": "https://www.prnewswire.com/news-releases/nidus-raises-30m-to-deploy-embodied-intelligence-in-americas-defense-factories-302934756.html"
-    },
-    "hq_hint": "New York, NY (Upstarts: 'hire aggressively at its New York HQ', Flatiron office)",
-    "hq_hint_url": "https://www.upstartsmedia.com/p/nidus-ai-robotics-raises-30m",
-    "linkedin": null,
-    "careers_url": "https://nidus.tech/careers",
-    "focus": []
-  },
-  {
-    "id": "toutix",
-    "name": "Toutix",
-    "website": "https://www.toutix.com",
-    "description": "Fan intelligence platform that sits on top of existing ticketing systems so sports teams, leagues and festivals own a unified profile of each fan.",
-    "sectors": [
-      "Sports",
-      "Data",
-      "AI"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$3M Seed",
-      "date": "2026-11-10",
-      "url": "https://alleywatch.com/2026/11/toutix-fan-intelligence-platform-sports-fan-data-analytics-live-event-ticketing-dillane-wehbe/"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York)",
-    "hq_hint_url": "https://www.linkedin.com/company/toutix",
-    "linkedin": "https://www.linkedin.com/company/toutix",
-    "careers_url": "https://www.toutix.com/careers",
-    "focus": []
-  },
-  {
-    "id": "marble-group",
-    "name": "Marble",
-    "website": "https://marblegroup.xyz",
-    "description": "Capital markets firm building an institutional trading platform for frontier markets (digital assets, prediction markets, compute) and private credit for GPU operators.",
-    "sectors": [
-      "Fintech",
-      "Crypto",
-      "AI"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$11M Seed",
-      "date": "2026-11-10",
-      "url": "https://www.prnewswire.com/news-releases/marble-launches-with-11m-seed-led-by-polychain-capital-to-build-institutional-frontier-markets-trading-and-ai-infrastructure-finance-302934821.html"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; SEC Form D business address New York, NY)",
-    "hq_hint_url": "https://www.linkedin.com/company/marblegroupxyz",
-    "linkedin": "https://www.linkedin.com/company/marblegroupxyz",
-    "careers_url": null,
-    "focus": []
-  },
-  {
-    "id": "hatz-ai",
-    "name": "Hatz AI",
-    "website": "https://www.hatz.ai",
-    "description": "AI operating system for small and medium-sized businesses, delivered through managed service providers (multi-tenant AI governance, custom workflows, model routing).",
-    "sectors": [
-      "AI",
-      "B2B Software"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$24M Series A",
-      "date": "2026-11-12",
-      "url": "https://www.prnewswire.com/news-releases/hatz-ai-raises-24m-series-a-to-solidify-position-as-the-ai-platform-for-managed-service-providers-and-small-and-medium-sized-businesses-302936133.html"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; PR Newswire dateline NEW YORK, Flatiron office)",
-    "hq_hint_url": "https://www.linkedin.com/company/hatz-ai",
-    "linkedin": "https://www.linkedin.com/company/hatz-ai",
-    "careers_url": "https://www.hatz.ai/about-us",
-    "focus": []
-  },
-  {
-    "id": "duet",
-    "name": "Duet",
-    "website": "https://joinduet.com",
-    "description": "Network and practice-support platform helping nurse practitioners open and run their own primary care clinics, largely in rural and underserved communities.",
-    "sectors": [
-      "Healthcare",
-      "AI"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$15M Series A",
-      "date": "2026-11-12",
-      "url": "https://www.businesswire.com/news/home/20261112435343/en/Duet-Raises-%2415M-to-Scale-Nurse-Practitioner-Owned-Clinics-Filling-Critical-Primary-Care-Gap"
-    },
-    "hq_hint": "New York, NY (Business Wire dateline NEW YORK; LinkedIn location New York, NY; careers page roles in New York City)",
-    "hq_hint_url": "https://www.businesswire.com/news/home/20261112435343/en/Duet-Raises-%2415M-to-Scale-Nurse-Practitioner-Owned-Clinics-Filling-Critical-Primary-Care-Gap",
-    "linkedin": "https://www.linkedin.com/company/joinduet",
-    "careers_url": "https://jobs.ashbyhq.com/duet",
-    "focus": []
-  },
-  {
-    "id": "axle-access",
-    "name": "Axle",
-    "website": "https://www.axleaccess.com",
-    "description": "Operating system for sell-side corporate access: conferences, roadshows, analyst marketing and expert meetings for investment banks, with AI scheduling and investor targeting.",
-    "sectors": [
-      "Fintech",
-      "AI"
-    ],
-    "stage": "unknown",
-    "last_round": {
-      "amount": "$9M",
-      "date": "2026-11-12",
-      "url": "https://www.webwire.com/ViewPressRel.asp?aId=364073"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; WebWire dateline NEW YORK, NY)",
-    "hq_hint_url": "https://www.linkedin.com/company/axleaccess",
-    "linkedin": "https://www.linkedin.com/company/axleaccess",
-    "careers_url": "https://www.axleaccess.com/careers/",
-    "focus": []
-  },
-  {
-    "id": "plurai",
-    "name": "Plurai",
-    "website": "https://www.plurai.ai",
-    "description": "Simulation-based testing and self-improvement platform for AI agents: digital twins, adversarial test runs, fixes and task-specific small models.",
-    "sectors": [
-      "AI",
-      "Developer Tools"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$13M Seed",
-      "date": "2026-11-13",
-      "url": "https://securitybrief.news/story/plurai-raises-usd-13-million-for-ai-agent-testing-platform"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York City; SecurityBrief: 'The New York-based company')",
-    "hq_hint_url": "https://www.linkedin.com/company/plurai",
-    "linkedin": "https://www.linkedin.com/company/plurai",
-    "careers_url": "https://www.plurai.ai/careers",
-    "focus": []
-  },
-  {
-    "id": "the-shadery",
-    "name": "The Shadery",
-    "website": "https://theshadery.com",
-    "description": "Home goods company making motorized Roman shades with swappable, made-to-order fabric panels.",
-    "sectors": [
-      "Consumer",
-      "Home"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$3M Seed",
-      "date": "2026-11-10",
-      "url": "https://alleywatch.com/2026/11/the-shadery-motorized-roman-shades-interchangeable-fabric-smart-home-window-treatments-matt-weiler/"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York, NY)",
-    "hq_hint_url": "https://www.linkedin.com/company/theshadery",
-    "linkedin": "https://www.linkedin.com/company/theshadery",
-    "careers_url": "https://careers.theshadery.com",
-    "focus": []
-  },
-  {
-    "id": "siggy",
-    "name": "Siggy",
-    "website": "https://siggymd.ai",
-    "description": "AI-enabled mental health care: daily AI check-ins and a 'Siggy Score' between visits, with licensed clinicians making every diagnosis and prescription; takes commercial insurance, free for veterans.",
-    "sectors": [
-      "Healthcare",
-      "AI",
-      "Consumer"
-    ],
-    "stage": "pre-seed",
-    "last_round": {
-      "amount": "$6M Pre-seed",
-      "date": "2026-11-05",
-      "url": "https://news.crunchbase.com/venture/nurx-journey-clinical-founders-raise-mental-health-startup-siggy/"
-    },
-    "hq_hint": "New York, NY (company site footer: 'Sigmind Inc. (SiggyMD) Headquartered in New York, NY'; Crunchbase News: 'New York-based Siggy')",
-    "hq_hint_url": "https://siggymd.ai/about/",
-    "linkedin": "https://www.linkedin.com/company/siggymd",
-    "careers_url": null,
-    "focus": [
-      "ai_everyday"
-    ]
-  },
-  {
-    "id": "accountable",
-    "name": "Accountable",
-    "website": "https://accountableusa.com",
-    "description": "Consumer tax and civic company: AI-prefilled tax filing for a flat $76 (free for people in financial hardship) plus a personalized 'taxpayer receipt' showing where your taxes go; filing launches January 2027.",
-    "sectors": [
-      "Fintech",
-      "Consumer",
-      "Civic"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$20M total (seed co-led by Acrew Capital and M13)",
-      "date": "2026-11-16",
-      "url": "https://www.prnewswire.com/news-releases/accountable-launches-to-give-power-to-american-taxpayers-302939827.html"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York; press release datelined NEW YORK)",
-    "hq_hint_url": "https://www.linkedin.com/company/accountableusa",
-    "linkedin": "https://www.linkedin.com/company/accountableusa",
-    "careers_url": null,
-    "focus": [
-      "fair_finance",
-      "civic",
-      "ai_everyday"
-    ]
-  },
-  {
-    "id": "bevado",
-    "name": "Bevado",
-    "website": "https://www.bevado.com",
-    "description": "AI agents for property managers that handle leasing outreach, resident communication, maintenance coordination and follow-ups across voice, text, email and chat (formerly Frontdesk).",
-    "sectors": [
-      "Real Estate",
-      "AI"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$10M Seed",
-      "date": "2026-11-16",
-      "url": "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York, New York; Business Wire: 'New York City-based')",
-    "hq_hint_url": "https://www.linkedin.com/company/bevado",
-    "linkedin": "https://www.linkedin.com/company/bevado",
-    "careers_url": "https://www.bevado.com/careers",
-    "focus": []
-  },
-  {
-    "id": "hone-health",
-    "name": "Hone Health",
-    "website": "https://honehealth.com",
-    "description": "Physician-led longevity platform for men and women: at-home biomarker testing, hormone therapy and personalized care plans.",
-    "sectors": [
-      "Healthcare",
-      "Consumer"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$28M Series A extension (plus $200M growth financing from General Catalyst)",
-      "date": "2026-11-18",
-      "url": "https://www.prnewswire.com/news-releases/hone-health-raises-228m-to-expand-physician-led-longevity-care-for-men-and-women-302943964.html"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York City, NY)",
-    "hq_hint_url": "https://www.linkedin.com/company/honeyourhealth",
-    "linkedin": "https://www.linkedin.com/company/honeyourhealth",
-    "careers_url": "https://honehealth.com/careers/",
-    "focus": []
-  },
-  {
-    "id": "speakeasy-irl",
-    "name": "Speakeasy",
-    "website": "https://spkeasy.com",
-    "description": "Operating platform for live experiences and hospitality: ticketing, reservations, payments, guest CRM and direct marketing in one system, with an AI layer.",
-    "sectors": [
-      "Entertainment",
-      "Hospitality",
-      "Fintech"
-    ],
-    "stage": "Series A",
-    "last_round": {
-      "amount": "$18.8M Series A",
-      "date": "2026-11-18",
-      "url": "https://www.prnewswire.com/news-releases/speakeasy-announces-18-8-million-series-a-to-power-the-growing-irl-economy-302942917.html"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York, NY; press release datelined NEW YORK)",
-    "hq_hint_url": "https://www.linkedin.com/company/speakeasy-go",
-    "linkedin": "https://www.linkedin.com/company/speakeasy-go",
-    "careers_url": null,
-    "focus": []
-  },
-  {
-    "id": "marble-restaurants",
-    "name": "Marble (restaurants)",
-    "website": "https://www.joinmarble.ai",
-    "description": "AI operating system for restaurant back-of-house: its agent drafts supplier orders, prep plans and staff schedules from inventory data and demand forecasts.",
-    "sectors": [
-      "AI",
-      "Restaurants"
-    ],
-    "stage": "seed",
-    "last_round": {
-      "amount": "$5.5M Seed",
-      "date": "2026-11-17",
-      "url": "https://joinmarble.ai/blogs/seed-announcement"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York City, New York)",
-    "hq_hint_url": "https://www.linkedin.com/company/joinmarble",
-    "linkedin": "https://www.linkedin.com/company/joinmarble",
-    "careers_url": null,
-    "focus": []
-  },
-  {
-    "id": "aiera",
-    "name": "Aiera",
-    "website": "https://aiera.com",
-    "description": "AI-enabled financial research platform giving institutions permissioned, auditable access to broker research, transcripts, filings and news; acquired by BlueMatrix.",
-    "sectors": [
-      "Fintech",
-      "AI"
-    ],
-    "stage": "acquired",
-    "acquired_by": "BlueMatrix",
-    "last_round": {
-      "amount": "Acquired by BlueMatrix",
-      "date": "2026-11-12",
-      "url": "https://www.bluematrix.com/blog/bluematrix-completes-acquisition-of-aiera"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York, NY)",
-    "hq_hint_url": "https://www.linkedin.com/company/aiera-inc",
-    "linkedin": "https://www.linkedin.com/company/aiera-inc",
-    "careers_url": null,
-    "focus": []
-  },
-  {
-    "id": "current",
-    "name": "Current",
-    "website": "https://current.com",
-    "description": "Consumer fintech for everyday Americans: mobile banking, paycheck advances, savings and credit-building tools.",
-    "sectors": [
-      "Fintech",
-      "Consumer"
-    ],
-    "stage": "Series C+",
-    "last_round": {
-      "amount": "$80M Series E",
-      "date": "2026-06-11",
-      "url": "https://current.com/blog/current-secures-80-million-series-e-at-1-5-billion-valuation-following-third-consecutive-year-of-70-growth/"
-    },
-    "hq_hint": "New York, NY (LinkedIn HQ: New York, NY)",
-    "hq_hint_url": "https://www.linkedin.com/company/current",
-    "linkedin": "https://www.linkedin.com/company/current",
-    "careers_url": "https://current.com/careers/",
-    "focus": [
-      "fair_finance"
-    ]
-  }
+ {
+  "id": "blocpower",
+  "name": "BlocPower",
+  "website": "https://www.blocpower.io",
+  "description": "Electrifies and decarbonizes buildings in low-income and underserved communities, with financing, BlocMaps software, and green-jobs training.",
+  "sectors": [
+   "Climate",
+   "Energy"
+  ],
+  "stage": "Series B",
+  "last_round": {
+   "amount": "$150M ($24M+ Series B equity + $130M debt)",
+   "date": "2023-03-01",
+   "url": "https://www.prnewswire.com/news-releases/blocpower-announces-150-million-financing-is-honored-by-vice-president-harris-unveils-corporate-rebrand-301758688.html"
+  },
+  "hq_hint": "Brooklyn, NY (CNBC, Mar 2023: 'Brooklyn-based climate tech company')",
+  "hq_hint_url": "https://www.cnbc.com/2023/03/02/microsoft-kimbal-musk-invest-in-climate-tech-company-blocpower.html",
+  "focus": [
+   "climate"
+  ],
+  "linkedin": "https://www.linkedin.com/company/blocpower"
+ },
+ {
+  "id": "dandelion-energy",
+  "name": "Dandelion Energy",
+  "website": "https://dandelionenergy.com",
+  "description": "Residential geothermal heating and cooling: drills ground loops and installs geothermal heat pumps for homes and builders.",
+  "sectors": [
+   "Climate",
+   "Energy"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$40M Series C",
+   "date": "2024-09-24",
+   "url": "https://dandelionenergy.com/dandelion-energy-closes-40m-series-c-funding-round-to-expand-geothermal-offerings-nationwide"
+  },
+  "focus": [
+   "climate"
+  ],
+  "linkedin": "https://www.linkedin.com/company/dandelion-geothermal"
+ },
+ {
+  "id": "voltpost",
+  "name": "Voltpost",
+  "website": "https://www.voltpost.com",
+  "description": "Retrofits existing lampposts into modular curbside EV charging stations, with an app for reservations and payment.",
+  "sectors": [
+   "Climate",
+   "Transportation"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$3.6M Seed",
+   "date": "2023-07-24",
+   "url": "https://techcrunch.com/2023/07/24/ev-charging-voltpost-3-6m-seed-round/"
+  },
+  "hq_hint": "New York City (TechCrunch: 'a New York City–based startup')",
+  "hq_hint_url": "https://techcrunch.com/2023/07/24/ev-charging-voltpost-3-6m-seed-round/",
+  "focus": [
+   "climate"
+  ],
+  "linkedin": "https://www.linkedin.com/company/voltpost"
+ },
+ {
+  "id": "itselectric",
+  "name": "itselectric",
+  "website": "https://itselectric.us",
+  "description": "Curbside Level-2 EV chargers that draw spare power from adjacent buildings, installed at no cost to cities or property owners.",
+  "sectors": [
+   "Climate",
+   "Transportation"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$6.5M Seed",
+   "date": "2024-07-16",
+   "url": "https://www.prnewswire.com/news-releases/itselectric-announces-6-5m-seed-to-accelerate-deployment-of-curbside-ev-charging-in-cities-across-the-us-302197767.html"
+  },
+  "hq_hint": "Brooklyn, NY (press release: 'a Brooklyn-based electric vehicle curbside charging company')",
+  "hq_hint_url": "https://www.prnewswire.com/news-releases/itselectric-announces-6-5m-seed-to-accelerate-deployment-of-curbside-ev-charging-in-cities-across-the-us-302197767.html",
+  "focus": [
+   "climate"
+  ],
+  "linkedin": "https://www.linkedin.com/company/itselectric"
+ },
+ {
+  "id": "sealed",
+  "name": "Sealed",
+  "website": "https://www.sealed.com",
+  "description": "Software (Sealed Pro) that helps contractors handle rebates for home electrification and weatherization projects.",
+  "sectors": [
+   "Climate",
+   "Energy"
+  ],
+  "stage": "Series B",
+  "last_round": {
+   "amount": "$30M Series B extension",
+   "date": "2024-03-14",
+   "url": "https://www.alleywatch.com/2024/03/sealed-residential-home-energy-electrification-weatherization-rebate-platform-contractors-lauren-salz/"
+  },
+  "hq_hint": "New York (AlleyWatch NYC funding coverage)",
+  "hq_hint_url": "https://www.alleywatch.com/2024/03/sealed-residential-home-energy-electrification-weatherization-rebate-platform-contractors-lauren-salz/",
+  "focus": [
+   "climate"
+  ],
+  "linkedin": "https://www.linkedin.com/company/sealed"
+ },
+ {
+  "id": "revel",
+  "name": "Revel",
+  "website": "https://gorevel.com",
+  "description": "Builds and operates public EV fast-charging hubs and an all-electric rideshare fleet in New York City.",
+  "sectors": [
+   "Climate",
+   "Transportation"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "Up to $60M debt (NY Green Bank)",
+   "date": "2025-02-10",
+   "url": "https://techcrunch.com/2025/02/10/revel-nabs-60m-in-new-york-state-funding-to-build-more-ev-chargers/"
+  },
+  "focus": [
+   "climate"
+  ],
+  "linkedin": "https://www.linkedin.com/company/reveltransit"
+ },
+ {
+  "id": "gotham-greens",
+  "name": "Gotham Greens",
+  "website": "https://www.gothamgreens.com",
+  "description": "Grows produce in climate-controlled urban greenhouses and sells salads, herbs and sauces to grocers nationwide.",
+  "sectors": [
+   "Climate",
+   "Food"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$310M Series E",
+   "date": "2022-09-12",
+   "url": "https://www.globenewswire.com/news-release/2022/09/12/2513846/0/en/Gotham-Greens-Raises-310-Million-in-Fresh-Funding-To-Accelerate-National-Greenhouse-Expansion.html"
+  },
+  "focus": [
+   "climate"
+  ],
+  "linkedin": "https://www.linkedin.com/company/gotham-greens-farms"
+ },
+ {
+  "id": "arbor",
+  "name": "Arbor",
+  "website": "https://www.joinarbor.com",
+  "description": "Helps households save on home energy by automatically finding and switching them to cheaper or cleaner electricity plans.",
+  "sectors": [
+   "Climate",
+   "Energy",
+   "Consumer"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$9M Seed",
+   "date": "2023-09-07",
+   "url": "https://www.axios.com/pro/climate-deals/2023/09/07/first-round-capital-backs-energy-startup-arbor-in-9m-round"
+  },
+  "focus": [
+   "climate",
+   "fair_finance"
+  ],
+  "linkedin": "https://www.linkedin.com/company/joinarbor"
+ },
+ {
+  "id": "ninedot-energy",
+  "name": "NineDot Energy",
+  "website": "https://nine.energy",
+  "description": "Develops and operates community-scale battery energy storage projects across New York City.",
+  "sectors": [
+   "Climate",
+   "Energy"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$431M debt financing (Natixis)",
+   "date": "2026-02-09",
+   "url": "https://www.businesswire.com/news/home/20260209595778/en/NineDot-Energy-Completes-%24431-Million-Financing-With-Natixis-Corporate-Investment-Banking-For-28-Battery-Energy-Storage-Projects-In-New-York-City"
+  },
+  "focus": [
+   "climate"
+  ],
+  "linkedin": "https://www.linkedin.com/company/ninedotenergy"
+ },
+ {
+  "id": "cleancapital",
+  "name": "CleanCapital",
+  "website": "https://cleancapital.com",
+  "description": "Invests in, acquires and operates distributed solar and energy-storage projects.",
+  "sectors": [
+   "Climate",
+   "Energy",
+   "Fintech"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$300M HoldCo debt facility (Infranity)",
+   "date": null,
+   "url": "https://cleancapital.com/resources/cleancapital-infranity-secure-300m-holdco-facility-to-accelerate-renewable-energy-growth/"
+  },
+  "focus": [
+   "climate"
+  ],
+  "linkedin": "https://www.linkedin.com/company/cleancapital"
+ },
+ {
+  "id": "esusu",
+  "name": "Esusu",
+  "website": "https://www.esusurent.com",
+  "description": "Reports on-time rent payments to credit bureaus so renters can build credit, plus rent-installment and rental-data tools.",
+  "sectors": [
+   "Fintech",
+   "Real Estate"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$50M Series C",
+   "date": "2025-12-11",
+   "url": "https://www.cnbc.com/2025/12/11/esusu-funding-renters-credit-scores.html"
+  },
+  "focus": [
+   "fair_finance"
+  ],
+  "linkedin": "https://www.linkedin.com/company/esusu"
+ },
+ {
+  "id": "propel",
+  "name": "Propel",
+  "website": "https://www.propel.app",
+  "description": "Free app for SNAP/EBT households to check benefit balances, track spending, find savings and manage money.",
+  "sectors": [
+   "Fintech",
+   "Consumer"
+  ],
+  "stage": "Series B",
+  "last_round": {
+   "amount": "$50M Series B",
+   "date": null,
+   "url": "https://medium.com/@JoinPropel/propel-raises-50m-series-b-to-help-americans-with-low-income-make-it-through-the-month-every-3b7ea2ad3d54"
+  },
+  "hq_hint": "Brooklyn, NY (Technical.ly: 'Brooklyn food stamp startup')",
+  "hq_hint_url": "https://technical.ly/uncategorized/brooklyn-food-stamp-startup-raises-4-million-andreessen-horowitz-kevin-durant/",
+  "focus": [
+   "fair_finance",
+   "civic"
+  ],
+  "linkedin": "https://www.linkedin.com/company/propel-inc"
+ },
+ {
+  "id": "stash",
+  "name": "Stash",
+  "website": "https://www.stash.com",
+  "description": "Subscription investing and banking app for everyday savers, with an AI 'Money Coach' for financial guidance.",
+  "sectors": [
+   "Fintech",
+   "Consumer"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$146M Series H",
+   "date": "2025-05-12",
+   "url": "https://www.prnewswire.com/news-releases/with-4-3b-under-management-stash-secures-146m-series-h-to-lead-the-next-era-of-ai-driven-financial-guidance-302451796.html"
+  },
+  "focus": [
+   "fair_finance",
+   "ai_everyday"
+  ],
+  "linkedin": "https://www.linkedin.com/company/stashinvest"
+ },
+ {
+  "id": "betterment",
+  "name": "Betterment",
+  "website": "https://www.betterment.com",
+  "description": "Automated investing, retirement and cash accounts with low fees for individuals and advisors.",
+  "sectors": [
+   "Fintech",
+   "Consumer"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$60M Series F (+$100M credit facility)",
+   "date": null,
+   "url": "https://www.prnewswire.com/news-releases/betterment-raises-160-million-in-growth-capital-301387762.html"
+  },
+  "focus": [
+   "fair_finance"
+  ],
+  "linkedin": "https://www.linkedin.com/company/betterment"
+ },
+ {
+  "id": "ellevest",
+  "name": "Ellevest",
+  "website": "https://www.ellevest.com",
+  "description": "Financial planning and wealth management built for women.",
+  "sectors": [
+   "Fintech",
+   "Consumer"
+  ],
+  "stage": "Series B",
+  "last_round": {
+   "amount": "$53M Series B",
+   "date": null,
+   "url": "https://www.prnewswire.com/news-releases/ellevest-raises-53m-in-series-b-funding-round-backed-by-a-powerful-roster-of-women-investors-301518563.html"
+  },
+  "focus": [
+   "fair_finance"
+  ],
+  "linkedin": "https://www.linkedin.com/company/ellevest"
+ },
+ {
+  "id": "landis",
+  "name": "Landis",
+  "website": "https://www.landis.com",
+  "description": "Rent-to-own platform: buys a home you choose, rents it to you while you build credit and savings, then sells it to you at a preset price.",
+  "sectors": [
+   "Fintech",
+   "Real Estate"
+  ],
+  "stage": "Series B",
+  "last_round": {
+   "amount": "$40M Series B",
+   "date": "2022-10-18",
+   "url": "https://techcrunch.com/2022/10/18/landis-grabs-40m-to-turn-renters-into-homeowners/"
+  },
+  "focus": [
+   "fair_finance"
+  ],
+  "linkedin": "https://www.linkedin.com/company/landishq"
+ },
+ {
+  "id": "brigit",
+  "name": "Brigit",
+  "website": "https://www.hellobrigit.com",
+  "description": "Financial-health app offering cash advances, credit building and budgeting tools; acquired by Upbound Group.",
+  "sectors": [
+   "Fintech",
+   "Consumer"
+  ],
+  "stage": "acquired",
+  "last_round": {
+   "amount": "Acquired by Upbound Group",
+   "date": "2025-01-31",
+   "url": "https://investor.upbound.com/news-releases/news-release-details/upbound-group-closes-acquisition-brigit-leading-financial-health"
+  },
+  "focus": [
+   "fair_finance"
+  ],
+  "linkedin": "https://www.linkedin.com/company/hellobrigit"
+ },
+ {
+  "id": "unite-us",
+  "name": "Unite Us",
+  "website": "https://uniteus.com",
+  "description": "Social care network that connects health systems, governments and community organizations to coordinate services like food and housing.",
+  "sectors": [
+   "Healthcare",
+   "GovTech"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$150M Series C",
+   "date": "2021-03-16",
+   "url": "https://uniteus.com/press/unite-us-announces-it-has-raised-150m-to-scale-nationwide-social-care-infrastructure/"
+  },
+  "focus": [
+   "civic"
+  ],
+  "linkedin": "https://www.linkedin.com/company/uniteus"
+ },
+ {
+  "id": "mark43",
+  "name": "Mark43",
+  "website": "https://mark43.com",
+  "description": "Cloud-native records management, dispatch and analytics software for police and public-safety agencies.",
+  "sectors": [
+   "GovTech"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$101M Series E",
+   "date": "2021-07-12",
+   "url": "https://mark43.com/press/mark43-announces-101m-in-series-e-funding-led-by-the-spruce-house-partnership-and-tiger-global-management/"
+  },
+  "focus": [
+   "civic"
+  ],
+  "linkedin": "https://www.linkedin.com/company/mark43"
+ },
+ {
+  "id": "citizen",
+  "name": "Citizen",
+  "website": "https://citizen.com",
+  "description": "Real-time neighborhood safety alerts app.",
+  "sectors": [
+   "Consumer",
+   "GovTech"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$31.9M Series C-II",
+   "date": "2025-01-06",
+   "url": "https://alleywatch.com/2025/01/the-alleywatch-startup-daily-funding-report-1-7-2025/"
+  },
+  "focus": [
+   "civic"
+  ],
+  "linkedin": "https://www.linkedin.com/company/citizen-app"
+ },
+ {
+  "id": "polimorphic",
+  "name": "Polimorphic",
+  "website": "https://www.polimorphic.com",
+  "description": "AI front desk, case management and CRM software that helps local governments serve residents online in 75+ languages.",
+  "sectors": [
+   "GovTech",
+   "AI"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$18.6M Series A",
+   "date": "2025-07-09",
+   "url": "https://www.businesswire.com/news/home/20250709269358/en/Polimorphic-Announces-%2418.6-Million-Series-A-Led-by-General-Catalyst-to-Drive-Government-Efficiency-with-AI"
+  },
+  "hq_hint": "New York (press release dateline and 'New York-based startup')",
+  "hq_hint_url": "https://www.polimorphic.com/articles/ai-startup-polimorphic-raises-18-6-million-led-by-general-catalyst",
+  "focus": [
+   "civic",
+   "ai_everyday"
+  ],
+  "linkedin": "https://www.linkedin.com/company/polimorphic"
+ },
+ {
+  "id": "via",
+  "name": "Via",
+  "website": "https://ridewithvia.com",
+  "description": "Software and operations for public transit agencies and cities: on-demand transit, paratransit, school transport and planning (owns Citymapper).",
+  "sectors": [
+   "GovTech",
+   "Transportation"
+  ],
+  "stage": "public",
+  "last_round": {
+   "amount": "$493M IPO (NYSE: VIA)",
+   "date": "2025-09-12",
+   "url": "https://www.reuters.com/technology/via-transportation-raises-493-million-us-ipo-valued-365-billion-2025-09-12/"
+  },
+  "focus": [
+   "civic",
+   "climate"
+  ],
+  "linkedin": "https://www.linkedin.com/company/ridewithvia"
+ },
+ {
+  "id": "prism-data",
+  "name": "Prism Data",
+  "website": "https://www.prismdata.com/",
+  "description": "Cash-flow underwriting and credit analytics: scores consumers and small businesses from bank-transaction data to expand fair access to credit.",
+  "sectors": [
+   "Fintech"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$20M Series A",
+   "date": "2026-10-19",
+   "url": "https://www.prismdata.com/blog/prism-data-raises-20-million-in-funding-amid-rapid-adoption-of-its-cash-flow-underwriting-technology/"
+  },
+  "hq_hint": "New York, NY (PitchBook: corporate office New York, NY 10003)",
+  "hq_hint_url": "https://pitchbook.com/profiles/company/489781-00",
+  "linkedin": "https://www.linkedin.com/company/prismdata",
+  "careers_url": "https://www.prismdata.com/careers/",
+  "focus": [
+   "fair_finance"
+  ]
+ },
+ {
+  "id": "novele",
+  "name": "Novele",
+  "website": "https://www.novele.com/",
+  "description": "AI energy management plus distributed battery storage that turns commercial buildings into grid assets.",
+  "sectors": [
+   "Climate"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$17M Series A",
+   "date": "2026-10-05",
+   "url": "https://www.esgtoday.com/novele-raises-17-million-to-turn-buildings-into-distributed-energy-assets/"
+  },
+  "hq_hint": "New York, NY (ESG Today: 'New York City-based Novele')",
+  "hq_hint_url": "https://www.esgtoday.com/novele-raises-17-million-to-turn-buildings-into-distributed-energy-assets/",
+  "linkedin": "https://www.linkedin.com/company/novele",
+  "careers_url": "https://www.novele.com/careers",
+  "focus": [
+   "climate"
+  ]
+ },
+ {
+  "id": "pathways",
+  "name": "Pathways",
+  "website": "https://pathwaysai.co/",
+  "description": "AI agents that turn manufacturers' operational data into verified Environmental Product Declarations to decarbonize building materials.",
+  "sectors": [
+   "Climate"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$6M Seed",
+   "date": "2026-10-15",
+   "url": "https://concreteproducts.com/index.php/2026/10/15/titan-group-heidelberg-materials-back-epd-tech-developer-pathways/"
+  },
+  "hq_hint": "New York, NY (press release: 'Pathways, a New York-based AI platform')",
+  "hq_hint_url": "https://pathwaysai.co/news/seed-announcement",
+  "linkedin": "https://www.linkedin.com/company/pathways-ai",
+  "careers_url": null,
+  "focus": [
+   "climate"
+  ]
+ },
+ {
+  "id": "govwell",
+  "name": "GovWell",
+  "website": "https://govwell.com/",
+  "description": "AI operating system for local government permitting, licensing, inspections and code enforcement.",
+  "sectors": [
+   "GovTech"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$25M Series A",
+   "date": "2026-05-14",
+   "url": "https://www.insightpartners.com/ideas/govwell-raises-25m-series-a-led-by-insight-partners-to-build-the-ai-operating-system-for-modern-government/"
+  },
+  "hq_hint": "New York, NY (Insight Partners release: 'GovWell is headquartered in New York City')",
+  "hq_hint_url": "https://www.insightpartners.com/ideas/govwell-raises-25m-series-a-led-by-insight-partners-to-build-the-ai-operating-system-for-modern-government/",
+  "linkedin": null,
+  "careers_url": "https://jobs.ashbyhq.com/GovWell",
+  "focus": [
+   "civic"
+  ]
+ },
+ {
+  "id": "govdash",
+  "name": "GovDash",
+  "website": "https://www.govdash.com/",
+  "description": "AI platform that helps companies find, win and manage government contracts.",
+  "sectors": [
+   "GovTech"
+  ],
+  "stage": "Series B",
+  "last_round": {
+   "amount": "$30M Series B",
+   "date": "2026-01-15",
+   "url": "https://www.axios.com/pro/fintech-deals/2026/01/15/govdash-30m-government-contracts"
+  },
+  "linkedin": "https://www.linkedin.com/company/govdash",
+  "careers_url": "https://jobs.ashbyhq.com/govdash",
+  "focus": [
+   "civic"
+  ]
+ },
+ {
+  "id": "snag",
+  "name": "snag",
+  "website": "https://snagsublets.com/",
+  "description": "Verified marketplace for rooms, sublets and lease takeovers with ID checks, escrowed rent and AI-generated listings, aimed at affordable flexible housing for young renters.",
+  "sectors": [
+   "PropTech"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$4M Seed",
+   "date": "2026-09-22",
+   "url": "https://www.alleywatch.com/2026/09/the-alleywatch-startup-daily-funding-report-9-22-2026/"
+  },
+  "hq_hint": "Brooklyn, NY (AlleyWatch: 'The Brooklyn-based marketplace')",
+  "hq_hint_url": "https://www.alleywatch.com/2026/10/snag-sublets-nyc-lease-takeover-marketplace-flexible-rentals-selin-sonmez/",
+  "linkedin": null,
+  "careers_url": null,
+  "focus": [
+   "ai_everyday"
+  ]
+ },
+ {
+  "id": "mural",
+  "name": "Mural",
+  "website": "https://www.muralpay.com",
+  "description": "Stablecoin-powered cross-border payments infrastructure and compliant system of record for moving money between the US and emerging markets.",
+  "sectors": [
+   "Fintech"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$15M Series A",
+   "date": "2026-10-23",
+   "url": "https://www.alleywatch.com/2026/10/mural-stablecoin-cross-border-payments-fintech-infrastructure-sinclair-toffa/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; AlleyWatch: New York-based)",
+  "hq_hint_url": "https://www.alleywatch.com/2026/10/mural-stablecoin-cross-border-payments-fintech-infrastructure-sinclair-toffa/",
+  "linkedin": "https://www.linkedin.com/company/muralpay",
+  "careers_url": "https://jobs.ashbyhq.com/careers.mural",
+  "focus": [
+   "fair_finance"
+  ]
+ },
+ {
+  "id": "coral",
+  "name": "Coral",
+  "website": "https://www.startcoral.com",
+  "description": "Climate fintech that lets HVAC contractors confirm heat-pump rebate eligibility in seconds and give homeowners the rebate as an instant upfront discount, paying contractors within 24 hours.",
+  "sectors": [
+   "Climate",
+   "Fintech"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$7.5M Seed",
+   "date": "2026-03-06",
+   "url": "https://www.startcoral.com/blog/coral-seed-funding-announcement"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York, NY)",
+  "hq_hint_url": "https://www.linkedin.com/company/startcoral",
+  "linkedin": "https://www.linkedin.com/company/startcoral",
+  "careers_url": null,
+  "focus": [
+   "climate",
+   "fair_finance"
+  ]
+ },
+ {
+  "id": "pythag-tech",
+  "name": "Pythag Tech",
+  "website": "https://www.pythagtech.com",
+  "description": "Data and machine-learning platform that designs optimized, scalable production processes for cultivated meat, licensed to large food companies.",
+  "sectors": [
+   "Climate",
+   "AI",
+   "FoodTech"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$4.25M Seed",
+   "date": "2026-10-22",
+   "url": "https://www.finsmes.com/2026/10/pythag-tech-raises-4-25m-in-seed-funding.html"
+  },
+  "hq_hint": "New York, NY (FinSMEs: 'NYC-based Pythag Tech')",
+  "hq_hint_url": "https://www.finsmes.com/2026/10/pythag-tech-raises-4-25m-in-seed-funding.html",
+  "linkedin": "https://www.linkedin.com/company/pythag-tech",
+  "careers_url": null,
+  "focus": [
+   "climate"
+  ]
+ },
+ {
+  "id": "qualitate",
+  "name": "Qualitate",
+  "website": "https://www.qualitate.io",
+  "description": "AI-native primary-intelligence platform that autonomously runs long-form expert interviews and turns them into structured, queryable evidence for investors and businesses.",
+  "sectors": [
+   "AI",
+   "Fintech"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$25M Series A",
+   "date": "2026-10-20",
+   "url": "https://www.qualitate.io/news/qualitate-announces-25m-series-a"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York, NY; NYBJ: Financial District)",
+  "hq_hint_url": "https://www.bizjournals.com/newyork/news/2026/10/22/qualitate-raises-25m.html",
+  "linkedin": "https://www.linkedin.com/company/qualitate-io",
+  "careers_url": "https://jobs.ashbyhq.com/qualitate",
+  "focus": []
+ },
+ {
+  "id": "predicate",
+  "name": "Predicate",
+  "website": "https://predicate.io",
+  "description": "Onchain compliance platform that embeds policy controls into digital assets to block sanctioned and high-risk activity.",
+  "sectors": [
+   "Fintech",
+   "Crypto",
+   "Compliance"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$8M Series A",
+   "date": "2026-10-28",
+   "url": "https://www.alleywatch.com/2026/10/the-new-york-startup-daily-funding-report-10-28-2026/"
+  },
+  "linkedin": "https://www.linkedin.com/company/aethosnetwork",
+  "careers_url": "https://jobs.predicate.io/",
+  "focus": []
+ },
+ {
+  "id": "overwatch-data",
+  "name": "Overwatch Data",
+  "website": "https://www.overwatchdata.ai",
+  "description": "AI-native threat intelligence and risk operations: AI agents surface cybercrime and fraud signals for security, fraud and risk teams.",
+  "sectors": [
+   "Cybersecurity",
+   "Fraud",
+   "AI"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$15M Series A",
+   "date": "2026-10-26",
+   "url": "https://fortune.com/2026/10/26/ai-giving-cybercrime-makeover-startup-raised-15-million-to-fight-back-overwatch/"
+  },
+  "hq_hint": "Brooklyn, NY (Fortune: 'the New York-based company'; SEC Form D address 123 7th Ave, Brooklyn)",
+  "hq_hint_url": "https://fortune.com/2026/10/26/ai-giving-cybercrime-makeover-startup-raised-15-million-to-fight-back-overwatch/",
+  "linkedin": "https://www.linkedin.com/company/overwatchdata",
+  "careers_url": "https://job-boards.greenhouse.io/overwatch",
+  "focus": []
+ },
+ {
+  "id": "hyphenate",
+  "name": "Hyphenate",
+  "website": "https://hyphenate.ai",
+  "description": "Autonomous finance platform whose AI agents run order-to-cash, treasury, reconciliation and accounting workflows for the office of the CFO.",
+  "sectors": [
+   "Fintech",
+   "AI"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$45M Series A",
+   "date": "2026-10-27",
+   "url": "https://hyphenate.ai/press/hyphenate-series-a-fundraise"
+  },
+  "hq_hint": "New York, NY (press release dateline 'New York City, NY'; AlleyWatch NYC funding report)",
+  "hq_hint_url": "https://www.alleywatch.com/2026/10/the-new-york-startup-daily-funding-report-10-28-2026/",
+  "careers_url": "https://jobs.ashbyhq.com/hyphenate",
+  "focus": []
+ },
+ {
+  "id": "ultra-robotics",
+  "name": "Ultra",
+  "website": "https://ultra.tech",
+  "description": "Industrial AI robots for e-commerce warehouses, starting with order packing; leased robots-as-a-service.",
+  "sectors": [
+   "Robotics",
+   "AI",
+   "Logistics"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$50M Series A",
+   "date": "2026-10-27",
+   "url": "https://www.alleywatch.com/2026/10/ultra-robotics-warehouse-robots-as-a-service-order-packing-logistics-ecommerce-fufillment-automation-jon-miller-schwartz/"
+  },
+  "hq_hint": "Brooklyn, NY (AlleyWatch: 'currently based at Industry City in Brooklyn's Sunset Park')",
+  "hq_hint_url": "https://www.alleywatch.com/2026/10/ultra-robotics-warehouse-robots-as-a-service-order-packing-logistics-ecommerce-fufillment-automation-jon-miller-schwartz/",
+  "linkedin": "https://www.linkedin.com/company/ultraroboticsco",
+  "careers_url": "https://jobs.gem.com/ultra",
+  "focus": []
+ },
+ {
+  "id": "carbonai",
+  "name": "CarbonAI",
+  "website": "https://carboncre.ai",
+  "description": "AI agents for commercial real estate lenders: underwriting, due diligence, investment memos and post-close loan surveillance with an audit trail to source documents.",
+  "sectors": [
+   "Fintech",
+   "Real Estate",
+   "AI"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$12M (total funding; round type not disclosed)",
+   "date": "2026-10-15",
+   "url": "https://finance.yahoo.com/real-estate/articles/carbonai-raises-12m-bring-ai-130000246.html"
+  },
+  "linkedin": "https://www.linkedin.com/company/carboncre",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "mostest",
+  "name": "Mostest",
+  "website": "https://www.joinmostest.com",
+  "description": "AI-powered event booking platform connecting planners with hotels, restaurants and venues, plus concierge event planning.",
+  "sectors": [
+   "Consumer",
+   "Hospitality",
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$4M Seed",
+   "date": "2026-10-27",
+   "url": "https://www.einpresswire.com/article/952431264/capital-q-ventures-portfolio-company-mostest-raises-oversubscribed-4m-seed-round-to-accelerate-ai-driven-event-booking"
+  },
+  "linkedin": "https://www.linkedin.com/company/joinmostest",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "crew-carbon",
+  "name": "CREW Carbon",
+  "website": "https://crewcarbon.com",
+  "description": "Helps wastewater utilities improve treatment performance and cut costs while permanently removing CO2 in the same process.",
+  "sectors": [
+   "Climate",
+   "Water",
+   "Carbon removal"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$25M Series A ($19M equity + $6M non-dilutive)",
+   "date": "2026-05-15",
+   "url": "https://apventures.com/news/ap-ventures-invests-in-wastewater-driven-carbon-removal-company-crew-carbon"
+  },
+  "hq_hint": "Brooklyn, NY (AP Ventures release: 'BROOKLYN, NY — CREW Carbon', 'New York-based CREW Carbon')",
+  "hq_hint_url": "https://apventures.com/news/ap-ventures-invests-in-wastewater-driven-carbon-removal-company-crew-carbon",
+  "linkedin": "https://www.linkedin.com/company/crew-carbon",
+  "careers_url": "https://jobs.ashbyhq.com/crewcarbon",
+  "focus": [
+   "climate"
+  ]
+ },
+ {
+  "id": "shadow-power",
+  "name": "Shadow Power",
+  "website": "https://www.shadowpower.com",
+  "description": "Deploys, owns and manages customer-sited batteries at no up-front cost and aggregates them into utility-grade virtual power plants.",
+  "sectors": [
+   "Climate",
+   "Energy"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "unknown",
+   "date": null,
+   "url": null
+  },
+  "linkedin": "https://www.linkedin.com/company/shadow-power-inc",
+  "careers_url": null,
+  "focus": [
+   "climate"
+  ]
+ },
+ {
+  "id": "beyond-reach-labs",
+  "name": "Beyond Reach Labs",
+  "website": "https://www.beyondreachlabs.com",
+  "description": "Builds Flarewing, a deployable solar array for satellites and orbital data centers, manufactured at Industry City in Brooklyn.",
+  "sectors": [
+   "Aerospace",
+   "Energy",
+   "Hardware"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$10M Seed",
+   "date": "2026-10-06",
+   "url": "https://www.alleywatch.com/2026/10/beyond-reach-labs-space-solar-power-deployable-solar-arrays-orbital-data-centers-flarewing-mitchell-fogelson/"
+  },
+  "linkedin": "https://www.linkedin.com/company/beyond-reach-labs-inc",
+  "careers_url": "https://jobs.ashbyhq.com/beyondreachlabs",
+  "focus": []
+ },
+ {
+  "id": "iridium-credit",
+  "name": "Iridium Credit",
+  "website": "https://www.iridiumcredit.com",
+  "description": "Verification infrastructure for invoice finance: agents check every funded invoice against source documents, confirm with the debtor and follow it through collections to catch fraud.",
+  "sectors": [
+   "Fintech",
+   "Fraud",
+   "AI"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$3M (round type not disclosed)",
+   "date": "2026-10-07",
+   "url": "https://www.iridiumcredit.com/newsroom/iridium-credit-raises-3m/"
+  },
+  "linkedin": "https://www.linkedin.com/company/iridiumcredit",
+  "careers_url": "https://www.iridiumcredit.com/careers/",
+  "focus": []
+ },
+ {
+  "id": "dalet-labs",
+  "name": "Dalet Labs",
+  "website": "https://daletlabs.com",
+  "description": "Makes Scene, an iPhone shopping app with a personalized feed of AI-generated images that link to real products from fashion, home and sports brands.",
+  "sectors": [
+   "Consumer",
+   "AI",
+   "E-commerce"
+  ],
+  "stage": "pre-seed",
+  "last_round": {
+   "amount": "$7M Pre-seed",
+   "date": null,
+   "url": "https://www.businessinsider.com/dalet-labs-raises-preseed-millions-shopping-app-scene-pitch-deck-2026-10"
+  },
+  "hq_hint": "New York, NY (Business Insider: 'The New York-based startup')",
+  "hq_hint_url": "https://www.businessinsider.com/dalet-labs-raises-preseed-millions-shopping-app-scene-pitch-deck-2026-10",
+  "careers_url": null,
+  "focus": [
+   "ai_everyday"
+  ]
+ },
+ {
+  "id": "ontra-mobility",
+  "name": "Ontra Mobility",
+  "website": "https://www.ontramobility.com",
+  "description": "AI transit planning: helps cities and transit agencies raise ridership with data-driven route/schedule planning and real-time optimization (piloted with MTA LIRR and NYC Transit).",
+  "sectors": [
+   "Govtech",
+   "Transportation",
+   "AI"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "unknown",
+   "date": null,
+   "url": null
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; Y Combinator profile: New York City)",
+  "hq_hint_url": "https://www.ycombinator.com/companies/ontra-mobility",
+  "linkedin": "https://www.linkedin.com/company/ontra-mobility",
+  "careers_url": null,
+  "focus": [
+   "civic",
+   "climate"
+  ]
+ },
+ {
+  "id": "kalshi",
+  "name": "Kalshi",
+  "website": "https://kalshi.com",
+  "description": "CFTC-regulated exchange where people trade on the outcomes of real-world events (prediction markets).",
+  "sectors": [
+   "Fintech",
+   "Prediction markets"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$1B Series G",
+   "date": "2026-10-29",
+   "url": "https://www.alleywatch.com/2026/10/the-new-york-startup-daily-funding-report-10-29-2026/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; Tech Startups: 'New York-based Kalshi')",
+  "hq_hint_url": "https://techstartups.com/2026/10/30/startup-funding-news-today-october-30-2026-kalshi-cohere-bites-dulo-opentrons-firehawk-defense-more/",
+  "linkedin": "https://www.linkedin.com/company/kalshi",
+  "careers_url": "https://jobs.ashbyhq.com/kalshi",
+  "focus": []
+ },
+ {
+  "id": "opentrons",
+  "name": "Opentrons",
+  "website": "https://opentrons.com",
+  "description": "Open, affordable lab-automation robots and software for life-science labs, now aimed at standardizing AI-driven experiments.",
+  "sectors": [
+   "Biotech",
+   "Robotics",
+   "AI"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$40M Series E",
+   "date": "2026-10-29",
+   "url": "https://www.businesswire.com/news/home/20261029104545/en/Opentrons-Announces-%2440M-Series-E-Round-to-Standardize-AI-Driven-Science-on-Its-Robots"
+  },
+  "hq_hint": "Long Island City, Queens, NY (press release dateline 'LONG ISLAND CITY, N.Y.'; AlleyWatch: 'Long Island City-based Opentrons')",
+  "hq_hint_url": "https://opentrons.com/archives/news/opentrons-announces-40m-series-e-round-to-standardize-ai-driven-science-on-its-robots",
+  "linkedin": "https://www.linkedin.com/company/opentrons-labworks-inc",
+  "careers_url": "https://opentrons.com/about/jobs/",
+  "focus": []
+ },
+ {
+  "id": "sharewillow",
+  "name": "ShareWillow",
+  "website": "https://www.sharewillow.com",
+  "description": "Performance-pay platform for HVAC, plumbing and other home-service businesses: AI agents calculate technician payouts and techs see what each job paid them in real time.",
+  "sectors": [
+   "Fintech",
+   "HR / Payroll",
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$8.5M Seed",
+   "date": "2026-10-29",
+   "url": "https://www.alleywatch.com/2026/10/sharewillow-home-field-service-technicians-performance-pay-platform-ai-agents-skilled-trades-ryan-shank/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; SEC Form D: ShareWillow Compensation Inc., New York, NY)",
+  "hq_hint_url": "https://www.alleywatch.com/2026/10/the-new-york-startup-daily-funding-report-10-29-2026/",
+  "linkedin": "https://www.linkedin.com/company/sharewillow",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "vycarb",
+  "name": "Vycarb",
+  "website": "https://vycarb.com",
+  "description": "Measurable carbon capture and storage using water: converts industrial CO2 into stable bicarbonate, with real-time carbon sensing (pilot on the East River at Brooklyn Navy Yard).",
+  "sectors": [
+   "Climate",
+   "Carbon removal"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$5M Seed",
+   "date": "2025-10-06",
+   "url": "https://techfundingnews.com/vycarb-raises-5m-scale-sensor-driven-carbon-storage/"
+  },
+  "hq_hint": "Brooklyn, NY (LinkedIn HQ: Brooklyn; TFN: 'Vycarb, a Brooklyn-based climate tech startup')",
+  "hq_hint_url": "https://techfundingnews.com/vycarb-raises-5m-scale-sensor-driven-carbon-storage/",
+  "linkedin": "https://www.linkedin.com/company/vycarb",
+  "careers_url": null,
+  "focus": [
+   "climate"
+  ]
+ },
+ {
+  "id": "kashable",
+  "name": "Kashable",
+  "website": "https://kashable.com",
+  "description": "Employer-sponsored low-cost loans repaid through payroll, plus credit monitoring and coaching, as an alternative to payday loans and high-interest cards.",
+  "sectors": [
+   "Fintech",
+   "Lending",
+   "Financial wellness"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$60M Series C",
+   "date": "2026-04-27",
+   "url": "https://news.crunchbase.com/fintech/kashable-secures-60m-seriesc-goldman-sachs/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; Crunchbase News: 'New York-based Kashable')",
+  "hq_hint_url": "https://news.crunchbase.com/fintech/kashable-secures-60m-seriesc-goldman-sachs/",
+  "linkedin": "https://www.linkedin.com/company/kashable",
+  "careers_url": "https://kashable.com/careers",
+  "focus": [
+   "fair_finance"
+  ]
+ },
+ {
+  "id": "confido-health",
+  "name": "Confido Health",
+  "website": "https://www.confido.health",
+  "description": "CareOS: AI agents that handle outpatient practices' scheduling, insurance verification, prior auth, refills and patient balances across phone, text, email and fax.",
+  "sectors": [
+   "Healthcare",
+   "AI"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$12.5M Series A extension (Series A total $22.5M)",
+   "date": "2026-10-28",
+   "url": "https://www.alleywatch.com/2026/10/confido-health-agentic-ai-healthcare-operations-patient-access-automation-revenue-cycle-careos-chetan-reddy/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; covered by AlleyWatch as a NYC startup)",
+  "hq_hint_url": "https://www.alleywatch.com/2026/10/confido-health-agentic-ai-healthcare-operations-patient-access-automation-revenue-cycle-careos-chetan-reddy/",
+  "linkedin": "https://www.linkedin.com/company/confido-health",
+  "careers_url": "https://www.confido.health/careers",
+  "focus": []
+ },
+ {
+  "id": "traversal",
+  "name": "Traversal",
+  "website": "https://www.traversal.com",
+  "description": "AI SRE platform that diagnoses and remediates production incidents for enterprise engineering teams.",
+  "sectors": [
+   "AI",
+   "Developer Tools",
+   "Enterprise"
+  ],
+  "stage": "Series B",
+  "last_round": {
+   "amount": "$120M Series B",
+   "date": "2026-11-03",
+   "url": "https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; office at 151 West 26th Street; AlleyWatch NYC funding report)",
+  "hq_hint_url": "https://www.alleywatch.com/2026/11/the-alleywatch-startup-daily-funding-report-11-4-2026/",
+  "linkedin": "https://www.linkedin.com/company/traversal-ai",
+  "careers_url": "https://www.traversal.com/careers",
+  "focus": []
+ },
+ {
+  "id": "clark",
+  "name": "Clark",
+  "website": "https://getclark.com",
+  "description": "AI platform for CPA firms: autonomous AI employees (Clerks) that perform audit fieldwork, testing and workpapers.",
+  "sectors": [
+   "AI",
+   "Fintech",
+   "Enterprise"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$11M Seed",
+   "date": "2026-11-02",
+   "url": "https://www.prnewswire.com/news-releases/clark-launches-autonomous-ai-employees-for-audit-and-raises-11m-seed-round-bringing-total-funding-to-16m-302925250.html"
+  },
+  "hq_hint": "New York, NY (PR Newswire: 'headquartered in New York'; LinkedIn HQ: New York; 447 Broadway)",
+  "hq_hint_url": "https://www.prnewswire.com/news-releases/clark-launches-autonomous-ai-employees-for-audit-and-raises-11m-seed-round-bringing-total-funding-to-16m-302925250.html",
+  "linkedin": "https://www.linkedin.com/company/clark-accounting",
+  "careers_url": "https://getclark.com/careers",
+  "focus": []
+ },
+ {
+  "id": "logos",
+  "name": "Logos",
+  "website": "https://www.logosfi.com",
+  "description": "Evidence layer for financial institutions to verify and accept tokenized assets and stablecoins against their own policies.",
+  "sectors": [
+   "Fintech",
+   "Blockchain"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$3.4M Seed",
+   "date": "2026-11-02",
+   "url": "https://www.alleywatch.com/2026/11/the-alleywatch-startup-daily-funding-report-11-2-2026/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; principal office 12 E 49th St per company Terms; Form D New York)",
+  "hq_hint_url": "https://www.fintechfutures.com/fintech-start-ups/ex-swift-cio-launches-digital-asset-evidence-layer-logos",
+  "linkedin": "https://www.linkedin.com/company/logosfi",
+  "careers_url": null,
+  "focus": [
+   "fair_finance"
+  ]
+ },
+ {
+  "id": "summer",
+  "name": "Summer",
+  "website": "https://www.meetsummer.com",
+  "description": "Workplace benefits platform that helps employers offer student loan repayment assistance and education benefits.",
+  "sectors": [
+   "Fintech",
+   "HR Tech"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$1.6M",
+   "date": "2026-11-02",
+   "url": "https://www.alleywatch.com/2026/11/the-alleywatch-startup-daily-funding-report-11-2-2026/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; careers page lists 199 Water Street 34th Floor)",
+  "hq_hint_url": "https://www.meetsummer.com/careers",
+  "linkedin": "https://www.linkedin.com/company/savewithsummer",
+  "careers_url": "https://www.meetsummer.com/careers",
+  "focus": [
+   "fair_finance"
+  ]
+ },
+ {
+  "id": "ramp",
+  "name": "Ramp",
+  "website": "https://ramp.com",
+  "description": "Finance operations platform: corporate cards, expense management, bill pay and AI spend tools that help businesses save time and money.",
+  "sectors": [
+   "Fintech",
+   "Enterprise"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$1.85B Series G",
+   "date": "2026-10-15",
+   "url": "https://ramp.com/blog/ramp-at-60-billion"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; 28 West 23rd Street per company blog)",
+  "hq_hint_url": "https://ramp.com/blog/ramp-at-60-billion",
+  "linkedin": "https://www.linkedin.com/company/ramp",
+  "careers_url": "https://ramp.com/careers",
+  "focus": [
+   "fair_finance"
+  ]
+ },
+ {
+  "id": "capitolis",
+  "name": "Capitolis",
+  "website": "https://capitolis.com",
+  "description": "Capital markets fintech for banks and institutions: capital marketplace and portfolio optimization; acquiring eSecLending.",
+  "sectors": [
+   "Fintech",
+   "Capital Markets"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$120M Series E",
+   "date": "2026-10-06",
+   "url": "https://capitolis.com/capitolis-announces-220-million-in-financing-including-120-million-series-e-at-1-9-billion-valuation-from-bank-of-america-barclays-bnp-paribas-citi-j-p-morgan-nomura-state-street-ubs-tra/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; 11 West 42nd Street per company contact)",
+  "hq_hint_url": "https://capitolis.com/capitolis-announces-220-million-in-financing-including-120-million-series-e-at-1-9-billion-valuation-from-bank-of-america-barclays-bnp-paribas-citi-j-p-morgan-nomura-state-street-ubs-tra/",
+  "linkedin": "https://www.linkedin.com/company/capitolis.com",
+  "careers_url": "https://capitolis.com/careers/",
+  "focus": [
+   "fair_finance"
+  ]
+ },
+ {
+  "id": "minerva",
+  "name": "Minerva",
+  "website": "https://www.minerva.io",
+  "description": "AI platform for consumer marketing: agentic data engineering and campaign tools that unlock first-party customer data.",
+  "sectors": [
+   "AI",
+   "Marketing"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$20M",
+   "date": "2026-06-09",
+   "url": "https://www.minerva.io/blog/introducing-minerva"
+  },
+  "hq_hint": "Brooklyn, NY (LinkedIn HQ: Brooklyn; Form D lists Brooklyn, NY)",
+  "hq_hint_url": "https://www.minerva.io/blog/introducing-minerva",
+  "linkedin": "https://www.linkedin.com/company/tryminerva",
+  "careers_url": "https://www.minerva.io/company#careers",
+  "focus": [
+   "ai_everyday"
+  ]
+ },
+ {
+  "id": "kalepa",
+  "name": "Kalepa",
+  "website": "https://www.kalepa.com",
+  "description": "AI platform that automates underwriting, pricing and portfolio management for commercial insurers.",
+  "sectors": [
+   "AI",
+   "Insurtech"
+  ],
+  "stage": "Series B",
+  "last_round": {
+   "amount": "$75M Series B",
+   "date": "2026-11-05",
+   "url": "https://alleywatch.com/2026/11/the-new-york-startup-daily-funding-report-11-5-2026/"
+  },
+  "hq_hint": "New York (AlleyWatch: 'New York-based Kalepa')",
+  "hq_hint_url": "https://alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/",
+  "linkedin": "https://www.linkedin.com/company/kalepa",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "cowboy",
+  "name": "Cowboy",
+  "website": "https://cowboy.inc",
+  "description": "App store for developers to build, deploy and monetize AI agents.",
+  "sectors": [
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$5M Seed",
+   "date": "2026-11-04",
+   "url": "https://www.businesswire.com/news/home/20261104730692/en/Cowboy-Raises-%245-Million-in-Seed-Funding-to-Help-Developers-Own-Control-and-Monetize-AI"
+  },
+  "hq_hint": "New York (Business Wire dateline NEW YORK; Dealroom: 'a New York startup')",
+  "hq_hint_url": "https://www.businesswire.com/news/home/20261104730692/en/Cowboy-Raises-%245-Million-in-Seed-Funding-to-Help-Developers-Own-Control-and-Monetize-AI",
+  "linkedin": null,
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "numica",
+  "name": "Numica",
+  "website": "https://www.numica.com",
+  "description": "Accounting and tax services for companies and individuals.",
+  "sectors": [
+   "Fintech"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$21M",
+   "date": "2026-11-07",
+   "url": "https://alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/"
+  },
+  "hq_hint": "New York (AlleyWatch: 'New York-based Numica')",
+  "hq_hint_url": "https://alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/",
+  "linkedin": "https://www.linkedin.com/company/numica",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "sentra",
+  "name": "Sentra",
+  "website": "https://www.sentra.io",
+  "description": "Data security platform that discovers, classifies and protects sensitive enterprise data.",
+  "sectors": [
+   "Security",
+   "AI"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$150M",
+   "date": "2026-11-07",
+   "url": "https://alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/"
+  },
+  "hq_hint": "New York (AlleyWatch: 'New York-based Sentra')",
+  "hq_hint_url": "https://alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/",
+  "linkedin": null,
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "earthmera",
+  "name": "EarthMera",
+  "website": "https://www.earthmera.com/en/",
+  "description": "Sustainability app where AI verifies everyday eco-actions, quantifies the CO2 saved and turns it into rewards and reportable impact data for brands and events.",
+  "sectors": [
+   "Climate",
+   "AI",
+   "Consumer"
+  ],
+  "stage": "pre-seed",
+  "last_round": {
+   "amount": "$1M Pre-seed",
+   "date": "2026-11-12",
+   "url": "https://www.trysignalbase.com/news/funding/earthmera-raises-1m-pre-seed-funding"
+  },
+  "hq_hint": "Brooklyn, NY (LinkedIn HQ: Brooklyn, New York)",
+  "hq_hint_url": "https://www.linkedin.com/company/earthmera",
+  "linkedin": "https://www.linkedin.com/company/earthmera",
+  "careers_url": null,
+  "focus": [
+   "climate",
+   "ai_everyday"
+  ]
+ },
+ {
+  "id": "ridero",
+  "name": "Ridero",
+  "website": "https://ridero.ai",
+  "description": "AI-powered auto-finance infrastructure that lets lenders and dealers offer leasing and balloon financing as more affordable alternatives to conventional car loans.",
+  "sectors": [
+   "Fintech",
+   "AI"
+  ],
+  "stage": "pre-seed",
+  "last_round": {
+   "amount": "$2.7M Pre-seed",
+   "date": "2026-11-09",
+   "url": "https://www.prnewswire.com/news-releases/ridero-raises-2-7-million-to-tackle-vehicle-affordability-through-ai-powered-financial-infrastructure-302933733.html"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; PR Newswire dateline NEW YORK)",
+  "hq_hint_url": "https://www.linkedin.com/company/rideroai",
+  "linkedin": "https://www.linkedin.com/company/rideroai",
+  "careers_url": null,
+  "focus": [
+   "fair_finance"
+  ]
+ },
+ {
+  "id": "nidus",
+  "name": "Nidus",
+  "website": "https://nidus.tech",
+  "description": "Robotics company deploying embodied-AI models on industrial robots inside US defense factories, starting with wire-harness automation.",
+  "sectors": [
+   "Robotics",
+   "AI",
+   "Defense"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$30M",
+   "date": "2026-11-10",
+   "url": "https://www.prnewswire.com/news-releases/nidus-raises-30m-to-deploy-embodied-intelligence-in-americas-defense-factories-302934756.html"
+  },
+  "hq_hint": "New York, NY (Upstarts: 'hire aggressively at its New York HQ', Flatiron office)",
+  "hq_hint_url": "https://www.upstartsmedia.com/p/nidus-ai-robotics-raises-30m",
+  "linkedin": null,
+  "careers_url": "https://nidus.tech/careers",
+  "focus": []
+ },
+ {
+  "id": "toutix",
+  "name": "Toutix",
+  "website": "https://www.toutix.com",
+  "description": "Fan intelligence platform that sits on top of existing ticketing systems so sports teams, leagues and festivals own a unified profile of each fan.",
+  "sectors": [
+   "Sports",
+   "Data",
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$3M Seed",
+   "date": "2026-11-10",
+   "url": "https://alleywatch.com/2026/11/toutix-fan-intelligence-platform-sports-fan-data-analytics-live-event-ticketing-dillane-wehbe/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York)",
+  "hq_hint_url": "https://www.linkedin.com/company/toutix",
+  "linkedin": "https://www.linkedin.com/company/toutix",
+  "careers_url": "https://www.toutix.com/careers",
+  "focus": []
+ },
+ {
+  "id": "marble-group",
+  "name": "Marble",
+  "website": "https://marblegroup.xyz",
+  "description": "Capital markets firm building an institutional trading platform for frontier markets (digital assets, prediction markets, compute) and private credit for GPU operators.",
+  "sectors": [
+   "Fintech",
+   "Crypto",
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$11M Seed",
+   "date": "2026-11-10",
+   "url": "https://www.prnewswire.com/news-releases/marble-launches-with-11m-seed-led-by-polychain-capital-to-build-institutional-frontier-markets-trading-and-ai-infrastructure-finance-302934821.html"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; SEC Form D business address New York, NY)",
+  "hq_hint_url": "https://www.linkedin.com/company/marblegroupxyz",
+  "linkedin": "https://www.linkedin.com/company/marblegroupxyz",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "hatz-ai",
+  "name": "Hatz AI",
+  "website": "https://www.hatz.ai",
+  "description": "AI operating system for small and medium-sized businesses, delivered through managed service providers (multi-tenant AI governance, custom workflows, model routing).",
+  "sectors": [
+   "AI",
+   "B2B Software"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$24M Series A",
+   "date": "2026-11-12",
+   "url": "https://www.prnewswire.com/news-releases/hatz-ai-raises-24m-series-a-to-solidify-position-as-the-ai-platform-for-managed-service-providers-and-small-and-medium-sized-businesses-302936133.html"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; PR Newswire dateline NEW YORK, Flatiron office)",
+  "hq_hint_url": "https://www.linkedin.com/company/hatz-ai",
+  "linkedin": "https://www.linkedin.com/company/hatz-ai",
+  "careers_url": "https://www.hatz.ai/about-us",
+  "focus": []
+ },
+ {
+  "id": "duet",
+  "name": "Duet",
+  "website": "https://joinduet.com",
+  "description": "Network and practice-support platform helping nurse practitioners open and run their own primary care clinics, largely in rural and underserved communities.",
+  "sectors": [
+   "Healthcare",
+   "AI"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$15M Series A",
+   "date": "2026-11-12",
+   "url": "https://www.businesswire.com/news/home/20261112435343/en/Duet-Raises-%2415M-to-Scale-Nurse-Practitioner-Owned-Clinics-Filling-Critical-Primary-Care-Gap"
+  },
+  "hq_hint": "New York, NY (Business Wire dateline NEW YORK; LinkedIn location New York, NY; careers page roles in New York City)",
+  "hq_hint_url": "https://www.businesswire.com/news/home/20261112435343/en/Duet-Raises-%2415M-to-Scale-Nurse-Practitioner-Owned-Clinics-Filling-Critical-Primary-Care-Gap",
+  "linkedin": "https://www.linkedin.com/company/joinduet",
+  "careers_url": "https://jobs.ashbyhq.com/duet",
+  "focus": []
+ },
+ {
+  "id": "axle-access",
+  "name": "Axle",
+  "website": "https://www.axleaccess.com",
+  "description": "Operating system for sell-side corporate access: conferences, roadshows, analyst marketing and expert meetings for investment banks, with AI scheduling and investor targeting.",
+  "sectors": [
+   "Fintech",
+   "AI"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$9M",
+   "date": "2026-11-12",
+   "url": "https://www.webwire.com/ViewPressRel.asp?aId=364073"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; WebWire dateline NEW YORK, NY)",
+  "hq_hint_url": "https://www.linkedin.com/company/axleaccess",
+  "linkedin": "https://www.linkedin.com/company/axleaccess",
+  "careers_url": "https://www.axleaccess.com/careers/",
+  "focus": []
+ },
+ {
+  "id": "plurai",
+  "name": "Plurai",
+  "website": "https://www.plurai.ai",
+  "description": "Simulation-based testing and self-improvement platform for AI agents: digital twins, adversarial test runs, fixes and task-specific small models.",
+  "sectors": [
+   "AI",
+   "Developer Tools"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$13M Seed",
+   "date": "2026-11-13",
+   "url": "https://securitybrief.news/story/plurai-raises-usd-13-million-for-ai-agent-testing-platform"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York City; SecurityBrief: 'The New York-based company')",
+  "hq_hint_url": "https://www.linkedin.com/company/plurai",
+  "linkedin": "https://www.linkedin.com/company/plurai",
+  "careers_url": "https://www.plurai.ai/careers",
+  "focus": []
+ },
+ {
+  "id": "the-shadery",
+  "name": "The Shadery",
+  "website": "https://theshadery.com",
+  "description": "Home goods company making motorized Roman shades with swappable, made-to-order fabric panels.",
+  "sectors": [
+   "Consumer",
+   "Home"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$3M Seed",
+   "date": "2026-11-10",
+   "url": "https://alleywatch.com/2026/11/the-shadery-motorized-roman-shades-interchangeable-fabric-smart-home-window-treatments-matt-weiler/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York, NY)",
+  "hq_hint_url": "https://www.linkedin.com/company/theshadery",
+  "linkedin": "https://www.linkedin.com/company/theshadery",
+  "careers_url": "https://careers.theshadery.com",
+  "focus": []
+ },
+ {
+  "id": "siggy",
+  "name": "Siggy",
+  "website": "https://siggymd.ai",
+  "description": "AI-enabled mental health care: daily AI check-ins and a 'Siggy Score' between visits, with licensed clinicians making every diagnosis and prescription; takes commercial insurance, free for veterans.",
+  "sectors": [
+   "Healthcare",
+   "AI",
+   "Consumer"
+  ],
+  "stage": "pre-seed",
+  "last_round": {
+   "amount": "$6M Pre-seed",
+   "date": "2026-11-05",
+   "url": "https://news.crunchbase.com/venture/nurx-journey-clinical-founders-raise-mental-health-startup-siggy/"
+  },
+  "hq_hint": "New York, NY (company site footer: 'Sigmind Inc. (SiggyMD) Headquartered in New York, NY'; Crunchbase News: 'New York-based Siggy')",
+  "hq_hint_url": "https://siggymd.ai/about/",
+  "linkedin": "https://www.linkedin.com/company/siggymd",
+  "careers_url": null,
+  "focus": [
+   "ai_everyday"
+  ]
+ },
+ {
+  "id": "accountable",
+  "name": "Accountable",
+  "website": "https://accountableusa.com",
+  "description": "Consumer tax and civic company: AI-prefilled tax filing for a flat $76 (free for people in financial hardship) plus a personalized 'taxpayer receipt' showing where your taxes go; filing launches January 2027.",
+  "sectors": [
+   "Fintech",
+   "Consumer",
+   "Civic"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$20M total (seed co-led by Acrew Capital and M13)",
+   "date": "2026-11-16",
+   "url": "https://www.prnewswire.com/news-releases/accountable-launches-to-give-power-to-american-taxpayers-302939827.html"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; press release datelined NEW YORK)",
+  "hq_hint_url": "https://www.linkedin.com/company/accountableusa",
+  "linkedin": "https://www.linkedin.com/company/accountableusa",
+  "careers_url": null,
+  "focus": [
+   "fair_finance",
+   "civic",
+   "ai_everyday"
+  ]
+ },
+ {
+  "id": "bevado",
+  "name": "Bevado",
+  "website": "https://www.bevado.com",
+  "description": "AI agents for property managers that handle leasing outreach, resident communication, maintenance coordination and follow-ups across voice, text, email and chat (formerly Frontdesk).",
+  "sectors": [
+   "Real Estate",
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$10M Seed",
+   "date": "2026-11-16",
+   "url": "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York, New York; Business Wire: 'New York City-based')",
+  "hq_hint_url": "https://www.linkedin.com/company/bevado",
+  "linkedin": "https://www.linkedin.com/company/bevado",
+  "careers_url": "https://www.bevado.com/careers",
+  "focus": []
+ },
+ {
+  "id": "hone-health",
+  "name": "Hone Health",
+  "website": "https://honehealth.com",
+  "description": "Physician-led longevity platform for men and women: at-home biomarker testing, hormone therapy and personalized care plans.",
+  "sectors": [
+   "Healthcare",
+   "Consumer"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$28M Series A extension (plus $200M growth financing from General Catalyst)",
+   "date": "2026-11-18",
+   "url": "https://www.prnewswire.com/news-releases/hone-health-raises-228m-to-expand-physician-led-longevity-care-for-men-and-women-302943964.html"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York City, NY)",
+  "hq_hint_url": "https://www.linkedin.com/company/honeyourhealth",
+  "linkedin": "https://www.linkedin.com/company/honeyourhealth",
+  "careers_url": "https://honehealth.com/careers/",
+  "focus": []
+ },
+ {
+  "id": "speakeasy-irl",
+  "name": "Speakeasy",
+  "website": "https://spkeasy.com",
+  "description": "Operating platform for live experiences and hospitality: ticketing, reservations, payments, guest CRM and direct marketing in one system, with an AI layer.",
+  "sectors": [
+   "Entertainment",
+   "Hospitality",
+   "Fintech"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$18.8M Series A",
+   "date": "2026-11-18",
+   "url": "https://www.prnewswire.com/news-releases/speakeasy-announces-18-8-million-series-a-to-power-the-growing-irl-economy-302942917.html"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York, NY; press release datelined NEW YORK)",
+  "hq_hint_url": "https://www.linkedin.com/company/speakeasy-go",
+  "linkedin": "https://www.linkedin.com/company/speakeasy-go",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "marble-restaurants",
+  "name": "Marble (restaurants)",
+  "website": "https://www.joinmarble.ai",
+  "description": "AI operating system for restaurant back-of-house: its agent drafts supplier orders, prep plans and staff schedules from inventory data and demand forecasts.",
+  "sectors": [
+   "AI",
+   "Restaurants"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$5.5M Seed",
+   "date": "2026-11-17",
+   "url": "https://joinmarble.ai/blogs/seed-announcement"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York City, New York)",
+  "hq_hint_url": "https://www.linkedin.com/company/joinmarble",
+  "linkedin": "https://www.linkedin.com/company/joinmarble",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "aiera",
+  "name": "Aiera",
+  "website": "https://aiera.com",
+  "description": "AI-enabled financial research platform giving institutions permissioned, auditable access to broker research, transcripts, filings and news; acquired by BlueMatrix.",
+  "sectors": [
+   "Fintech",
+   "AI"
+  ],
+  "stage": "acquired",
+  "acquired_by": "BlueMatrix",
+  "last_round": {
+   "amount": "Acquired by BlueMatrix",
+   "date": "2026-11-12",
+   "url": "https://www.bluematrix.com/blog/bluematrix-completes-acquisition-of-aiera"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York, NY)",
+  "hq_hint_url": "https://www.linkedin.com/company/aiera-inc",
+  "linkedin": "https://www.linkedin.com/company/aiera-inc",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "current",
+  "name": "Current",
+  "website": "https://current.com",
+  "description": "Consumer fintech for everyday Americans: mobile banking, paycheck advances, savings and credit-building tools.",
+  "sectors": [
+   "Fintech",
+   "Consumer"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$80M Series E",
+   "date": "2026-06-11",
+   "url": "https://current.com/blog/current-secures-80-million-series-e-at-1-5-billion-valuation-following-third-consecutive-year-of-70-growth/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York, NY)",
+  "hq_hint_url": "https://www.linkedin.com/company/current",
+  "linkedin": "https://www.linkedin.com/company/current",
+  "careers_url": "https://current.com/careers/",
+  "focus": [
+   "fair_finance"
+  ]
+ },
+ {
+  "id": "arva-ai",
+  "name": "Arva AI",
+  "website": "https://www.arva.ai",
+  "description": "AI agents and in-house models that handle bank back-office decisions end to end: financial crime compliance (screening, enhanced due diligence, investigations), customer onboarding, payment operations and lending.",
+  "sectors": [
+   "Fintech",
+   "AI",
+   "Compliance"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$20M Series A",
+   "date": "2026-11-17",
+   "url": "https://arva.ai/blog/arva-ai-raises-20m-series-a"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York; TradedVC: 'New York-based Arva AI')",
+  "hq_hint_url": "https://www.linkedin.com/company/arva-ai",
+  "linkedin": "https://www.linkedin.com/company/arva-ai",
+  "careers_url": "https://www.arva.ai/careers",
+  "focus": []
+ },
+ {
+  "id": "modern-industrials",
+  "name": "Modern Industrials",
+  "website": "https://www.modernindustrials.com",
+  "description": "Builds custom AI agents that automate quoting, sales, procurement and inventory work for building-materials manufacturers and distributors.",
+  "sectors": [
+   "AI",
+   "Enterprise",
+   "Industrial"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$6M Seed",
+   "date": "2026-11-19",
+   "url": "https://www.modernindustrials.com/blog/modern-industrials-raises-6m"
+  },
+  "hq_hint": "New York, NY (press release datelined NEW YORK, NY; all open roles in person in New York, NY)",
+  "hq_hint_url": "https://www.modernindustrials.com/careers",
+  "linkedin": "https://www.linkedin.com/company/modern-industrials",
+  "careers_url": "https://www.modernindustrials.com/careers",
+  "focus": []
+ },
+ {
+  "id": "vessel",
+  "name": "Vessel",
+  "website": "https://usevessel.com",
+  "description": "Helps brands donate excess inventory instead of destroying it: its GoodOS platform vets and matches nonprofits and handles freight, tracking and donation paperwork, priced below the cost of destruction (formerly Simpli).",
+  "sectors": [
+   "Climate",
+   "Logistics",
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$5M Seed",
+   "date": "2026-11-09",
+   "url": "https://www.finsmes.com/2026/11/vessel-raises-5m-in-seed-funding.html"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York, NY; FinSMEs: 'a NYC-based services-as-software company')",
+  "hq_hint_url": "https://www.linkedin.com/company/yourvessel",
+  "linkedin": "https://www.linkedin.com/company/yourvessel",
+  "careers_url": null,
+  "focus": [
+   "climate"
+  ]
+ },
+ {
+  "id": "tare",
+  "name": "Tare",
+  "website": "https://tare.ai",
+  "description": "On-chain platform for private credit: lenders originate, service, fund and invest in loans (starting with US consumer personal loans) in one system.",
+  "sectors": [
+   "Fintech",
+   "Crypto"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$13.25M Seed",
+   "date": "2026-09-16",
+   "url": "https://fortune.com/2026/09/16/exclusive-tare-13-million-blockchain-capital-private-credit-transactions-blockchain/"
+  },
+  "hq_hint": "Brooklyn, NY (company site: 97 N 10th Street, Brooklyn, NY 11249; LinkedIn HQ: New York, NY)",
+  "hq_hint_url": "https://tare.ai/",
+  "linkedin": "https://www.linkedin.com/company/tareai",
+  "careers_url": "https://tare.ai/careers/",
+  "focus": []
+ },
+ {
+  "id": "extend-cards",
+  "name": "Extend",
+  "website": "https://www.paywithextend.com",
+  "description": "Virtual card platform that lets businesses issue and manage cards through the bank card programs they already have.",
+  "sectors": [
+   "Fintech"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$3.1M (SEC filing; $3.6M offering, round type not named)",
+   "date": "2026-11-19",
+   "url": "https://www.alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-19-2026/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York, NY)",
+  "hq_hint_url": "https://www.linkedin.com/company/paywithextend",
+  "linkedin": "https://www.linkedin.com/company/paywithextend",
+  "careers_url": "https://www.paywithextend.com/careers",
+  "focus": []
+ },
+ {
+  "id": "yaven",
+  "name": "yaven",
+  "website": "https://www.yaven.ai",
+  "description": "Mac app with AI teammates for one-person businesses and freelancers: finds the next client, drafts outreach and runs the admin after the yes, keeping context on your own Mac. Came out of stealth at Betaworks Camp Demo Day (Nov 18, 2026).",
+  "sectors": [
+   "AI",
+   "Consumer",
+   "Productivity"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "unknown",
+   "date": null,
+   "url": "https://www.betaworks.com/writing/meet-the-nine-companies-building-for-the-new-agentic-economy"
+  },
+  "hq_hint": "New York, NY (company site address: 169 Madison Ave, New York, NY 10016; AlleyWatch lists it among '8 NYC Agentic Startups')",
+  "hq_hint_url": "https://www.yaven.ai/about",
+  "linkedin": "https://www.linkedin.com/company/yaven",
+  "careers_url": null,
+  "focus": [
+   "ai_everyday"
+  ]
+ }
 ]
