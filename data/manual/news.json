@@ -134,5 +134,14 @@
   "headline": "yaven comes out of stealth at Betaworks Camp Demo Day with AI teammates for one-person businesses",
   "summary": "One of eight NYC startups from Betaworks' Agentic Economy Camp; its Mac app finds clients and runs admin work for freelancers and small studios.",
   "source_url": "https://www.alleywatch.com/2026/11/betaworks-agentic-demo-day-2026/"
+ },
+ {
+  "id": "astral-acquisition-2026-03-19",
+  "date": "2026-03-19",
+  "startup_id": "astral",
+  "type": "acquisition",
+  "headline": "OpenAI agrees to acquire Astral, maker of uv and Ruff (pending close)",
+  "summary": "Announced deal; Astral's team is set to join OpenAI's Codex team after closing. Reported still pending regulatory approval as of October 2026.",
+  "source_url": "https://openai.com/index/openai-to-acquire-astral/"
  }
 ]

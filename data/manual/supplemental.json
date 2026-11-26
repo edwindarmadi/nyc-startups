@@ -1840,5 +1840,92 @@
   "focus": [
    "ai_everyday"
   ]
+ },
+ {
+  "id": "zipher",
+  "name": "Zipher",
+  "website": "https://zipher.ai",
+  "description": "AI agents that run enterprise data workloads (resource allocation, framework selection, scheduling) against customer-set performance targets and budgets.",
+  "sectors": [
+   "AI",
+   "Data Infrastructure"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$53M Seed + Series A",
+   "date": "2026-11-24",
+   "url": "https://www.businesswire.com/news/home/20261124091381/en/Zipher-Raises-%2453M-to-Rebuild-Data-Infrastructure-for-Agents-by-Agents"
+  },
+  "hq_hint": "New York, NY (company About page: 'headquartered in New York with offices in Tel Aviv')",
+  "hq_hint_url": "https://zipher.ai/about/",
+  "linkedin": "https://www.linkedin.com/company/zipher",
+  "careers_url": "https://zipher.ai/careers/",
+  "focus": []
+ },
+ {
+  "id": "verra",
+  "name": "Verra",
+  "website": "https://verra.com",
+  "description": "Institutional memory layer for consulting firms: learns from a firm's past proposals, models and decks and drafts sourced new work inside Word, Excel and PowerPoint.",
+  "sectors": [
+   "AI",
+   "Professional Services"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$5M Seed",
+   "date": "2026-11-24",
+   "url": "https://www.globenewswire.com/news-release/2026/11/24/3409336/0/en/verra-raises-5m-to-unlock-institutional-memory-for-consulting-firms.html"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York, New York; company site: all roles in person in its New York office)",
+  "hq_hint_url": "https://verra.com/company.html",
+  "linkedin": "https://www.linkedin.com/company/verrahq",
+  "careers_url": "https://verra.com/company.html#careers",
+  "focus": []
+ },
+ {
+  "id": "bayesline",
+  "name": "Bayesline",
+  "website": "https://bayesline.com",
+  "description": "GPU-powered factor-modeling and risk analytics engine for hedge funds and asset managers.",
+  "sectors": [
+   "Fintech",
+   "AI"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$4M (round type not named)",
+   "date": "2026-11-24",
+   "url": "https://www.prnewswire.com/news-releases/bayesline-closes-4-million-institutional-fundraising-round-led-by-nyca-partners-302948761.html"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York, NY; press release datelined New York)",
+  "hq_hint_url": "https://www.linkedin.com/company/bayesline",
+  "linkedin": "https://www.linkedin.com/company/bayesline",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "every",
+  "name": "Every",
+  "website": "https://every.to",
+  "description": "AI media and software company: publishes writing on AI and builds consumer AI apps (such as the Cora email assistant and Monologue dictation), plus training and consulting for teams.",
+  "sectors": [
+   "AI",
+   "Media",
+   "Consumer"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$17.5M Series A",
+   "date": "2026-11-25",
+   "url": "https://fortune.com/2026/11/25/every-raises-17-5-million-110-million-valuation-betting-venture-backed-media-can-work/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York, New York)",
+  "hq_hint_url": "https://www.linkedin.com/company/everyinc",
+  "linkedin": "https://www.linkedin.com/company/everyinc",
+  "careers_url": "https://every.to/careers",
+  "focus": [
+   "ai_everyday"
+  ]
  }
 ]

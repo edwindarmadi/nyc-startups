@@ -1,9 +1,49 @@
 {
  "meta": {
-  "last_updated": "2026-11-23",
-  "count": 283
+  "last_updated": "2026-11-26",
+  "count": 288
  },
  "items": [
+  {
+   "id": "every-funding-2026-11-25",
+   "date": "2026-11-25",
+   "startup_id": "every",
+   "type": "funding",
+   "headline": "Every raised $17.5M Series A",
+   "summary": "AI media and software company: publishes writing on AI and builds consumer AI apps (such as the Cora email assistant and Monologue dictation), plus training and consulting for teams.",
+   "source_url": "https://fortune.com/2026/11/25/every-raises-17-5-million-110-million-valuation-betting-venture-backed-media-can-work/",
+   "round": "Series A"
+  },
+  {
+   "id": "zipher-funding-2026-11-24",
+   "date": "2026-11-24",
+   "startup_id": "zipher",
+   "type": "funding",
+   "headline": "Zipher raised $53M Seed + Series A",
+   "summary": "AI agents that run enterprise data workloads (resource allocation, framework selection, scheduling) against customer-set performance targets and budgets.",
+   "source_url": "https://www.businesswire.com/news/home/20261124091381/en/Zipher-Raises-%2453M-to-Rebuild-Data-Infrastructure-for-Agents-by-Agents",
+   "round": "Series A"
+  },
+  {
+   "id": "verra-funding-2026-11-24",
+   "date": "2026-11-24",
+   "startup_id": "verra",
+   "type": "funding",
+   "headline": "Verra raised $5M Seed",
+   "summary": "Institutional memory layer for consulting firms: learns from a firm's past proposals, models and decks and drafts sourced new work inside Word, Excel and PowerPoint.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/11/24/3409336/0/en/verra-raises-5m-to-unlock-institutional-memory-for-consulting-firms.html",
+   "round": "seed"
+  },
+  {
+   "id": "bayesline-funding-2026-11-24",
+   "date": "2026-11-24",
+   "startup_id": "bayesline",
+   "type": "funding",
+   "headline": "Bayesline raised $4M (round type not named)",
+   "summary": "GPU-powered factor-modeling and risk analytics engine for hedge funds and asset managers.",
+   "source_url": "https://www.prnewswire.com/news-releases/bayesline-closes-4-million-institutional-fundraising-round-led-by-nyca-partners-302948761.html",
+   "round": "unknown"
+  },
   {
    "id": "modern-industrials-funding-2026-11-19",
    "date": "2026-11-19",
@@ -1180,7 +1220,7 @@
    "startup_id": "pace",
    "type": "funding",
    "headline": "Pace raised $46M Series B",
-   "summary": "Pace is the agentic workforce for insurance.",
+   "summary": "Pace is the AI operations partner for the world's leading insurers.",
    "source_url": "https://www.businesswire.com/news/home/20260527047143/en/Pace-Raises-%2446-Million-Series-B-to-Build-the-Next-Century-of-Insurance",
    "round": "Series B"
   },
@@ -1453,6 +1493,16 @@
    "summary": "Posh enables anyone to build an IRL community based on shared interests, while connecting consumers with the communities of people just like them.",
    "source_url": "https://www.linkedin.com/posts/avanteprice_im-excited-to-announce-poshs-37m-series-activity-7440389153164427265-6MHh?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAVW6K4BmlBkZifhsLVjLJJRFyrJJsrdIAc",
    "round": "Series B"
+  },
+  {
+   "id": "astral-acquisition-2026-03-19",
+   "date": "2026-03-19",
+   "startup_id": "astral",
+   "type": "acquisition",
+   "headline": "OpenAI agrees to acquire Astral, maker of uv and Ruff (pending close)",
+   "summary": "Announced deal; Astral's team is set to join OpenAI's Codex team after closing. Reported still pending regulatory approval as of October 2026.",
+   "source_url": "https://openai.com/index/openai-to-acquire-astral/",
+   "round": "acquired"
   },
   {
    "id": "edra-ai-funding-2026-03-18",

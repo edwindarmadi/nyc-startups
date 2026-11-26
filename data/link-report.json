@@ -1,12 +1,45 @@
 {
- "checked_at": "2026-11-23T09:02:30",
- "total": 1509,
+ "checked_at": "2026-11-26T08:52:38",
+ "total": 1526,
  "summary": {
-  "ok": 1457,
-  "blocked": 52
+  "ok": 1469,
+  "blocked": 54,
+  "dead": 1,
+  "error": 2
  },
- "dead": {},
- "errors": {},
+ "dead": {
+  "https://jobs.ashbyhq.com/astral": {
+   "status": 404,
+   "final_url": "https://jobs.ashbyhq.com/astral",
+   "state": "dead",
+   "used_by": [
+    "astral:careers_url"
+   ]
+  }
+ },
+ "errors": {
+  "https://www.businesswire.com/news/home/20250805452796/en/August-Raises-%247M-to-Deliver-Configurable-Legal-AI-to-Midsize-Firms": {
+   "status": null,
+   "error": "timed out",
+   "final_url": "https://www.businesswire.com/news/home/20250805452796/en/August-Raises-%247M-to-Deliver-Configurable-Legal-AI-to-Midsize-Firms",
+   "state": "error",
+   "used_by": [
+    "august:source:Funding announcement",
+    "august:last_round.source",
+    "news:august-funding-2025-08-05"
+   ]
+  },
+  "https://news.crunchbase.com/venture/nurx-journey-clinical-founders-raise-mental-health-startup-siggy/": {
+   "status": 504,
+   "final_url": "https://news.crunchbase.com/venture/nurx-journey-clinical-founders-raise-mental-health-startup-siggy/",
+   "state": "error",
+   "used_by": [
+    "siggy:source:Funding / news source",
+    "siggy:last_round.source",
+    "news:siggy-funding-2026-11-05"
+   ]
+  }
+ },
  "blocked": {
   "https://www.businesswire.com/news/home/20250602787210/en/AgentSmyth-Raises-%248.7M-Seed-Round-From-FinTech-Collective-Thomson-Reuters-and-Others-to-Scale-Autonomous-Agent-Platform-for-Trading-and-Investment": {
    "status": 403,
@@ -38,16 +71,6 @@
     "news:arya-health-funding-2025-10-29"
    ]
   },
-  "https://www.businesswire.com/news/home/20250805452796/en/August-Raises-%247M-to-Deliver-Configurable-Legal-AI-to-Midsize-Firms": {
-   "status": 403,
-   "final_url": "https://www.businesswire.com/news/home/20250805452796/en/August-Raises-%247M-to-Deliver-Configurable-Legal-AI-to-Midsize-Firms",
-   "state": "blocked",
-   "used_by": [
-    "august:source:Funding announcement",
-    "august:last_round.source",
-    "news:august-funding-2025-08-05"
-   ]
-  },
   "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation": {
    "status": 403,
    "final_url": "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation",
@@ -68,16 +91,6 @@
     "news:birches-health-funding-2025-09-16"
    ]
   },
-  "https://investor.upbound.com/news-releases/news-release-details/upbound-group-closes-acquisition-brigit-leading-financial-health": {
-   "status": 403,
-   "final_url": "https://investor.upbound.com/news-releases/news-release-details/upbound-group-closes-acquisition-brigit-leading-financial-health",
-   "state": "blocked",
-   "used_by": [
-    "brigit:source:Funding / news source",
-    "brigit:last_round.source",
-    "news:brigit-acquisition-2025-01-31"
-   ]
-  },
   "https://www.businesswire.com/news/home/20241029778071/en/Brightwave-Secures-15M-Series-A-to-Scale-AI-Powered-Financial-Research-Platform": {
    "status": 403,
    "final_url": "https://www.businesswire.com/news/home/20241029778071/en/Brightwave-Secures-15M-Series-A-to-Scale-AI-Powered-Financial-Research-Platform",
@@ -86,6 +99,16 @@
     "brightwave:source:Funding announcement",
     "brightwave:last_round.source",
     "news:brightwave-funding-2024-10-29"
+   ]
+  },
+  "https://investor.upbound.com/news-releases/news-release-details/upbound-group-closes-acquisition-brigit-leading-financial-health": {
+   "status": 403,
+   "final_url": "https://investor.upbound.com/news-releases/news-release-details/upbound-group-closes-acquisition-brigit-leading-financial-health",
+   "state": "blocked",
+   "used_by": [
+    "brigit:source:Funding / news source",
+    "brigit:last_round.source",
+    "news:brigit-acquisition-2025-01-31"
    ]
   },
   "https://www.axios.com/pro/health-tech-deals/2025/02/26/camber-raises-30m-medical-claims-automation-billing-rcm": {
@@ -140,6 +163,14 @@
     "news:duet-funding-2026-11-12"
    ]
   },
+  "https://www.foratravel.com/careers/jobs": {
+   "status": 429,
+   "final_url": "https://www.foratravel.com/careers/jobs",
+   "state": "blocked",
+   "used_by": [
+    "fora:careers_url"
+   ]
+  },
   "https://www.foratravel.com": {
    "status": 429,
    "final_url": "https://www.foratravel.com",
@@ -147,14 +178,6 @@
    "used_by": [
     "fora:website",
     "fora:source:Company website"
-   ]
-  },
-  "https://www.foratravel.com/careers/jobs": {
-   "status": 429,
-   "final_url": "https://www.foratravel.com/careers/jobs",
-   "state": "blocked",
-   "used_by": [
-    "fora:careers_url"
    ]
   },
   "https://www.businesswire.com/news/home/20260908463918/en/Forus-Raises-%24150M-at-a-%243B-Valuation-as-Its-AI-Network-Becomes-How-Medicine-Reaches-Patients": {
@@ -165,6 +188,16 @@
     "forus:source:Funding announcement",
     "forus:last_round.source",
     "news:forus-funding-2026-09-08"
+   ]
+  },
+  "https://www.globenewswire.com/news-release/2022/09/12/2513846/0/en/Gotham-Greens-Raises-310-Million-in-Fresh-Funding-To-Accelerate-National-Greenhouse-Expansion.html": {
+   "status": 403,
+   "final_url": "https://www.globenewswire.com/news-release/2022/09/12/2513846/0/en/Gotham-Greens-Raises-310-Million-in-Fresh-Funding-To-Accelerate-National-Greenhouse-Expansion.html",
+   "state": "blocked",
+   "used_by": [
+    "gotham-greens:source:Funding / news source",
+    "gotham-greens:last_round.source",
+    "news:gotham-greens-funding-2022-09-12"
    ]
   },
   "https://www.axios.com/pro/fintech-deals/2026/01/15/govdash-30m-government-contracts": {
@@ -212,16 +245,6 @@
    "used_by": [
     "logos:source:HQ source",
     "news:logos-launch-2026-11-02"
-   ]
-  },
-  "https://www.globenewswire.com/news-release/2022/09/12/2513846/0/en/Gotham-Greens-Raises-310-Million-in-Fresh-Funding-To-Accelerate-National-Greenhouse-Expansion.html": {
-   "status": 403,
-   "final_url": "https://www.globenewswire.com/news-release/2022/09/12/2513846/0/en/Gotham-Greens-Raises-310-Million-in-Fresh-Funding-To-Accelerate-National-Greenhouse-Expansion.html",
-   "state": "blocked",
-   "used_by": [
-    "gotham-greens:source:Funding / news source",
-    "gotham-greens:last_round.source",
-    "news:gotham-greens-funding-2022-09-12"
    ]
   },
   "https://app.dealroom.co/news/feed/melius-raises-25m-for-ai-agents-lab-handling-creative-production-busywork?__cf_chl_tk=ilwaL31Ak4vWFnauWGIuJTKJB4HQw43b.SYuo4H6NFQ-1791311275-1.0.1.1-d_i7JzjpQoMQPsE7JH2ebzzj8vThyW7B5Y73QI5vvE8": {
@@ -423,14 +446,6 @@
     "news:spade-funding-2026-03-24"
    ]
   },
-  "https://sunsethq.com/careers#open-roles": {
-   "status": 403,
-   "final_url": "https://sunsethq.com/careers#open-roles",
-   "state": "blocked",
-   "used_by": [
-    "sunset:careers_url"
-   ]
-  },
   "https://www.sunsethq.com/": {
    "status": 403,
    "final_url": "https://www.sunsethq.com/",
@@ -458,6 +473,16 @@
     "veris-ai:careers_url"
    ]
   },
+  "https://www.globenewswire.com/news-release/2026/11/24/3409336/0/en/verra-raises-5m-to-unlock-institutional-memory-for-consulting-firms.html": {
+   "status": 403,
+   "final_url": "https://www.globenewswire.com/news-release/2026/11/24/3409336/0/en/verra-raises-5m-to-unlock-institutional-memory-for-consulting-firms.html",
+   "state": "blocked",
+   "used_by": [
+    "verra:source:Funding / news source",
+    "verra:last_round.source",
+    "news:verra-funding-2026-11-24"
+   ]
+  },
   "https://www.reuters.com/technology/via-transportation-raises-493-million-us-ipo-valued-365-billion-2025-09-12/": {
    "status": 401,
    "final_url": "https://www.reuters.com/technology/via-transportation-raises-493-million-us-ipo-valued-365-billion-2025-09-12/",
@@ -466,6 +491,26 @@
     "via:source:Funding / news source",
     "via:last_round.source",
     "news:via-other-2025-09-12"
+   ]
+  },
+  "https://techfundingnews.com/vycarb-raises-5m-scale-sensor-driven-carbon-storage/": {
+   "status": 403,
+   "final_url": "https://techfundingnews.com/vycarb-raises-5m-scale-sensor-driven-carbon-storage/",
+   "state": "blocked",
+   "used_by": [
+    "vycarb:source:Funding / news source",
+    "vycarb:last_round.source",
+    "news:vycarb-funding-2025-10-06"
+   ]
+  },
+  "https://www.businesswire.com/news/home/20261124091381/en/Zipher-Raises-%2453M-to-Rebuild-Data-Infrastructure-for-Agents-by-Agents": {
+   "status": 403,
+   "final_url": "https://www.businesswire.com/news/home/20261124091381/en/Zipher-Raises-%2453M-to-Rebuild-Data-Infrastructure-for-Agents-by-Agents",
+   "state": "blocked",
+   "used_by": [
+    "zipher:source:Funding / news source",
+    "zipher:last_round.source",
+    "news:zipher-funding-2026-11-24"
    ]
   },
   "https://www.sec.gov/Archives/edgar/data/2073379/000123191926001591/0001231919-26-001591.txt": {
@@ -498,6 +543,14 @@
    "state": "blocked",
    "used_by": [
     "news:prism-data-launch-2026-10-19"
+   ]
+  },
+  "https://sunsethq.com/careers#open-roles": {
+   "status": 403,
+   "final_url": "https://sunsethq.com/careers#open-roles",
+   "state": "blocked",
+   "used_by": [
+    "sunset:careers_url"
    ]
   }
  }

@@ -159,3 +159,8 @@ Finally copy the data to the persistent store:
 S=/cursor/stores/store-35610ab0-580f-435b-810f-c5831505efc3/nyc-startups
 mkdir -p $S && cp -r data scripts UPDATE.md README.md $S/
 ```
+
+## Last run notes
+
+- **2026-11-26** — +4 companies: Zipher (Series A, $53M seed + Series A, Nov 24), Verra (seed, $5M, Nov 24), Bayesline ($4M, round type not named, Nov 24; stage left `unknown`), Every (Series A, $17.5M, Nov 25; `ai_everyday`). News: 4 funding items + OpenAI's pending Astral acquisition (Mar 19, 2026; deal not closed, so Astral's stage is unchanged). Astral's Ashby board now 404s → careers link nulled in `url_fixes.json`, feed nulled in `ats.json`. All startups.gallery company pages were re-downloaded (fetch_sources.sh only fetches missing pages; copy `raw/co` to `raw/co_prev` first, then refetch every slug) — no stage/round changes found. Jobs 3770 → 3752 (145 new, 163 closed; Dash0 42→6, Whop 30→12). Link check: 1 dead (Astral careers, fixed), 2 transient errors. Skipped: Q.security (site lists a New York mailbox address plus Tel Aviv; primary NYC base unconfirmed), Rialto (not verified).
+- Previous run: 2026-11-23 (see git log for earlier runs).
