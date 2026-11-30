@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-11-26",
-  "count": 288
+  "last_updated": "2026-11-30",
+  "count": 290
  },
  "items": [
   {
@@ -42,6 +42,16 @@
    "headline": "Bayesline raised $4M (round type not named)",
    "summary": "GPU-powered factor-modeling and risk analytics engine for hedge funds and asset managers.",
    "source_url": "https://www.prnewswire.com/news-releases/bayesline-closes-4-million-institutional-fundraising-round-led-by-nyca-partners-302948761.html",
+   "round": "unknown"
+  },
+  {
+   "id": "aivc-funding-2026-11-23",
+   "date": "2026-11-23",
+   "startup_id": "aivc",
+   "type": "funding",
+   "headline": "AIVC raised $112M strategic investment",
+   "summary": "AI Value Creation: helps companies rework operations with AI, builds tools from what works, and runs a studio that plans to start three to five new companies a year.",
+   "source_url": "https://aivc.com/release",
    "round": "unknown"
   },
   {
@@ -362,6 +372,16 @@
    "headline": "Sentra raised $150M",
    "summary": "Data security platform that discovers, classifies and protects sensitive enterprise data.",
    "source_url": "https://alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/",
+   "round": "unknown"
+  },
+  {
+   "id": "vycarb-grant-2026-11-06",
+   "date": "2026-11-06",
+   "startup_id": "vycarb",
+   "type": "funding",
+   "headline": "Vycarb awarded $2.7M Colorado Energy Office grant to deploy carbon capture and storage",
+   "summary": "Clean Air Program grant to design, install and run Vycarb's water-based carbon capture and storage system at an industrial site in Colorado.",
+   "source_url": "https://www.gasworld.com/story/colorado-awards-vycarb-2-7m-for-carbon-management-tech/2263741.article/",
    "round": "unknown"
   },
   {
@@ -751,7 +771,7 @@
    "type": "funding",
    "headline": "Modal raised $750M Series D",
    "summary": "Customers rely on Modal for instant GPU access, sub-second container starts, and native storage, so it's simple to serve low-latency inference, fine-tune models, and access production-ready sandboxes at scale.",
-   "source_url": "https://x.com/modal/status/2110379972502139213",
+   "source_url": "https://modal.com/blog/1-billion-annualized-run-rate-series-d",
    "round": "Series D"
   },
   {
@@ -1140,7 +1160,7 @@
    "startup_id": "taktile",
    "type": "funding",
    "headline": "Taktile raised $110M Series C",
-   "summary": "Taktile empowers financial institutions to quickly unlock AI-driven efficiencies across the customer lifecycle, reducing manual work while optimizing decisions and enabling seamless end-user experiences.",
+   "summary": "Taktile is the Agentic Decision Platform for banking and insurance.",
    "source_url": "https://taktile.com/series-c-announcement",
    "round": "Series C"
   },

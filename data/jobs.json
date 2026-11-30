@@ -1,12 +1,466 @@
 {
  "meta": {
-  "fetched_at": "2026-11-26T08:53:04-05:00",
-  "count": 3752,
-  "companies_with_jobs": 194,
+  "fetched_at": "2026-11-30T08:54:34-05:00",
+  "count": 3747,
+  "companies_with_jobs": 193,
   "dropped_since_last_run": 0,
   "note": "Fetched from each company's public ATS job feed. Roles no longer listed are removed on every run."
  },
  "jobs": [
+  {
+   "ext_id": "5047247101",
+   "title": "Director of Alliances",
+   "locations": [
+    "NY/CA",
+    "US - NY"
+   ],
+   "workplace": null,
+   "remote": null,
+   "department": "Sales",
+   "team": null,
+   "employment_type": null,
+   "posted": "2026-11-30",
+   "updated": "2026-11-30",
+   "url": "https://job-boards.eu.greenhouse.io/eonio/jobs/5047247101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/eonio/jobs/5047247101",
+   "id": "eon:greenhouse:5047247101",
+   "company_id": "eon",
+   "source": "greenhouse api",
+   "location_classes": [
+    "Other"
+   ],
+   "work_style": null,
+   "department_group": "Sales",
+   "seniority": "Lead/Manager+",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "1ce8ee35-348f-4d3f-ae4c-1f1439dea5f8",
+   "title": "Staff Accountant",
+   "locations": [
+    "Toronto GTA"
+   ],
+   "workplace": "Hybrid",
+   "remote": true,
+   "department": "Finance & Legal",
+   "team": "Finance & Legal",
+   "employment_type": "FullTime",
+   "posted": "2026-11-30",
+   "url": "https://jobs.ashbyhq.com/mecka.ai/1ce8ee35-348f-4d3f-ae4c-1f1439dea5f8",
+   "apply_url": "https://jobs.ashbyhq.com/mecka.ai/1ce8ee35-348f-4d3f-ae4c-1f1439dea5f8/application",
+   "compensation": "CA$65K - CA$70K",
+   "id": "mecka:ashby:1ce8ee35-348f-4d3f-ae4c-1f1439dea5f8",
+   "company_id": "mecka",
+   "source": "ashby api",
+   "location_classes": [
+    "Hybrid",
+    "Other",
+    "Remote"
+   ],
+   "work_style": "Hybrid",
+   "department_group": "Finance",
+   "seniority": "Senior",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "092daea8-24d6-43c1-b25f-d7de9089f2de",
+   "title": "Analytics Engineer — Sales & GTM",
+   "locations": [
+    "Remote – UK"
+   ],
+   "workplace": "Remote",
+   "remote": true,
+   "department": "Engineering & Product",
+   "team": "Product",
+   "employment_type": "FullTime",
+   "posted": "2026-11-30",
+   "url": "https://jobs.ashbyhq.com/nevis/092daea8-24d6-43c1-b25f-d7de9089f2de",
+   "apply_url": "https://jobs.ashbyhq.com/nevis/092daea8-24d6-43c1-b25f-d7de9089f2de/application",
+   "compensation": null,
+   "id": "nevis:ashby:092daea8-24d6-43c1-b25f-d7de9089f2de",
+   "company_id": "nevis",
+   "source": "ashby api",
+   "location_classes": [
+    "Remote"
+   ],
+   "work_style": "Remote",
+   "department_group": "Data/Analytics",
+   "seniority": "Mid",
+   "fits_edwin": true,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "15aeb908-83bc-4ab9-a5ed-fc31169c8e23",
+   "title": "Analytics Engineer — Finance",
+   "locations": [
+    "Remote – UK"
+   ],
+   "workplace": "Remote",
+   "remote": true,
+   "department": "Engineering & Product",
+   "team": "Product",
+   "employment_type": "FullTime",
+   "posted": "2026-11-30",
+   "url": "https://jobs.ashbyhq.com/nevis/15aeb908-83bc-4ab9-a5ed-fc31169c8e23",
+   "apply_url": "https://jobs.ashbyhq.com/nevis/15aeb908-83bc-4ab9-a5ed-fc31169c8e23/application",
+   "compensation": null,
+   "id": "nevis:ashby:15aeb908-83bc-4ab9-a5ed-fc31169c8e23",
+   "company_id": "nevis",
+   "source": "ashby api",
+   "location_classes": [
+    "Remote"
+   ],
+   "work_style": "Remote",
+   "department_group": "Data/Analytics",
+   "seniority": "Mid",
+   "fits_edwin": true,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "0b589844-c448-45ce-9209-67405e3d4adb",
+   "title": "Demand Generation Lead",
+   "locations": [
+    "NYC",
+    "SF"
+   ],
+   "workplace": "Hybrid",
+   "remote": true,
+   "department": "Marketing",
+   "team": "Marketing",
+   "employment_type": "FullTime",
+   "posted": "2026-11-30",
+   "url": "https://jobs.ashbyhq.com/runlayer/0b589844-c448-45ce-9209-67405e3d4adb",
+   "apply_url": "https://jobs.ashbyhq.com/runlayer/0b589844-c448-45ce-9209-67405e3d4adb/application",
+   "compensation": null,
+   "id": "runlayer:ashby:0b589844-c448-45ce-9209-67405e3d4adb",
+   "company_id": "runlayer",
+   "source": "ashby api",
+   "location_classes": [
+    "Hybrid",
+    "NYC",
+    "Other",
+    "Remote"
+   ],
+   "work_style": "Hybrid",
+   "department_group": "Marketing",
+   "seniority": "Lead/Manager+",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "a5d95df3-87bd-46f5-9347-e9a3abbab9d9",
+   "title": "Agent Strategist",
+   "locations": [
+    "New York City"
+   ],
+   "workplace": "OnSite",
+   "remote": false,
+   "department": "GTM",
+   "team": "GTM",
+   "employment_type": "FullTime",
+   "posted": "2026-11-30",
+   "url": "https://jobs.ashbyhq.com/sola/a5d95df3-87bd-46f5-9347-e9a3abbab9d9",
+   "apply_url": "https://jobs.ashbyhq.com/sola/a5d95df3-87bd-46f5-9347-e9a3abbab9d9/application",
+   "compensation": "$150K - $285K",
+   "id": "sola-ai:ashby:a5d95df3-87bd-46f5-9347-e9a3abbab9d9",
+   "company_id": "sola-ai",
+   "source": "ashby api",
+   "location_classes": [
+    "NYC"
+   ],
+   "work_style": "Onsite",
+   "department_group": "Sales",
+   "seniority": "Mid",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "5e9e948d-ca97-4938-a6a2-89048139bf4a",
+   "title": "Senior Backend Engineer - Team Optimize",
+   "locations": [
+    "Berlin Office",
+    "Iasi Office",
+    "London Office",
+    "Dublin"
+   ],
+   "workplace": "Hybrid",
+   "remote": true,
+   "department": "Engineering",
+   "team": "Engineering",
+   "employment_type": "FullTime",
+   "posted": "2026-11-30",
+   "url": "https://jobs.ashbyhq.com/taktile/5e9e948d-ca97-4938-a6a2-89048139bf4a",
+   "apply_url": "https://jobs.ashbyhq.com/taktile/5e9e948d-ca97-4938-a6a2-89048139bf4a/application",
+   "compensation": null,
+   "id": "taktile:ashby:5e9e948d-ca97-4938-a6a2-89048139bf4a",
+   "company_id": "taktile",
+   "source": "ashby api",
+   "location_classes": [
+    "Hybrid",
+    "Other",
+    "Remote"
+   ],
+   "work_style": "Hybrid",
+   "department_group": "Engineering",
+   "seniority": "Senior",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "d6551957-1628-4a09-8910-8c1fe571c8e2",
+   "title": "RevOps Engineer",
+   "locations": [
+    "Americas"
+   ],
+   "workplace": "Remote",
+   "remote": true,
+   "department": "Operations",
+   "team": "Operations",
+   "employment_type": "FullTime",
+   "posted": "2026-11-29",
+   "url": "https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2",
+   "apply_url": "https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2/application",
+   "compensation": "$71K - $195K",
+   "id": "aleph:ashby:d6551957-1628-4a09-8910-8c1fe571c8e2",
+   "company_id": "aleph",
+   "source": "ashby api",
+   "location_classes": [
+    "Other",
+    "Remote"
+   ],
+   "work_style": "Remote",
+   "department_group": "Engineering",
+   "seniority": "Mid",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "7942ceda-2f1a-47a7-a177-d37fd1216fbb",
+   "title": "GTM Engineer",
+   "locations": [
+    "New York City",
+    "San Francisco"
+   ],
+   "workplace": "OnSite",
+   "remote": false,
+   "department": "Growth",
+   "team": "Growth",
+   "employment_type": "FullTime",
+   "posted": "2026-11-29",
+   "url": "https://jobs.ashbyhq.com/corridor-advisors/7942ceda-2f1a-47a7-a177-d37fd1216fbb",
+   "apply_url": "https://jobs.ashbyhq.com/corridor-advisors/7942ceda-2f1a-47a7-a177-d37fd1216fbb/application",
+   "compensation": null,
+   "id": "corridor-advisors:ashby:7942ceda-2f1a-47a7-a177-d37fd1216fbb",
+   "company_id": "corridor-advisors",
+   "source": "ashby api",
+   "location_classes": [
+    "NYC",
+    "Other"
+   ],
+   "work_style": "Onsite",
+   "department_group": "Sales",
+   "seniority": "Mid",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "4517917009",
+   "title": "Head of People",
+   "locations": [
+    "New York, New York",
+    "New York City"
+   ],
+   "workplace": null,
+   "remote": null,
+   "department": "General and Administrative",
+   "team": null,
+   "employment_type": null,
+   "posted": "2026-11-29",
+   "updated": "2026-11-29",
+   "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4517917009",
+   "apply_url": "https://job-boards.greenhouse.io/instalilyai/jobs/4517917009",
+   "id": "instalily-ai:greenhouse:4517917009",
+   "company_id": "instalily-ai",
+   "source": "greenhouse api",
+   "location_classes": [
+    "NYC"
+   ],
+   "work_style": null,
+   "department_group": "Ops",
+   "seniority": "Lead/Manager+",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "08d45471-0427-4024-a3e9-b65142e77bcd",
+   "title": "Manager, Customer Support",
+   "locations": [
+    "New York City, NY"
+   ],
+   "workplace": "Hybrid",
+   "remote": true,
+   "department": "Customer Success",
+   "team": "Customer Success",
+   "employment_type": "FullTime",
+   "posted": "2026-11-29",
+   "url": "https://jobs.ashbyhq.com/permitflow/08d45471-0427-4024-a3e9-b65142e77bcd",
+   "apply_url": "https://jobs.ashbyhq.com/permitflow/08d45471-0427-4024-a3e9-b65142e77bcd/application",
+   "compensation": "$100K - $125K",
+   "id": "permitflow:ashby:08d45471-0427-4024-a3e9-b65142e77bcd",
+   "company_id": "permitflow",
+   "source": "ashby api",
+   "location_classes": [
+    "Hybrid",
+    "NYC",
+    "Remote"
+   ],
+   "work_style": "Hybrid",
+   "department_group": "Ops",
+   "seniority": "Lead/Manager+",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "47b446e1-5872-4d40-8e61-210fa3dc7ad8",
+   "title": "Talent Acquisition I Recruiter, Product & Design",
+   "locations": [
+    "New York City or San Francisco"
+   ],
+   "workplace": "OnSite",
+   "remote": false,
+   "department": "Talent",
+   "team": "Talent",
+   "employment_type": "FullTime",
+   "posted": "2026-11-28",
+   "url": "https://jobs.ashbyhq.com/Rogo/47b446e1-5872-4d40-8e61-210fa3dc7ad8",
+   "apply_url": "https://jobs.ashbyhq.com/Rogo/47b446e1-5872-4d40-8e61-210fa3dc7ad8/application",
+   "compensation": "$150K - $215K",
+   "id": "rogo:ashby:47b446e1-5872-4d40-8e61-210fa3dc7ad8",
+   "company_id": "rogo",
+   "source": "ashby api",
+   "location_classes": [
+    "NYC"
+   ],
+   "work_style": "Onsite",
+   "department_group": "Design",
+   "seniority": "Mid",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "cdc64667-2a73-43ed-8e22-a90ba3d1f689",
+   "title": "Staff Software Engineer",
+   "locations": [
+    "Belgrade"
+   ],
+   "workplace": "Hybrid",
+   "remote": true,
+   "department": "Engineering",
+   "team": "Engineering",
+   "employment_type": "FullTime",
+   "posted": "2026-11-27",
+   "url": "https://jobs.ashbyhq.com/rho/cdc64667-2a73-43ed-8e22-a90ba3d1f689",
+   "apply_url": "https://jobs.ashbyhq.com/rho/cdc64667-2a73-43ed-8e22-a90ba3d1f689/application",
+   "compensation": null,
+   "id": "rho:ashby:cdc64667-2a73-43ed-8e22-a90ba3d1f689",
+   "company_id": "rho",
+   "source": "ashby api",
+   "location_classes": [
+    "Hybrid",
+    "Other",
+    "Remote"
+   ],
+   "work_style": "Hybrid",
+   "department_group": "Engineering",
+   "seniority": "Senior",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "f46131a5-7fae-4c32-a345-16b75ec9c01b",
+   "title": "Growth generalist",
+   "locations": [
+    "London"
+   ],
+   "workplace": "OnSite",
+   "remote": false,
+   "department": "Marketing",
+   "team": "Marketing",
+   "employment_type": "FullTime",
+   "posted": "2026-11-27",
+   "url": "https://jobs.ashbyhq.com/SlingshotAI/f46131a5-7fae-4c32-a345-16b75ec9c01b",
+   "apply_url": "https://jobs.ashbyhq.com/SlingshotAI/f46131a5-7fae-4c32-a345-16b75ec9c01b/application",
+   "compensation": null,
+   "id": "slingshot-ai:ashby:f46131a5-7fae-4c32-a345-16b75ec9c01b",
+   "company_id": "slingshot-ai",
+   "source": "ashby api",
+   "location_classes": [
+    "Other"
+   ],
+   "work_style": "Onsite",
+   "department_group": "Ops",
+   "seniority": "Mid",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "7d143c31-1137-49aa-a9af-f6eb0777cc3f",
+   "title": "Growth",
+   "locations": [
+    "New York, NY"
+   ],
+   "workplace": "OnSite",
+   "remote": false,
+   "department": "Business",
+   "team": "Business",
+   "employment_type": "FullTime",
+   "posted": "2026-11-26",
+   "url": "https://jobs.ashbyhq.com/moment/7d143c31-1137-49aa-a9af-f6eb0777cc3f",
+   "apply_url": "https://jobs.ashbyhq.com/moment/7d143c31-1137-49aa-a9af-f6eb0777cc3f/application",
+   "compensation": "$200K - $250K",
+   "id": "moment:ashby:7d143c31-1137-49aa-a9af-f6eb0777cc3f",
+   "company_id": "moment",
+   "source": "ashby api",
+   "location_classes": [
+    "NYC"
+   ],
+   "work_style": "Onsite",
+   "department_group": "Other",
+   "seniority": "Mid",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "ext_id": "7784d5bc-5f72-4177-885e-10e2bb1e56e9",
+   "title": "Mid Forward Deployed Engineer",
+   "locations": [
+    "Barcelona"
+   ],
+   "workplace": "Hybrid",
+   "remote": true,
+   "department": "Engineering",
+   "team": "Engineering",
+   "employment_type": "FullTime",
+   "posted": "2026-11-26",
+   "url": "https://jobs.ashbyhq.com/prosper-ai/7784d5bc-5f72-4177-885e-10e2bb1e56e9",
+   "apply_url": "https://jobs.ashbyhq.com/prosper-ai/7784d5bc-5f72-4177-885e-10e2bb1e56e9/application",
+   "compensation": null,
+   "id": "prosper-ai:ashby:7784d5bc-5f72-4177-885e-10e2bb1e56e9",
+   "company_id": "prosper-ai",
+   "source": "ashby api",
+   "location_classes": [
+    "Hybrid",
+    "Other",
+    "Remote"
+   ],
+   "work_style": "Hybrid",
+   "department_group": "Engineering",
+   "seniority": "Mid",
+   "fits_edwin": false,
+   "first_seen": "2026-11-30"
+  },
   {
    "ext_id": "d978919a-c34f-4465-96f2-66b8277df894",
    "title": "Engineering Manager",
@@ -2554,34 +3008,6 @@
    "first_seen": "2026-11-26"
   },
   {
-   "ext_id": "58137c05-f703-4658-9d24-ee6d05f6e613",
-   "title": "Senior Full-Stack Engineer, Growth (React, TypeScript, Go/Java)",
-   "locations": [
-    "EMEA - Remote"
-   ],
-   "workplace": "Remote",
-   "remote": true,
-   "department": "Engineering",
-   "team": "Engineering",
-   "employment_type": "FullTime",
-   "posted": "2026-11-24",
-   "url": "https://jobs.ashbyhq.com/dash0/58137c05-f703-4658-9d24-ee6d05f6e613",
-   "apply_url": "https://jobs.ashbyhq.com/dash0/58137c05-f703-4658-9d24-ee6d05f6e613/application",
-   "compensation": null,
-   "id": "dash0:ashby:58137c05-f703-4658-9d24-ee6d05f6e613",
-   "company_id": "dash0",
-   "source": "ashby api",
-   "location_classes": [
-    "Other",
-    "Remote"
-   ],
-   "work_style": "Remote",
-   "department_group": "Engineering",
-   "seniority": "Senior",
-   "fits_edwin": false,
-   "first_seen": "2026-11-26"
-  },
-  {
    "ext_id": "4c7b10d7-ca8a-4161-b031-ce9dca0d100b",
    "title": "Practice Partnerships Associate",
    "locations": [
@@ -4246,8 +4672,8 @@
    ],
    "workplace": "OnSite",
    "remote": false,
-   "department": "Talent & People",
-   "team": "RecOps",
+   "department": "Business",
+   "team": "Business",
    "employment_type": "FullTime",
    "posted": "2026-11-23",
    "url": "https://jobs.ashbyhq.com/moment/d2770063-7510-497c-a315-40465540082a",
@@ -6214,7 +6640,7 @@
    "team": null,
    "employment_type": "Full-time",
    "posted": "2026-11-20",
-   "updated": "2026-11-25",
+   "updated": "2026-11-30",
    "url": "https://job-boards.greenhouse.io/via/jobs/8956186002",
    "apply_url": "https://job-boards.greenhouse.io/via/jobs/8956186002",
    "id": "via:greenhouse:8956186002",
@@ -10711,7 +11137,7 @@
    "team": null,
    "employment_type": null,
    "posted": "2026-11-17",
-   "updated": "2026-11-17",
+   "updated": "2026-11-27",
    "url": "https://job-boards.greenhouse.io/withcoverage/jobs/4511448009",
    "apply_url": "https://job-boards.greenhouse.io/withcoverage/jobs/4511448009",
    "id": "withcoverage:greenhouse:4511448009",
@@ -10739,7 +11165,7 @@
    "team": null,
    "employment_type": null,
    "posted": "2026-11-17",
-   "updated": "2026-11-17",
+   "updated": "2026-11-27",
    "url": "https://job-boards.greenhouse.io/withcoverage/jobs/4511449009",
    "apply_url": "https://job-boards.greenhouse.io/withcoverage/jobs/4511449009",
    "id": "withcoverage:greenhouse:4511449009",
@@ -11810,6 +12236,7 @@
    "locations": [
     "San Francisco, CA",
     "London",
+    "Washington, D.C.",
     "New York, NY"
    ],
    "workplace": "OnSite",
@@ -13696,7 +14123,7 @@
    "team": null,
    "employment_type": "Full-time",
    "posted": "2026-11-13",
-   "updated": "2026-11-13",
+   "updated": "2026-11-26",
    "url": "https://job-boards.greenhouse.io/via/jobs/8940944002",
    "apply_url": "https://job-boards.greenhouse.io/via/jobs/8940944002",
    "id": "via:greenhouse:8940944002",
@@ -13723,7 +14150,7 @@
    "team": null,
    "employment_type": "Full-time",
    "posted": "2026-11-13",
-   "updated": "2026-11-13",
+   "updated": "2026-11-26",
    "url": "https://job-boards.greenhouse.io/via/jobs/8940943002",
    "apply_url": "https://job-boards.greenhouse.io/via/jobs/8940943002",
    "id": "via:greenhouse:8940943002",
@@ -14459,35 +14886,6 @@
    "seniority": "Mid",
    "fits_edwin": false,
    "first_seen": "2026-11-16"
-  },
-  {
-   "ext_id": "671f26f5-a378-4aa5-b702-139a8d9ed9c2",
-   "title": "Senior HRBP",
-   "locations": [
-    "Toronto GTA"
-   ],
-   "workplace": "Hybrid",
-   "remote": true,
-   "department": "People",
-   "team": "People",
-   "employment_type": "FullTime",
-   "posted": "2026-11-12",
-   "url": "https://jobs.ashbyhq.com/mecka.ai/671f26f5-a378-4aa5-b702-139a8d9ed9c2",
-   "apply_url": "https://jobs.ashbyhq.com/mecka.ai/671f26f5-a378-4aa5-b702-139a8d9ed9c2/application",
-   "compensation": "CA$130K - CA$170K",
-   "id": "mecka:ashby:671f26f5-a378-4aa5-b702-139a8d9ed9c2",
-   "company_id": "mecka",
-   "source": "ashby api",
-   "location_classes": [
-    "Hybrid",
-    "Other",
-    "Remote"
-   ],
-   "work_style": "Hybrid",
-   "department_group": "Ops",
-   "seniority": "Senior",
-   "fits_edwin": false,
-   "first_seen": "2026-11-12"
   },
   {
    "ext_id": "c1187fe9-e997-43cd-acb1-dceb399d04cf",
@@ -16292,7 +16690,7 @@
    "team": null,
    "employment_type": null,
    "posted": "2026-11-10",
-   "updated": "2026-11-10",
+   "updated": "2026-11-29",
    "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4488009009",
    "apply_url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4488009009",
    "id": "daylight-security:greenhouse:4488009009",
@@ -16486,7 +16884,7 @@
    "ext_id": "4488384009",
    "title": "Senior Security Engineer",
    "locations": [
-    "United States",
+    "United States - Remote",
     "US - Remote"
    ],
    "workplace": null,
@@ -16495,7 +16893,7 @@
    "team": null,
    "employment_type": null,
    "posted": "2026-11-10",
-   "updated": "2026-11-10",
+   "updated": "2026-11-29",
    "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4488384009",
    "apply_url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4488384009",
    "id": "daylight-security:greenhouse:4488384009",
@@ -20311,35 +20709,6 @@
    "first_seen": "2026-11-09"
   },
   {
-   "ext_id": "e0c2696e-4aec-4d8f-8f05-eb3ae1bdac38",
-   "title": "Partnerships Lead",
-   "locations": [
-    "New York City",
-    "San Francisco"
-   ],
-   "workplace": "OnSite",
-   "remote": false,
-   "department": "Growth",
-   "team": "Growth",
-   "employment_type": "FullTime",
-   "posted": "2026-11-07",
-   "url": "https://jobs.ashbyhq.com/corridor-advisors/e0c2696e-4aec-4d8f-8f05-eb3ae1bdac38",
-   "apply_url": "https://jobs.ashbyhq.com/corridor-advisors/e0c2696e-4aec-4d8f-8f05-eb3ae1bdac38/application",
-   "compensation": null,
-   "id": "corridor-advisors:ashby:e0c2696e-4aec-4d8f-8f05-eb3ae1bdac38",
-   "company_id": "corridor-advisors",
-   "source": "ashby api",
-   "location_classes": [
-    "NYC",
-    "Other"
-   ],
-   "work_style": "Onsite",
-   "department_group": "Sales",
-   "seniority": "Lead/Manager+",
-   "fits_edwin": false,
-   "first_seen": "2026-11-09"
-  },
-  {
    "ext_id": "68954ef2-71b3-4133-92ca-bbd1e0d30ebd",
    "title": "Product Marketing Lead",
    "locations": [
@@ -20562,7 +20931,7 @@
    "posted": "2026-11-06",
    "url": "https://jobs.ashbyhq.com/aleph/e59ee02a-1384-4641-8155-0be29cff8e9b",
    "apply_url": "https://jobs.ashbyhq.com/aleph/e59ee02a-1384-4641-8155-0be29cff8e9b/application",
-   "compensation": "$94,000 - $225,000",
+   "compensation": "$84,600 - $247,500",
    "id": "aleph:ashby:e59ee02a-1384-4641-8155-0be29cff8e9b",
    "company_id": "aleph",
    "source": "ashby api",
@@ -21261,7 +21630,7 @@
   },
   {
    "ext_id": "7689792a-8222-4f7d-b14e-eac1e6a81251",
-   "title": "Stategic Programs and Operations, Customer Success",
+   "title": "Strategic Programs and Operations, Customer Success",
    "locations": [
     "New York City, NY"
    ],
@@ -23432,7 +23801,7 @@
   },
   {
    "ext_id": "5011971101",
-   "title": "Partner & Revenue Operations Manager",
+   "title": "Revenue Operations Manager",
    "locations": [
     "US - New York",
     "US - NY"
@@ -23443,7 +23812,7 @@
    "team": null,
    "employment_type": null,
    "posted": "2026-11-04",
-   "updated": "2026-11-04",
+   "updated": "2026-11-29",
    "url": "https://job-boards.eu.greenhouse.io/eonio/jobs/5011971101",
    "apply_url": "https://job-boards.eu.greenhouse.io/eonio/jobs/5011971101",
    "id": "eon:greenhouse:5011971101",
@@ -24847,7 +25216,7 @@
    "team": null,
    "employment_type": null,
    "posted": "2026-11-03",
-   "updated": "2026-11-03",
+   "updated": "2026-11-27",
    "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6240857004",
    "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6240857004",
    "id": "grafana-labs:greenhouse:6240857004",
@@ -28548,33 +28917,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "ext_id": "8ca619a2-0179-4bef-b27e-22804b383c38",
-   "title": "Sr. Accountant",
-   "locations": [
-    "Remote (US)"
-   ],
-   "workplace": null,
-   "remote": null,
-   "department": "Finance",
-   "team": "Finance",
-   "employment_type": "FullTime",
-   "posted": "2026-10-29",
-   "url": "https://jobs.ashbyhq.com/cruxclimate/8ca619a2-0179-4bef-b27e-22804b383c38",
-   "apply_url": "https://jobs.ashbyhq.com/cruxclimate/8ca619a2-0179-4bef-b27e-22804b383c38/application",
-   "compensation": null,
-   "id": "crux:ashby:8ca619a2-0179-4bef-b27e-22804b383c38",
-   "company_id": "crux",
-   "source": "ashby api",
-   "location_classes": [
-    "Remote"
-   ],
-   "work_style": null,
-   "department_group": "Finance",
-   "seniority": "Senior",
-   "fits_edwin": false,
-   "first_seen": "2026-11-02"
-  },
-  {
    "ext_id": "e1424629-11fb-4ce2-8008-2ce3a6a73243",
    "title": "Product Marketing Manager",
    "locations": [
@@ -28871,35 +29213,6 @@
    "seniority": "Mid",
    "fits_edwin": false,
    "first_seen": "2026-11-09"
-  },
-  {
-   "ext_id": "6238413004",
-   "title": "Regional Vice President, Central | Remote |",
-   "locations": [
-    "United States (Remote)",
-    "USA (Remote)"
-   ],
-   "workplace": null,
-   "remote": null,
-   "department": "Sales (North & South America)",
-   "team": null,
-   "employment_type": null,
-   "posted": "2026-10-29",
-   "updated": "2026-10-29",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6238413004",
-   "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6238413004",
-   "id": "grafana-labs:greenhouse:6238413004",
-   "company_id": "grafana-labs",
-   "source": "greenhouse api",
-   "location_classes": [
-    "Other",
-    "Remote"
-   ],
-   "work_style": null,
-   "department_group": "Sales",
-   "seniority": "Lead/Manager+",
-   "fits_edwin": false,
-   "first_seen": "2026-11-02"
   },
   {
    "ext_id": "6226523004",
@@ -32390,33 +32703,6 @@
    "first_seen": "2026-11-05"
   },
   {
-   "ext_id": "c73a94e6-5e4c-4063-8f5a-fffb78255e72",
-   "title": "Talent Acquisition | Coordinator",
-   "locations": [
-    "London"
-   ],
-   "workplace": null,
-   "remote": null,
-   "department": "Talent",
-   "team": "Talent",
-   "employment_type": "FullTime",
-   "posted": "2026-10-26",
-   "url": "https://jobs.ashbyhq.com/Rogo/c73a94e6-5e4c-4063-8f5a-fffb78255e72",
-   "apply_url": "https://jobs.ashbyhq.com/Rogo/c73a94e6-5e4c-4063-8f5a-fffb78255e72/application",
-   "compensation": null,
-   "id": "rogo:ashby:c73a94e6-5e4c-4063-8f5a-fffb78255e72",
-   "company_id": "rogo",
-   "source": "ashby api",
-   "location_classes": [
-    "Other"
-   ],
-   "work_style": null,
-   "department_group": "Ops",
-   "seniority": "Mid",
-   "fits_edwin": false,
-   "first_seen": "2026-10-29"
-  },
-  {
    "ext_id": "410855d9-1cca-4098-983c-32cd469f0631",
    "title": "Product Manager - Learning & Enablement",
    "locations": [
@@ -32712,7 +32998,7 @@
    "team": null,
    "employment_type": "Full-time",
    "posted": "2026-10-26",
-   "updated": "2026-11-13",
+   "updated": "2026-11-26",
    "url": "https://job-boards.greenhouse.io/via/jobs/8911305002",
    "apply_url": "https://job-boards.greenhouse.io/via/jobs/8911305002",
    "id": "via:greenhouse:8911305002",
@@ -35579,7 +35865,7 @@
    "team": null,
    "employment_type": null,
    "posted": "2026-10-21",
-   "updated": "2026-11-18",
+   "updated": "2026-11-27",
    "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6229352004",
    "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6229352004",
    "id": "grafana-labs:greenhouse:6229352004",
@@ -35608,7 +35894,7 @@
    "team": null,
    "employment_type": null,
    "posted": "2026-10-21",
-   "updated": "2026-11-18",
+   "updated": "2026-11-27",
    "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6229350004",
    "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6229350004",
    "id": "grafana-labs:greenhouse:6229350004",
@@ -37570,34 +37856,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "ext_id": "5009485101",
-   "title": "Senior Research Scientist, AI & Data Systems",
-   "locations": [
-    "Tel-Aviv, Israel",
-    "Tel Aviv"
-   ],
-   "workplace": null,
-   "remote": null,
-   "department": "R&D",
-   "team": null,
-   "employment_type": null,
-   "posted": "2026-10-19",
-   "updated": "2026-10-19",
-   "url": "https://job-boards.eu.greenhouse.io/eonio/jobs/5009485101",
-   "apply_url": "https://job-boards.eu.greenhouse.io/eonio/jobs/5009485101",
-   "id": "eon:greenhouse:5009485101",
-   "company_id": "eon",
-   "source": "greenhouse api",
-   "location_classes": [
-    "Other"
-   ],
-   "work_style": null,
-   "department_group": "Engineering",
-   "seniority": "Senior",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
    "ext_id": "am9icG9zdDqcisYyzrL12qngvawH8cux",
    "title": "Care Advocate I",
    "locations": [
@@ -38489,33 +38747,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "ext_id": "8296139",
-   "title": "Senior Data Engineer",
-   "locations": [
-    "Remote"
-   ],
-   "workplace": null,
-   "remote": null,
-   "department": "Active Engineering",
-   "team": null,
-   "employment_type": null,
-   "posted": "2026-10-18",
-   "updated": "2026-11-13",
-   "url": "https://job-boards.greenhouse.io/clearstreet/jobs/8296139",
-   "apply_url": "https://job-boards.greenhouse.io/clearstreet/jobs/8296139",
-   "id": "clear-street:greenhouse:8296139",
-   "company_id": "clear-street",
-   "source": "greenhouse api",
-   "location_classes": [
-    "Remote"
-   ],
-   "work_style": null,
-   "department_group": "Data/Analytics",
-   "seniority": "Senior",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
    "ext_id": "8296144",
    "title": "Senior Growth Data Scientist",
    "locations": [
@@ -38631,7 +38862,7 @@
    "ext_id": "d25bdce6-a34c-48b5-85b1-48625836e8ec",
    "title": "Talent Acquisition | Recruiter, Engineering",
    "locations": [
-    "San Francisco"
+    "New York City or San Francisco"
    ],
    "workplace": "OnSite",
    "remote": false,
@@ -38641,12 +38872,12 @@
    "posted": "2026-10-18",
    "url": "https://jobs.ashbyhq.com/Rogo/d25bdce6-a34c-48b5-85b1-48625836e8ec",
    "apply_url": "https://jobs.ashbyhq.com/Rogo/d25bdce6-a34c-48b5-85b1-48625836e8ec/application",
-   "compensation": "$120K - $180K",
+   "compensation": "$140K - $215K",
    "id": "rogo:ashby:d25bdce6-a34c-48b5-85b1-48625836e8ec",
    "company_id": "rogo",
    "source": "ashby api",
    "location_classes": [
-    "Other"
+    "NYC"
    ],
    "work_style": "Onsite",
    "department_group": "Engineering",
@@ -41469,34 +41700,6 @@
     "Remote"
    ],
    "work_style": "Hybrid",
-   "department_group": "Sales",
-   "seniority": "Mid",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
-   "ext_id": "8273561",
-   "title": "Electronic Sales Trader & Client Support",
-   "locations": [
-    "London, UK",
-    "London"
-   ],
-   "workplace": null,
-   "remote": null,
-   "department": "Electronic Execution Services",
-   "team": null,
-   "employment_type": null,
-   "posted": "2026-10-13",
-   "updated": "2026-11-13",
-   "url": "https://job-boards.greenhouse.io/clearstreet/jobs/8273561",
-   "apply_url": "https://job-boards.greenhouse.io/clearstreet/jobs/8273561",
-   "id": "clear-street:greenhouse:8273561",
-   "company_id": "clear-street",
-   "source": "greenhouse api",
-   "location_classes": [
-    "Other"
-   ],
-   "work_style": null,
    "department_group": "Sales",
    "seniority": "Mid",
    "fits_edwin": false,
@@ -51363,35 +51566,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "ext_id": "e783bc49-3255-4e63-ad3e-3cb7a3c117a9",
-   "title": "Senior Product Manager - Compliance",
-   "locations": [
-    "New York, NY"
-   ],
-   "workplace": "Hybrid",
-   "remote": true,
-   "department": "Technology and Product",
-   "team": "Product",
-   "employment_type": "FullTime",
-   "posted": "2026-09-24",
-   "url": "https://jobs.ashbyhq.com/rain/e783bc49-3255-4e63-ad3e-3cb7a3c117a9",
-   "apply_url": "https://jobs.ashbyhq.com/rain/e783bc49-3255-4e63-ad3e-3cb7a3c117a9/application",
-   "compensation": "$200K - $250K",
-   "id": "rain-xyz:ashby:e783bc49-3255-4e63-ad3e-3cb7a3c117a9",
-   "company_id": "rain-xyz",
-   "source": "ashby api",
-   "location_classes": [
-    "Hybrid",
-    "NYC",
-    "Remote"
-   ],
-   "work_style": "Hybrid",
-   "department_group": "Compliance/Risk/Legal",
-   "seniority": "Senior",
-   "fits_edwin": true,
-   "first_seen": "2026-10-21"
-  },
-  {
    "ext_id": "ebb80f27-8c49-439c-8b5f-b3c1b889893e",
    "title": "Senior Product Manager - Agentic Payments",
    "locations": [
@@ -52896,33 +53070,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "ext_id": "2b005e79-b023-4bf2-9cc9-41b5520fd62b",
-   "title": "Founding Advisory Lead",
-   "locations": [
-    "New York City"
-   ],
-   "workplace": "OnSite",
-   "remote": false,
-   "department": "Sales",
-   "team": "Sales",
-   "employment_type": "FullTime",
-   "posted": "2026-09-22",
-   "url": "https://jobs.ashbyhq.com/corridor-advisors/2b005e79-b023-4bf2-9cc9-41b5520fd62b",
-   "apply_url": "https://jobs.ashbyhq.com/corridor-advisors/2b005e79-b023-4bf2-9cc9-41b5520fd62b/application",
-   "compensation": null,
-   "id": "corridor-advisors:ashby:2b005e79-b023-4bf2-9cc9-41b5520fd62b",
-   "company_id": "corridor-advisors",
-   "source": "ashby api",
-   "location_classes": [
-    "NYC"
-   ],
-   "work_style": "Onsite",
-   "department_group": "Ops",
-   "seniority": "Lead/Manager+",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
    "ext_id": "4409284009",
    "title": "Cloud FinOps Engineer",
    "locations": [
@@ -54307,34 +54454,6 @@
    "work_style": "Onsite",
    "department_group": "Design",
    "seniority": "Senior",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
-   "ext_id": "8213036",
-   "title": "Associate Director - International Tax",
-   "locations": [
-    "London, UK",
-    "London"
-   ],
-   "workplace": null,
-   "remote": null,
-   "department": "Finance",
-   "team": null,
-   "employment_type": null,
-   "posted": "2026-09-18",
-   "updated": "2026-11-13",
-   "url": "https://job-boards.greenhouse.io/clearstreet/jobs/8213036",
-   "apply_url": "https://job-boards.greenhouse.io/clearstreet/jobs/8213036",
-   "id": "clear-street:greenhouse:8213036",
-   "company_id": "clear-street",
-   "source": "greenhouse api",
-   "location_classes": [
-    "Other"
-   ],
-   "work_style": null,
-   "department_group": "Finance",
-   "seniority": "Lead/Manager+",
    "fits_edwin": false,
    "first_seen": "2026-10-21"
   },
@@ -56719,33 +56838,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "ext_id": "3c29a47d-d0f0-4596-a739-4712bcf951c5",
-   "title": "Senior Software Engineer, Fullstack",
-   "locations": [
-    "New York City"
-   ],
-   "workplace": "OnSite",
-   "remote": false,
-   "department": "Engineering",
-   "team": "Engineering",
-   "employment_type": "FullTime",
-   "posted": "2026-09-15",
-   "url": "https://jobs.ashbyhq.com/posh/3c29a47d-d0f0-4596-a739-4712bcf951c5",
-   "apply_url": "https://jobs.ashbyhq.com/posh/3c29a47d-d0f0-4596-a739-4712bcf951c5/application",
-   "compensation": "$190K - $225K",
-   "id": "posh:ashby:3c29a47d-d0f0-4596-a739-4712bcf951c5",
-   "company_id": "posh",
-   "source": "ashby api",
-   "location_classes": [
-    "NYC"
-   ],
-   "work_style": "Onsite",
-   "department_group": "Engineering",
-   "seniority": "Senior",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
    "ext_id": "7fd0e6c9-202b-44ad-9742-4284b69b88a1",
    "title": "Technical Consultant, Enterprise",
    "locations": [
@@ -57131,7 +57223,7 @@
    "team": null,
    "employment_type": null,
    "posted": "2026-09-14",
-   "updated": "2026-11-17",
+   "updated": "2026-11-27",
    "url": "https://job-boards.greenhouse.io/coast/jobs/6191583004",
    "apply_url": "https://job-boards.greenhouse.io/coast/jobs/6191583004",
    "id": "coast:greenhouse:6191583004",
@@ -59968,7 +60060,7 @@
   },
   {
    "ext_id": "a0c00505-eb26-4f61-ab30-062ff38cfef4",
-   "title": "Senior Analytics Engineer",
+   "title": "Analytics Engineer",
    "locations": [
     "Americas"
    ],
@@ -59980,7 +60072,7 @@
    "posted": "2026-09-05",
    "url": "https://jobs.ashbyhq.com/aleph/a0c00505-eb26-4f61-ab30-062ff38cfef4",
    "apply_url": "https://jobs.ashbyhq.com/aleph/a0c00505-eb26-4f61-ab30-062ff38cfef4/application",
-   "compensation": "$86K - $192K",
+   "compensation": "$55K - $225K",
    "id": "aleph:ashby:a0c00505-eb26-4f61-ab30-062ff38cfef4",
    "company_id": "aleph",
    "source": "ashby api",
@@ -59990,7 +60082,7 @@
    ],
    "work_style": "Remote",
    "department_group": "Data/Analytics",
-   "seniority": "Senior",
+   "seniority": "Mid",
    "fits_edwin": true,
    "first_seen": "2026-10-21"
   },
@@ -62388,7 +62480,7 @@
    "posted": "2026-08-28",
    "url": "https://jobs.ashbyhq.com/aleph/081d568c-acbb-45de-aea3-027238f5c010",
    "apply_url": "https://jobs.ashbyhq.com/aleph/081d568c-acbb-45de-aea3-027238f5c010/application",
-   "compensation": "$94,000 - $225,000",
+   "compensation": "$84,600 - $247,500",
    "id": "aleph:ashby:081d568c-acbb-45de-aea3-027238f5c010",
    "company_id": "aleph",
    "source": "ashby api",
@@ -62572,33 +62664,6 @@
    "work_style": "Hybrid",
    "department_group": "Data/Analytics",
    "seniority": "Senior",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
-   "ext_id": "32942a08-ece5-45d2-877f-6184903e6277",
-   "title": "Event Marketing Manager",
-   "locations": [
-    "New York City Office"
-   ],
-   "workplace": null,
-   "remote": null,
-   "department": "Marketing",
-   "team": "Marketing",
-   "employment_type": "FullTime",
-   "posted": "2026-08-28",
-   "url": "https://jobs.ashbyhq.com/tennr/32942a08-ece5-45d2-877f-6184903e6277",
-   "apply_url": "https://jobs.ashbyhq.com/tennr/32942a08-ece5-45d2-877f-6184903e6277/application",
-   "compensation": "$115K - $130K",
-   "id": "tennr:ashby:32942a08-ece5-45d2-877f-6184903e6277",
-   "company_id": "tennr",
-   "source": "ashby api",
-   "location_classes": [
-    "NYC"
-   ],
-   "work_style": null,
-   "department_group": "Marketing",
-   "seniority": "Mid",
    "fits_edwin": false,
    "first_seen": "2026-10-21"
   },
@@ -66313,8 +66378,8 @@
    ],
    "workplace": "OnSite",
    "remote": false,
-   "department": "Revenue & Growth",
-   "team": "GTM",
+   "department": "Business",
+   "team": "Business",
    "employment_type": "FullTime",
    "posted": "2026-08-17",
    "url": "https://jobs.ashbyhq.com/moment/752a96ec-5ad1-456e-a98d-6c64c6dfa256",
@@ -74096,34 +74161,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "ext_id": "8076824",
-   "title": "Prime Brokerage Risk Manager",
-   "locations": [
-    "London, UK",
-    "London"
-   ],
-   "workplace": null,
-   "remote": null,
-   "department": "Clear Street UK",
-   "team": null,
-   "employment_type": null,
-   "posted": "2026-07-21",
-   "updated": "2026-11-13",
-   "url": "https://job-boards.greenhouse.io/clearstreet/jobs/8076824",
-   "apply_url": "https://job-boards.greenhouse.io/clearstreet/jobs/8076824",
-   "id": "clear-street:greenhouse:8076824",
-   "company_id": "clear-street",
-   "source": "greenhouse api",
-   "location_classes": [
-    "Other"
-   ],
-   "work_style": null,
-   "department_group": "Compliance/Risk/Legal",
-   "seniority": "Lead/Manager+",
-   "fits_edwin": true,
-   "first_seen": "2026-10-21"
-  },
-  {
    "ext_id": "4303446009",
    "title": "Senior Security Engineer",
    "locations": [
@@ -75065,33 +75102,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "ext_id": "3416f8b8-2113-4aea-b8f0-eefa0a8d4f52",
-   "title": "Talent Acquisition | Recruiter, GTM",
-   "locations": [
-    "London"
-   ],
-   "workplace": null,
-   "remote": null,
-   "department": "Talent",
-   "team": "Talent",
-   "employment_type": "FullTime",
-   "posted": "2026-07-17",
-   "url": "https://jobs.ashbyhq.com/Rogo/3416f8b8-2113-4aea-b8f0-eefa0a8d4f52",
-   "apply_url": "https://jobs.ashbyhq.com/Rogo/3416f8b8-2113-4aea-b8f0-eefa0a8d4f52/application",
-   "compensation": null,
-   "id": "rogo:ashby:3416f8b8-2113-4aea-b8f0-eefa0a8d4f52",
-   "company_id": "rogo",
-   "source": "ashby api",
-   "location_classes": [
-    "Other"
-   ],
-   "work_style": null,
-   "department_group": "Sales",
-   "seniority": "Mid",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
    "ext_id": "6335ebaf-54e2-49ae-bc50-4a686de55d9e",
    "title": "Strategic Account Manager",
    "locations": [
@@ -75481,7 +75491,7 @@
   },
   {
    "ext_id": "42b07c82-ae72-4116-a9d6-b202be4eb1f3",
-   "title": "Legal Counsel",
+   "title": "Founding Legal Counsel",
    "locations": [
     "New York"
    ],
@@ -76919,33 +76929,6 @@
    "work_style": "Remote",
    "department_group": "Ops",
    "seniority": "Mid",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
-   "ext_id": "59a984a1-ece4-4b88-a9ec-7f5cff58623b",
-   "title": "Chief Medical Officer",
-   "locations": [
-    "New York, New York"
-   ],
-   "workplace": "OnSite",
-   "remote": false,
-   "department": "Clinical",
-   "team": "Clinical",
-   "employment_type": "FullTime",
-   "posted": "2026-07-07",
-   "url": "https://jobs.ashbyhq.com/hellohera/59a984a1-ece4-4b88-a9ec-7f5cff58623b",
-   "apply_url": "https://jobs.ashbyhq.com/hellohera/59a984a1-ece4-4b88-a9ec-7f5cff58623b/application",
-   "compensation": "$300K - $400K",
-   "id": "hera:ashby:59a984a1-ece4-4b88-a9ec-7f5cff58623b",
-   "company_id": "hera",
-   "source": "ashby api",
-   "location_classes": [
-    "NYC"
-   ],
-   "work_style": "Onsite",
-   "department_group": "Ops",
-   "seniority": "Lead/Manager+",
    "fits_edwin": false,
    "first_seen": "2026-10-21"
   },
@@ -79754,33 +79737,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "ext_id": "c5cc6bf7-7ec7-429b-bdab-96319944b226",
-   "title": "Senior Engineering Manager, Database",
-   "locations": [
-    "Remote"
-   ],
-   "workplace": "Remote",
-   "remote": true,
-   "department": "Engineering",
-   "team": "Database",
-   "employment_type": "FullTime",
-   "posted": "2026-06-24",
-   "url": "https://jobs.ashbyhq.com/TigerData/c5cc6bf7-7ec7-429b-bdab-96319944b226",
-   "apply_url": "https://jobs.ashbyhq.com/TigerData/c5cc6bf7-7ec7-429b-bdab-96319944b226/application",
-   "compensation": null,
-   "id": "timescale:ashby:c5cc6bf7-7ec7-429b-bdab-96319944b226",
-   "company_id": "timescale",
-   "source": "ashby api",
-   "location_classes": [
-    "Remote"
-   ],
-   "work_style": "Remote",
-   "department_group": "Engineering",
-   "seniority": "Lead/Manager+",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
    "ext_id": "0aac5f4a-ea5e-42bd-a2e2-46e96597c3b2",
    "title": "Clinical Recruiter",
    "locations": [
@@ -81041,33 +80997,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "ext_id": "8598325002",
-   "title": "Talent Acquisition Partner, Engineering",
-   "locations": [
-    "London"
-   ],
-   "workplace": null,
-   "remote": null,
-   "department": "People Operations",
-   "team": null,
-   "employment_type": "Full-time",
-   "posted": "2026-06-18",
-   "updated": "2026-10-01",
-   "url": "https://job-boards.greenhouse.io/via/jobs/8598325002",
-   "apply_url": "https://job-boards.greenhouse.io/via/jobs/8598325002",
-   "id": "via:greenhouse:8598325002",
-   "company_id": "via",
-   "source": "greenhouse api",
-   "location_classes": [
-    "Other"
-   ],
-   "work_style": null,
-   "department_group": "Engineering",
-   "seniority": "Mid",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
    "ext_id": "8598326002",
    "title": "Talent Acquisition Principal, Engineering & Product",
    "locations": [
@@ -81087,6 +81016,33 @@
    "source": "greenhouse api",
    "location_classes": [
     "NYC"
+   ],
+   "work_style": null,
+   "department_group": "Engineering",
+   "seniority": "Lead/Manager+",
+   "fits_edwin": false,
+   "first_seen": "2026-10-21"
+  },
+  {
+   "ext_id": "8598325002",
+   "title": "Talent Acquisition Principal, Engineering & Product",
+   "locations": [
+    "London"
+   ],
+   "workplace": null,
+   "remote": null,
+   "department": "People Operations",
+   "team": null,
+   "employment_type": "Full-time",
+   "posted": "2026-06-18",
+   "updated": "2026-11-26",
+   "url": "https://job-boards.greenhouse.io/via/jobs/8598325002",
+   "apply_url": "https://job-boards.greenhouse.io/via/jobs/8598325002",
+   "id": "via:greenhouse:8598325002",
+   "company_id": "via",
+   "source": "greenhouse api",
+   "location_classes": [
+    "Other"
    ],
    "work_style": null,
    "department_group": "Engineering",
@@ -85453,8 +85409,8 @@
    ],
    "workplace": "OnSite",
    "remote": false,
-   "department": "Operations",
-   "team": "Operations",
+   "department": "Business",
+   "team": "Business",
    "employment_type": "FullTime",
    "posted": "2026-05-20",
    "url": "https://jobs.ashbyhq.com/moment/707c9117-1b1e-4260-96b3-28f735f7d840",
@@ -85561,8 +85517,8 @@
    ],
    "workplace": "OnSite",
    "remote": false,
-   "department": "Operations",
-   "team": "Operations",
+   "department": "Business",
+   "team": "Business",
    "employment_type": "FullTime",
    "posted": "2026-05-20",
    "url": "https://jobs.ashbyhq.com/moment/9a3a451a-43bf-42cd-9c24-78e309c07104",
@@ -85588,7 +85544,7 @@
    ],
    "workplace": "OnSite",
    "remote": false,
-   "department": "Compliance",
+   "department": "Security",
    "team": "Security",
    "employment_type": "FullTime",
    "posted": "2026-05-20",
@@ -98651,7 +98607,7 @@
    "team": null,
    "employment_type": null,
    "posted": "2025-11-04",
-   "updated": "2026-11-25",
+   "updated": "2026-11-30",
    "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/5697434004",
    "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/5697434004",
    "id": "grafana-labs:greenhouse:5697434004",
@@ -100927,33 +100883,6 @@
    ],
    "work_style": "Onsite",
    "department_group": "Other",
-   "seniority": "Mid",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
-   "ext_id": "616173d6-f7ff-492e-a9d8-9f58ba5a0242",
-   "title": "Talent Acquisition | Recruiter, Engineering",
-   "locations": [
-    "New York City"
-   ],
-   "workplace": "OnSite",
-   "remote": false,
-   "department": "Talent",
-   "team": "Talent",
-   "employment_type": "FullTime",
-   "posted": "2025-08-12",
-   "url": "https://jobs.ashbyhq.com/Rogo/616173d6-f7ff-492e-a9d8-9f58ba5a0242",
-   "apply_url": "https://jobs.ashbyhq.com/Rogo/616173d6-f7ff-492e-a9d8-9f58ba5a0242/application",
-   "compensation": "$120K - $180K",
-   "id": "rogo:ashby:616173d6-f7ff-492e-a9d8-9f58ba5a0242",
-   "company_id": "rogo",
-   "source": "ashby api",
-   "location_classes": [
-    "NYC"
-   ],
-   "work_style": "Onsite",
-   "department_group": "Engineering",
    "seniority": "Mid",
    "fits_edwin": false,
    "first_seen": "2026-10-21"
@@ -103714,7 +103643,7 @@
    "team": null,
    "employment_type": "Full-time",
    "posted": "2025-02-21",
-   "updated": "2026-11-13",
+   "updated": "2026-11-27",
    "url": "https://job-boards.greenhouse.io/via/jobs/7876174002",
    "apply_url": "https://job-boards.greenhouse.io/via/jobs/7876174002",
    "id": "via:greenhouse:7876174002",
@@ -104399,60 +104328,6 @@
    "work_style": null,
    "department_group": "Design",
    "seniority": "Lead/Manager+",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
-   "ext_id": "db3c6bde-5ff8-4234-9425-1ee8cf93c97e",
-   "title": "Staff ML Engineer",
-   "locations": [
-    "New York Office"
-   ],
-   "workplace": "OnSite",
-   "remote": false,
-   "department": "Engineering",
-   "team": "Engineering",
-   "employment_type": "FullTime",
-   "posted": "2024-09-17",
-   "url": "https://jobs.ashbyhq.com/espresso/db3c6bde-5ff8-4234-9425-1ee8cf93c97e",
-   "apply_url": "https://jobs.ashbyhq.com/espresso/db3c6bde-5ff8-4234-9425-1ee8cf93c97e/application",
-   "compensation": "$225K - $450K",
-   "id": "espresso-ai:ashby:db3c6bde-5ff8-4234-9425-1ee8cf93c97e",
-   "company_id": "espresso-ai",
-   "source": "ashby api",
-   "location_classes": [
-    "NYC"
-   ],
-   "work_style": "Onsite",
-   "department_group": "Engineering",
-   "seniority": "Senior",
-   "fits_edwin": false,
-   "first_seen": "2026-10-21"
-  },
-  {
-   "ext_id": "26a0e977-4d76-4172-b6de-1226cde1562f",
-   "title": "Staff Infrastructure Engineer",
-   "locations": [
-    "New York Office"
-   ],
-   "workplace": "OnSite",
-   "remote": false,
-   "department": "Engineering",
-   "team": "Engineering",
-   "employment_type": "FullTime",
-   "posted": "2024-09-17",
-   "url": "https://jobs.ashbyhq.com/espresso/26a0e977-4d76-4172-b6de-1226cde1562f",
-   "apply_url": "https://jobs.ashbyhq.com/espresso/26a0e977-4d76-4172-b6de-1226cde1562f/application",
-   "compensation": "$225K - $450K",
-   "id": "espresso-ai:ashby:26a0e977-4d76-4172-b6de-1226cde1562f",
-   "company_id": "espresso-ai",
-   "source": "ashby api",
-   "location_classes": [
-    "NYC"
-   ],
-   "work_style": "Onsite",
-   "department_group": "Engineering",
-   "seniority": "Senior",
    "fits_edwin": false,
    "first_seen": "2026-10-21"
   },

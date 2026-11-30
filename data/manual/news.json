@@ -143,5 +143,14 @@
   "headline": "OpenAI agrees to acquire Astral, maker of uv and Ruff (pending close)",
   "summary": "Announced deal; Astral's team is set to join OpenAI's Codex team after closing. Reported still pending regulatory approval as of October 2026.",
   "source_url": "https://openai.com/index/openai-to-acquire-astral/"
+ },
+ {
+  "id": "vycarb-grant-2026-11-06",
+  "date": "2026-11-06",
+  "startup_id": "vycarb",
+  "type": "funding",
+  "headline": "Vycarb awarded $2.7M Colorado Energy Office grant to deploy carbon capture and storage",
+  "summary": "Clean Air Program grant to design, install and run Vycarb's water-based carbon capture and storage system at an industrial site in Colorado.",
+  "source_url": "https://www.gasworld.com/story/colorado-awards-vycarb-2-7m-for-carbon-management-tech/2263741.article/"
  }
 ]

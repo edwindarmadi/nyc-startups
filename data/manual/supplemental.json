@@ -1927,5 +1927,26 @@
   "focus": [
    "ai_everyday"
   ]
+ },
+ {
+  "id": "aivc",
+  "name": "AIVC",
+  "website": "https://aivc.com",
+  "description": "AI Value Creation: helps companies rework operations with AI, builds tools from what works, and runs a studio that plans to start three to five new companies a year.",
+  "sectors": [
+   "AI",
+   "Enterprise Software"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$112M strategic investment",
+   "date": "2026-11-23",
+   "url": "https://aivc.com/release"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ: New York, NY; press release datelined New York)",
+  "hq_hint_url": "https://www.linkedin.com/company/aivaluecreation",
+  "linkedin": "https://www.linkedin.com/company/aivaluecreation",
+  "careers_url": "https://aivc.com/careers",
+  "focus": []
  }
 ]
