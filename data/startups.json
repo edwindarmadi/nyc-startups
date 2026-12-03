@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_updated": "2026-11-30",
-  "count": 364,
+  "last_updated": "2026-12-03",
+  "count": 369,
   "round_order": [
    "pre-seed",
    "seed",
@@ -46,14 +46,9 @@
     "source_type": "LinkedIn"
    },
    "careers_url": "https://jobs.ashbyhq.com/dottxt",
-   "hiring": true,
-   "open_roles_sample": [
-    {
-     "title": "Staff Rust Developer",
-     "meta": "Remote - USA · Sep 2, 2026"
-    }
-   ],
-   "open_roles_count_text": "1 roles listed on startups.gallery",
+   "hiring": false,
+   "open_roles_sample": [],
+   "open_roles_count_text": null,
    "focus": [],
    "sources": [
     {
@@ -70,7 +65,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -121,7 +116,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -178,7 +173,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -225,7 +220,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -260,8 +255,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Research Engineer, Post-Training",
-     "meta": "San Francisco, California · Nov 16, 2026"
+     "title": "Senior Agent Success Manager (Technical Customer Success)",
+     "meta": "New York City · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -285,7 +280,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -320,8 +315,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Technical Support Specialist",
-     "meta": "Remote · Nov 10, 2026"
+     "title": "Senior Software Engineer (Platform/Infra, Data)",
+     "meta": "New York City · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -345,7 +340,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -401,7 +396,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -436,8 +431,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Head of Platform and Channel Partnerships",
-     "meta": "New York, NY · Nov 18, 2026"
+     "title": "Software Engineer, Infrastructure",
+     "meta": "New York, NY · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -461,7 +456,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -516,7 +511,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -567,7 +562,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -622,7 +617,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "acquired",
    "round_name": null
   },
@@ -674,7 +669,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "acquired",
    "round_name": null
   },
@@ -725,7 +720,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -777,7 +772,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -812,8 +807,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "RevOps Engineer",
-     "meta": "Americas · Nov 28, 2026"
+     "title": "Engagement Associate, Partnerships",
+     "meta": "Americas · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -837,7 +832,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -872,8 +867,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Solutions Associate",
-     "meta": "Remote · Nov 18, 2026"
+     "title": "Research Analyst",
+     "meta": "Remote, Singapore, New York · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -893,7 +888,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -946,7 +941,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -1008,7 +1003,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -1068,7 +1063,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -1119,7 +1114,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -1170,7 +1165,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -1225,7 +1220,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -1288,7 +1283,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -1335,7 +1330,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -1382,7 +1377,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -1434,7 +1429,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -1487,7 +1482,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -1542,7 +1537,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -1593,7 +1588,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -1640,7 +1635,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -1691,7 +1686,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -1751,7 +1746,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -1811,7 +1806,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -1866,7 +1861,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -1924,7 +1919,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "pre-seed",
    "round_name": "Pre-Seed"
   },
@@ -1976,7 +1971,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -2036,7 +2031,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -2071,8 +2066,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Financial Advisor, RIA",
-     "meta": "Remote, New York Office · Nov 13, 2026"
+     "title": "Senior VP of Sales, Retirement",
+     "meta": "Remote · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -2098,7 +2093,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -2133,8 +2128,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Customer Success Strategy & Operations Lead",
-     "meta": "New York Office · Nov 24, 2026"
+     "title": "Brand Marketing Lead",
+     "meta": "New York Office · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -2154,7 +2149,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -2206,7 +2201,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -2261,7 +2256,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -2313,7 +2308,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -2368,7 +2363,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -2422,7 +2417,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series E+",
    "round_name": "Series F"
   },
@@ -2474,7 +2469,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -2527,7 +2522,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -2580,7 +2575,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -2635,7 +2630,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -2695,7 +2690,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -2746,7 +2741,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -2797,7 +2792,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -2851,7 +2846,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "acquired",
    "round_name": null
   },
@@ -2902,7 +2897,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -2937,8 +2932,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Enterprise Strategy Associate",
-     "meta": "New York, NY · Oct 19, 2026"
+     "title": "Enterprise Sales Development Representative",
+     "meta": "New York, NY · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -2962,7 +2957,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -3024,7 +3019,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -3059,8 +3054,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Medical Terminology Teaching Assistant",
-     "meta": "Campus Remote · Nov 25, 2026"
+     "title": "Medical Billing and Coding Teaching Assistant",
+     "meta": "Campus Remote · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -3080,7 +3075,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -3134,7 +3129,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series E+",
    "round_name": "Series E"
   },
@@ -3187,7 +3182,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -3242,7 +3237,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -3302,7 +3297,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -3349,7 +3344,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -3405,7 +3400,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -3461,7 +3456,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -3512,7 +3507,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -3547,8 +3542,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Product Marketing Manager",
-     "meta": "New York · Nov 16, 2026"
+     "title": "Customer Support Representative",
+     "meta": "Remote - United States · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -3570,7 +3565,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -3623,7 +3618,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -3658,8 +3653,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Partner Manager, Solutions Partners",
-     "meta": "New York · Nov 25, 2026"
+     "title": "Recruiting Coordinator",
+     "meta": "San Francisco, New York · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -3683,7 +3678,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series D",
    "round_name": "Series D"
   },
@@ -3734,7 +3729,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -3789,7 +3784,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -3824,8 +3819,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Prime Brokerage and Clearing Risk Manager",
-     "meta": "Chicago, IL · Nov 16, 2026"
+     "title": "Senior / Staff Software Engineer, Low Latency",
+     "meta": "Anywhere · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -3845,7 +3840,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -3905,7 +3900,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -3940,8 +3935,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Director, Demand Generation",
-     "meta": "New York, NY · Nov 24, 2026"
+     "title": "Strategic Customer Success Manager",
+     "meta": "New York, NY · Dec 3, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -3965,7 +3960,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -4020,7 +4015,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -4055,8 +4050,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Software Engineer, Voice Evals [NYC or SF]",
-     "meta": "New York City, San Francisco · Nov 16, 2026"
+     "title": "Enterprise Account Executive - Healthcare AI",
+     "meta": "New York City, San Francisco · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -4080,7 +4075,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -4115,8 +4110,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Licensing and Credentialing Manager",
-     "meta": "New York City · Nov 23, 2026"
+     "title": "Licensing & Credentialing Specialist",
+     "meta": "New York City · Nov 30, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -4140,7 +4135,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -4175,8 +4170,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Security Engineer",
-     "meta": "NYC Office · Nov 9, 2026"
+     "title": "Solution Engineer, Partners & Alliances",
+     "meta": "NYC Office Optional · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -4200,7 +4195,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -4252,7 +4247,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -4306,7 +4301,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -4361,7 +4356,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -4416,7 +4411,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -4451,8 +4446,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "GTM Engineer",
-     "meta": "New York City, San Francisco · Nov 29, 2026"
+     "title": "Corp Dev Lead",
+     "meta": "New York City, San Francisco · Nov 30, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -4472,7 +4467,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -4523,7 +4518,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -4570,7 +4565,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -4626,7 +4621,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -4681,7 +4676,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -4716,8 +4711,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Senior Commercial Counsel",
-     "meta": "Remote · Nov 19, 2026"
+     "title": "Commercial Counsel (AU)",
+     "meta": "Remote (AU - NSW) · Nov 30, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -4741,7 +4736,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -4803,7 +4798,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -4857,7 +4852,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series E+",
    "round_name": "Series E"
   },
@@ -4908,7 +4903,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "pre-seed",
    "round_name": "Pre-Seed"
   },
@@ -4943,8 +4938,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "People Operations and Workplace Manager",
-     "meta": "New York · Nov 25, 2026"
+     "title": "Senior Accountant",
+     "meta": "United States - remote · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -4968,7 +4963,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -5023,7 +5018,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -5080,7 +5075,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -5137,7 +5132,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -5172,8 +5167,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Senior Product Designer",
-     "meta": "Tel Aviv · Nov 12, 2026"
+     "title": "Field Marketing Manager",
+     "meta": "US - Remote · Nov 30, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -5197,7 +5192,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -5257,7 +5252,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -5317,7 +5312,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -5375,7 +5370,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -5430,7 +5425,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -5481,7 +5476,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -5516,8 +5511,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Account Executive",
-     "meta": "London, UK (Hybrid) · Nov 25, 2026"
+     "title": "Business Development Representative",
+     "meta": "New York City · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -5541,7 +5536,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -5593,7 +5588,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -5642,7 +5637,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -5698,7 +5693,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "pre-seed",
    "round_name": "Pre-Seed"
   },
@@ -5753,7 +5748,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -5808,7 +5803,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -5868,7 +5863,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -5923,7 +5918,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -5977,7 +5972,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -6033,7 +6028,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -6093,7 +6088,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -6101,19 +6096,19 @@
    "id": "eon",
    "name": "Eon",
    "website": "https://www.eon.io/",
-   "description": "Eon is a next-generation cloud backup platform that introduces the first backup autopilot for cloud infrastructure.",
+   "description": "Eon is the autonomous data foundation for the AI era.",
    "tagline": "A next-generation cloud backup platform.",
-   "about": "Eon is a next-generation cloud backup platform that introduces the first backup autopilot for cloud infrastructure. Our technology empowers organizations with cloud backup posture management (CBPM) and transforms cloud backups into a live data lake for on-demand analytics.",
+   "about": "Eon is the autonomous data foundation for the AI era. It keeps all your data safe, instantly usable, and recoverable, so ransomware or a rogue AI agent means recovery in minutes, not a crisis. Because its platform deeply understands your data, Eon makes your AI actually work across your whole business.",
    "sectors": [
     "DevTools"
    ],
    "stage": "Series C+",
-   "stage_detail": "Series C",
+   "stage_detail": "Series D",
    "last_round": {
-    "amount": "$70M",
-    "stage": "Series C",
-    "date": "2024-11-26",
-    "source": "https://www.prnewswire.com/il/news-releases/eons-valuation-reaches-1-4-billion-in-under-a-year-becoming-the-fastest-growing-company-in-cloud-infrastructure-302316568.html"
+    "amount": "$250M at a $7B valuation (round type not named; follows a $300M Series D)",
+    "stage": "unnamed round after Series D",
+    "date": "2026-12-01",
+    "source": "https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era"
    },
    "acquired_by": null,
    "headcount": "51-200 employees",
@@ -6128,8 +6123,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Director of Alliances",
-     "meta": "NY/CA · Nov 30, 2026"
+     "title": "Partners and Allainces Solutions Architects",
+     "meta": "Chicago/New York/Boston · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -6149,13 +6144,13 @@
     },
     {
      "label": "Funding announcement",
-     "url": "https://www.prnewswire.com/il/news-releases/eons-valuation-reaches-1-4-billion-in-under-a-year-becoming-the-fastest-growing-company-in-cloud-infrastructure-302316568.html"
+     "url": "https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era"
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
-   "round": "Series C",
-   "round_name": "Series C"
+   "last_verified": "2026-12-03",
+   "round": "Series D",
+   "round_name": "Series D"
   },
   {
    "id": "equals",
@@ -6204,7 +6199,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -6251,7 +6246,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -6305,7 +6300,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -6363,7 +6358,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -6418,7 +6413,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -6474,7 +6469,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -6525,7 +6520,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -6576,7 +6571,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -6633,7 +6628,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "acquired",
    "round_name": null
   },
@@ -6688,7 +6683,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "acquired",
    "round_name": null
   },
@@ -6744,7 +6739,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -6779,8 +6774,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Personal Injury Case Manager - Portuguese Speaking",
-     "meta": "Remote · Nov 24, 2026"
+     "title": "Sales Development Representative",
+     "meta": "New York City · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -6800,7 +6795,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -6856,7 +6851,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -6907,7 +6902,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -6964,7 +6959,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -6999,8 +6994,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Director of Finance",
-     "meta": "New York City · Oct 12, 2026"
+     "title": "Head of Social",
+     "meta": "New York City · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -7026,7 +7021,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -7073,7 +7068,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "pre-seed",
    "round_name": "Pre-Seed"
   },
@@ -7129,7 +7124,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -7164,8 +7159,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Flight Desk Associate [Offshore]",
-     "meta": "Philippines · Nov 16, 2026"
+     "title": "Head of UK Operations",
+     "meta": "New York City · Nov 30, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -7185,7 +7180,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series D",
    "round_name": "Series D"
   },
@@ -7248,7 +7243,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -7308,7 +7303,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -7359,7 +7354,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -7406,7 +7401,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "pre-seed",
    "round_name": "Pre-Seed"
   },
@@ -7466,7 +7461,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -7524,7 +7519,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -7559,8 +7554,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Operations Manager",
-     "meta": "New York City · Nov 17, 2026"
+     "title": "Software Engineer – Backend (Recommendations)",
+     "meta": "New York City · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -7584,7 +7579,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -7631,7 +7626,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -7686,7 +7681,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -7743,7 +7738,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -7797,7 +7792,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series E+",
    "round_name": "Series E"
   },
@@ -7850,7 +7845,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -7899,7 +7894,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -7934,8 +7929,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Staff Field Engineer | Canada | Remote",
-     "meta": "Canada (Remote) · Nov 20, 2026"
+     "title": "Senior AI Engineer - Grafana AI/ML | Australia | Remote",
+     "meta": "Australia (Remote) · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -7955,7 +7950,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series D",
    "round_name": "Series D"
   },
@@ -8010,7 +8005,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "acquired",
    "round_name": null
   },
@@ -8057,7 +8052,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -8119,7 +8114,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -8179,7 +8174,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -8235,9 +8230,60 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
+  },
+  {
+   "id": "harness-wealth",
+   "name": "Harness",
+   "website": "https://www.harness.co",
+   "description": "Platform that runs the back office for tax and accounting advisory firms (AI tax prep, client support, shared data layer); formerly Harness Wealth.",
+   "tagline": null,
+   "about": null,
+   "sectors": [
+    "Fintech"
+   ],
+   "stage": "unknown",
+   "stage_detail": null,
+   "last_round": {
+    "amount": "$3.2M (SEC filing; round type not named)",
+    "stage": "unknown",
+    "date": "2026-12-02",
+    "source": "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-2-2026/"
+   },
+   "acquired_by": null,
+   "headcount": "11-50 employees",
+   "headcount_source": "LinkedIn",
+   "work_type": null,
+   "hq": {
+    "location": "New York, NY",
+    "source": "https://www.linkedin.com/company/harnesswealth",
+    "source_type": "LinkedIn"
+   },
+   "careers_url": null,
+   "hiring": false,
+   "open_roles_sample": [],
+   "open_roles_count_text": null,
+   "focus": [],
+   "sources": [
+    {
+     "label": "Company website",
+     "url": "https://www.harness.co"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/company/harnesswealth"
+    },
+    {
+     "label": "Funding / news source",
+     "url": "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-2-2026/"
+    }
+   ],
+   "origin": "manual research",
+   "last_verified": "2026-12-03",
+   "round": "unknown",
+   "round_name": null
   },
   {
    "id": "hatz-ai",
@@ -8287,7 +8333,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -8347,7 +8393,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -8402,7 +8448,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -8462,7 +8508,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -8513,7 +8559,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -8565,7 +8611,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -8620,7 +8666,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -8671,7 +8717,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series D",
    "round_name": "Series D"
   },
@@ -8728,7 +8774,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -8780,7 +8826,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -8815,8 +8861,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Treasury Analytics Manager",
-     "meta": "New York City · Nov 25, 2026"
+     "title": "Senior Compliance Advisor",
+     "meta": "New York City, San Francisco, Remote · Nov 30, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -8842,7 +8888,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series D",
    "round_name": "Series D"
   },
@@ -8896,7 +8942,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -8943,7 +8989,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -9003,7 +9049,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -9056,7 +9102,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -9110,7 +9156,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -9166,7 +9212,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -9201,8 +9247,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "AI/ML Engineer",
-     "meta": "New York, NY · Nov 12, 2026"
+     "title": "Cloud Security Engineer",
+     "meta": "Washington, D.C. · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -9228,7 +9274,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -9284,7 +9330,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -9340,7 +9386,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series E+",
    "round_name": "Series G"
   },
@@ -9395,7 +9441,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -9446,7 +9492,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -9502,7 +9548,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -9556,7 +9602,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -9607,7 +9653,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -9654,7 +9700,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -9714,7 +9760,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -9765,7 +9811,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -9821,7 +9867,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -9879,7 +9925,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -9926,7 +9972,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -9981,7 +10027,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "pre-seed",
    "round_name": "Pre-Seed"
   },
@@ -10041,7 +10087,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -10049,9 +10095,9 @@
    "id": "manifest-os",
    "name": "Manifest OS",
    "website": "https://manifestos.com/",
-   "description": "Manifest OS powers AI-native law firms built to redefine how legal services are delivered.",
+   "description": "Manifest OS is the leading AI-native company on a mission to replace the billable hour and make legal services more accessible for American businesses and consumers.",
    "tagline": "The company behind the legal revolution.",
-   "about": "Manifest OS powers AI-native law firms built to redefine how legal services are delivered. We work exclusively with fully integrated firms that adopt our end-to-end technology framework—bringing AI and systems thinking to make legal services dramatically more efficient. We build one firm per practice area with the ambition of creating the category-defining brand.",
+   "about": "Manifest OS is the leading AI-native company on a mission to replace the billable hour and make legal services more accessible for American businesses and consumers. We power the next generation of AI-native law firms with one unified global brand, a proprietary technology platform, and a centralized back office.",
    "sectors": [
     "Productivity"
    ],
@@ -10072,7 +10118,7 @@
     "source": "https://startups.gallery/companies/manifest-os",
     "source_type": "startups.gallery"
    },
-   "careers_url": "https://manifestos.com/careers#open-positions",
+   "careers_url": "https://jobs.ashbyhq.com/manifest-os",
    "hiring": true,
    "open_roles_sample": [
     {
@@ -10101,7 +10147,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -10152,7 +10198,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -10205,7 +10251,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -10257,7 +10303,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -10292,8 +10338,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Customer Experience Associate (Remote, US)",
-     "meta": "Remote, USA · Nov 25, 2026"
+     "title": "Credentialing Specialist (Contract)",
+     "meta": "Remote, USA · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -10313,7 +10359,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -10366,7 +10412,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series E+",
    "round_name": "Series E"
   },
@@ -10422,7 +10468,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -10457,8 +10503,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Forward Deployed Robotics Engineer",
-     "meta": "New York, Toronto GTA · Nov 24, 2026"
+     "title": "IT Manager",
+     "meta": "Canada, USA · Nov 30, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -10482,7 +10528,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -10537,7 +10583,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -10572,8 +10618,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Accounting Lead",
-     "meta": "Canada · Nov 25, 2026"
+     "title": "Operations Analyst - New graduates",
+     "meta": "New York City · Nov 30, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -10593,7 +10639,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -10647,7 +10693,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -10682,8 +10728,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Senior Recruiter",
-     "meta": "Union Square, New York City · Nov 24, 2026"
+     "title": "Product Marketing Manager, Consumer",
+     "meta": "Union Square, New York City · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -10709,7 +10755,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -10762,7 +10808,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "pre-seed",
    "round_name": "Pre-Seed"
   },
@@ -10797,8 +10843,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Customer Engineer",
-     "meta": "New York, San Francisco · Nov 25, 2026"
+     "title": "Talent Coordinator",
+     "meta": "San Francisco, New York · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -10822,7 +10868,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series D",
    "round_name": "Series D"
   },
@@ -10873,7 +10919,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -10930,7 +10976,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -10990,7 +11036,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -11050,7 +11096,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -11097,7 +11143,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -11150,7 +11196,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -11205,7 +11251,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -11260,7 +11306,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -11313,7 +11359,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -11362,7 +11408,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -11415,9 +11461,68 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
+  },
+  {
+   "id": "narrative",
+   "name": "Narrative",
+   "website": "https://narrative.co/",
+   "description": "Narrative helps teams scale risk and compliance judgment across the entire business.",
+   "tagline": "Scaling expert judgement.",
+   "about": "Narrative helps teams scale risk and compliance judgment across the entire business. Connect your policies, evidence, and past decisions to apply your standards, surface exceptions, and make the right call.",
+   "sectors": [
+    "AI"
+   ],
+   "stage": "Series A",
+   "stage_detail": "Series A",
+   "last_round": {
+    "amount": "$25M Series A ($30M total with seed)",
+    "stage": "Series A",
+    "date": "2026-12-02",
+    "source": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-$30-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses"
+   },
+   "acquired_by": null,
+   "headcount": "11-50 employees",
+   "headcount_source": "LinkedIn",
+   "work_type": "Onsite",
+   "hq": {
+    "location": "New York, NY (company press release: 'Narrative is based in New York City')",
+    "source": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-$30-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses",
+    "source_type": "other"
+   },
+   "careers_url": "https://narrative.co/about",
+   "hiring": false,
+   "open_roles_sample": [],
+   "open_roles_count_text": null,
+   "focus": [],
+   "sources": [
+    {
+     "label": "startups.gallery profile",
+     "url": "https://startups.gallery/companies/narrative"
+    },
+    {
+     "label": "Company website",
+     "url": "https://narrative.co/"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/company/thenarrative"
+    },
+    {
+     "label": "Funding announcement (press release)",
+     "url": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-$30-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses"
+    },
+    {
+     "label": "Series A detail (lead seed investor)",
+     "url": "https://99d.substack.com/p/narrative"
+    }
+   ],
+   "origin": "startups.gallery",
+   "last_verified": "2026-12-03",
+   "round": "Series A",
+   "round_name": "Series A"
   },
   {
    "id": "navattic",
@@ -11466,7 +11571,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -11526,7 +11631,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -11579,7 +11684,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -11633,7 +11738,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -11688,7 +11793,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -11739,7 +11844,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -11794,7 +11899,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -11850,7 +11955,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -11906,7 +12011,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -11966,7 +12071,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -12017,7 +12122,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -12072,7 +12177,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -12108,7 +12213,7 @@
    "open_roles_sample": [
     {
      "title": "Provider Partnerships Associate (Territory Sales)",
-     "meta": "St. Petersburg, FL · Nov 25, 2026"
+     "meta": "Richmond, VA · Dec 3, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -12132,7 +12237,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -12183,7 +12288,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -12240,7 +12345,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -12295,7 +12400,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -12350,9 +12455,62 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
+  },
+  {
+   "id": "onedosh",
+   "name": "OneDosh",
+   "website": "https://onedosh.com",
+   "description": "Stablecoin-powered app with multi-currency accounts, cards and low-fee cross-border transfers for the African diaspora.",
+   "tagline": null,
+   "about": null,
+   "sectors": [
+    "Fintech"
+   ],
+   "stage": "unknown",
+   "stage_detail": null,
+   "last_round": {
+    "amount": "$6.7M (SEC filing; round type not named, $24.2M total offering)",
+    "stage": "unknown",
+    "date": "2026-12-02",
+    "source": "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-2-2026/"
+   },
+   "acquired_by": null,
+   "headcount": "11-50 employees",
+   "headcount_source": "LinkedIn",
+   "work_type": null,
+   "hq": {
+    "location": "New York, NY",
+    "source": "https://www.linkedin.com/company/onedosh",
+    "source_type": "LinkedIn"
+   },
+   "careers_url": null,
+   "hiring": false,
+   "open_roles_sample": [],
+   "open_roles_count_text": null,
+   "focus": [
+    "fair_finance"
+   ],
+   "sources": [
+    {
+     "label": "Company website",
+     "url": "https://onedosh.com"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/company/onedosh"
+    },
+    {
+     "label": "Funding / news source",
+     "url": "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-2-2026/"
+    }
+   ],
+   "origin": "manual research",
+   "last_verified": "2026-12-03",
+   "round": "unknown",
+   "round_name": null
   },
   {
    "id": "ontra-mobility",
@@ -12406,7 +12564,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -12461,7 +12619,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -12496,8 +12654,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Senior Customer Success Engineer",
-     "meta": "Remote · Oct 14, 2026"
+     "title": "Enterprise Account Executive - East Coast",
+     "meta": "New York · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -12517,7 +12675,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -12570,7 +12728,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series E+",
    "round_name": "Series E"
   },
@@ -12625,7 +12783,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -12680,7 +12838,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -12731,7 +12889,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -12766,8 +12924,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Director of FP&A",
-     "meta": "Elizabeth, NJ · Nov 23, 2026"
+     "title": "Lab & Manufacturing IT Support Specialist",
+     "meta": "Elizabeth, NJ · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -12791,7 +12949,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -12826,8 +12984,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Sr.  Product Marketing Manager",
-     "meta": "New York City · Nov 18, 2026"
+     "title": "Threat Intelligence Specialist (Part-Time Contract)",
+     "meta": "New York City, Remote · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -12851,7 +13009,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -12898,7 +13056,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "pre-seed",
    "round_name": "Pre-Seed"
   },
@@ -12951,7 +13109,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -13002,7 +13160,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -13037,8 +13195,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Agent Strategist — London",
-     "meta": "London · Nov 10, 2026"
+     "title": "Senior Risk and Compliance Manager",
+     "meta": "New York City · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -13062,7 +13220,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -13117,7 +13275,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -13172,7 +13330,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -13228,7 +13386,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -13285,7 +13443,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -13336,7 +13494,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -13371,8 +13529,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Manager, Customer Support",
-     "meta": "New York City, NY · Nov 28, 2026"
+     "title": "Founding AI Customer Support Lead",
+     "meta": "New York City, NY · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -13398,7 +13556,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -13406,16 +13564,16 @@
    "id": "phia",
    "name": "Phia",
    "website": "https://phia.com/",
-   "description": "Phia is building the AI alignment layer between consumers and brands.",
-   "tagline": "AI alignment layer for commerce.",
-   "about": "Phia is building the AI alignment layer between consumers and brands. With more than 1 million downloads, Phia’s shopping agent translates real-time consumer intent into personalized discovery, powered by product intelligence from a network of 6,200 brands.",
+   "description": "Phia is building the AI alignment layer between consumers and brands (AI shopping assistant). Kept as a manual entry after startups.gallery removed its profile (404 on 2026-12-03).",
+   "tagline": null,
+   "about": null,
    "sectors": [
     "Consumer"
    ],
    "stage": "Series A",
-   "stage_detail": "Series A",
+   "stage_detail": null,
    "last_round": {
-    "amount": "$35M",
+    "amount": "$35M Series A",
     "stage": "Series A",
     "date": "2026-01-27",
     "source": "https://www.streetinsider.com/Globe+Newswire/Phia+Raises+%2435M+Series+A+to+Build+the+AI+Alignment+Layer+for+Commerce/25898163.html"
@@ -13423,24 +13581,20 @@
    "acquired_by": null,
    "headcount": "11-50 employees",
    "headcount_source": "LinkedIn",
-   "work_type": "Onsite",
+   "work_type": null,
    "hq": {
     "location": "New York, New York",
     "source": "https://www.linkedin.com/company/phia-co",
     "source_type": "LinkedIn"
    },
    "careers_url": "https://jobs.ashbyhq.com/phia/",
-   "hiring": false,
+   "hiring": true,
    "open_roles_sample": [],
    "open_roles_count_text": null,
    "focus": [
     "ai_everyday"
    ],
    "sources": [
-    {
-     "label": "startups.gallery profile",
-     "url": "https://startups.gallery/companies/phia"
-    },
     {
      "label": "Company website",
      "url": "https://phia.com/"
@@ -13450,12 +13604,12 @@
      "url": "https://www.linkedin.com/company/phia-co"
     },
     {
-     "label": "Funding announcement",
+     "label": "Funding / news source",
      "url": "https://www.streetinsider.com/Globe+Newswire/Phia+Raises+%2435M+Series+A+to+Build+the+AI+Alignment+Layer+for+Commerce/25898163.html"
     }
    ],
-   "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "origin": "manual research",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -13506,7 +13660,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -13541,8 +13695,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Senior/Staff Software Engineer, Search & Retrieval Infrastructure",
-     "meta": "New York City · Nov 18, 2026"
+     "title": "Director, Customer Success",
+     "meta": "New York City · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -13562,7 +13716,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -13616,7 +13770,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -13668,7 +13822,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -13723,7 +13877,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -13758,8 +13912,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Full Stack Engineer",
-     "meta": "United States/Canada · Nov 11, 2026"
+     "title": "Engagement Manager",
+     "meta": "United States/Canada · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -13779,7 +13933,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -13838,7 +13992,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -13889,7 +14043,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -13949,7 +14103,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -14002,7 +14156,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -14059,7 +14213,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -14110,7 +14264,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -14145,8 +14299,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Member of Technical Staff, Technical Operations",
-     "meta": "San Francisco, California, London, England · Nov 23, 2026"
+     "title": "Member of Technical Staff, iOS Design Engineer",
+     "meta": "New York, New York, San Francisco, California, Buenos Aires, Argentina · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -14170,7 +14324,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series D",
    "round_name": "Series D"
   },
@@ -14229,7 +14383,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -14289,7 +14443,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -14344,9 +14498,59 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
+  },
+  {
+   "id": "qnetic",
+   "name": "Qnetic",
+   "website": "https://qnetic.energy",
+   "description": "Long-duration grid energy storage using large flywheels (its 200-kWh 'Pulsar' prototype); raising from retail investors through a Regulation A offering.",
+   "tagline": null,
+   "about": null,
+   "sectors": [
+    "Climate",
+    "Energy"
+   ],
+   "stage": "unknown",
+   "stage_detail": null,
+   "last_round": {
+    "amount": "unknown",
+    "stage": "unknown",
+    "date": "unknown",
+    "source": null
+   },
+   "acquired_by": null,
+   "headcount": "2-10 employees",
+   "headcount_source": "LinkedIn",
+   "work_type": null,
+   "hq": {
+    "location": "New York, NY",
+    "source": "https://www.linkedin.com/company/qnetic",
+    "source_type": "LinkedIn"
+   },
+   "careers_url": null,
+   "hiring": false,
+   "open_roles_sample": [],
+   "open_roles_count_text": null,
+   "focus": [
+    "climate"
+   ],
+   "sources": [
+    {
+     "label": "Company website",
+     "url": "https://qnetic.energy"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/company/qnetic"
+    }
+   ],
+   "origin": "manual research",
+   "last_verified": "2026-12-03",
+   "round": "unknown",
+   "round_name": null
   },
   {
    "id": "qualitate",
@@ -14400,7 +14604,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -14455,7 +14659,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -14490,8 +14694,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Strategy and Operations, Europe",
-     "meta": "Madrid, Spain · Nov 23, 2026"
+     "title": "Head of Finance, Europe",
+     "meta": "Europe · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -14515,7 +14719,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -14570,7 +14774,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -14624,7 +14828,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series E+",
    "round_name": "Series G"
   },
@@ -14659,7 +14863,7 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Senior Counsel, Government Contracts & Technology Transactions",
+     "title": "Senior Commercial Counsel, Government Contracts & Technology Transactions",
      "meta": "New York, NY, San Francisco, CA, Washington, D.C. · Nov 25, 2026"
     }
    ],
@@ -14684,7 +14888,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -14738,7 +14942,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -14794,7 +14998,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -14848,7 +15052,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "pre-seed",
    "round_name": "Pre-Seed"
   },
@@ -14899,7 +15103,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -14952,7 +15156,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -14987,8 +15191,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Talent Acquisition I Recruiter, Product & Design",
-     "meta": "New York City or San Francisco · Nov 28, 2026"
+     "title": "Talent Acquisition | Director of GTM Recruiting",
+     "meta": "New York City · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -15012,7 +15216,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series D",
    "round_name": "Series D"
   },
@@ -15063,7 +15267,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "pre-seed",
    "round_name": "Pre-Seed"
   },
@@ -15098,8 +15302,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Demand Generation Lead",
-     "meta": "NYC, SF · Nov 29, 2026"
+     "title": "Member of Technical Staff - Security Research",
+     "meta": "NYC, Remote (US Timezones), SF · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -15123,7 +15327,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -15180,7 +15384,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series D",
    "round_name": "Series D"
   },
@@ -15231,7 +15435,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -15289,7 +15493,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -15324,8 +15528,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Talent Lead",
-     "meta": "New York, New York · Nov 17, 2026"
+     "title": "Legal Engineer",
+     "meta": "New York, New York · Nov 30, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -15349,7 +15553,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -15404,7 +15608,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -15439,8 +15643,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Compliance Associate",
-     "meta": "NYC Office · Nov 25, 2026"
+     "title": "Principal Wealth Advisor",
+     "meta": "Remote - US · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -15464,7 +15668,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -15518,7 +15722,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -15553,8 +15757,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Technical Support Engineer",
-     "meta": "Kosovo · Nov 23, 2026"
+     "title": "Technical Account Manager",
+     "meta": "New York City · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -15578,7 +15782,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -15626,7 +15830,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -15681,7 +15885,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "acquired",
    "round_name": null
   },
@@ -15730,7 +15934,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "pre-seed",
    "round_name": "Pre-Seed"
   },
@@ -15781,7 +15985,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -15831,7 +16035,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -15882,7 +16086,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -15939,7 +16143,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -15999,7 +16203,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -16050,7 +16254,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -16085,8 +16289,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Engineering Manager",
-     "meta": "Remote - Europe, Lisbon, Poland, Finland, United Kingdom, Romania, Spain · Nov 26, 2026"
+     "title": "Head of Product",
+     "meta": "North America - East Coast, Remote - Europe · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -16110,7 +16314,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -16169,7 +16373,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "pre-seed",
    "round_name": "Pre-Seed"
   },
@@ -16229,7 +16433,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -16276,7 +16480,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -16334,7 +16538,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -16387,7 +16591,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -16422,8 +16626,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Forward Deployed Engineer",
-     "meta": "New York City · Oct 23, 2026"
+     "title": "Agent Strategist",
+     "meta": "New York City · Nov 30, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -16447,7 +16651,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -16494,7 +16698,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -16554,7 +16758,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -16607,7 +16811,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -16665,7 +16869,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -16720,7 +16924,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -16775,7 +16979,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "acquired",
    "round_name": null
   },
@@ -16837,7 +17041,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -16892,7 +17096,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series E+",
    "round_name": "Series H"
   },
@@ -16952,7 +17156,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -17012,7 +17216,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -17067,7 +17271,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -17102,8 +17306,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Product Engineer - Onboarding Automation",
-     "meta": "New York City, San Francisco · Nov 24, 2026"
+     "title": "Lead Data Engineer",
+     "meta": "San Francisco, New York City · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -17127,7 +17331,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -17185,7 +17389,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -17237,7 +17441,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -17292,7 +17496,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -17339,9 +17543,67 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
+  },
+  {
+   "id": "supertake",
+   "name": "Supertake",
+   "website": "https://supertake.com",
+   "description": "AI investing app that turns a person's views on the market (\"takes\") into real, shareable stock portfolios run by trading agents.",
+   "tagline": null,
+   "about": null,
+   "sectors": [
+    "Fintech",
+    "AI"
+   ],
+   "stage": "seed",
+   "stage_detail": null,
+   "last_round": {
+    "amount": "$20M Seed",
+    "stage": "seed",
+    "date": "2026-11-30",
+    "source": "https://www.alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-30-2026/"
+   },
+   "acquired_by": null,
+   "headcount": "2-10 employees",
+   "headcount_source": "LinkedIn",
+   "work_type": null,
+   "hq": {
+    "location": "New York, NY (company terms of service: 'Supertake, Inc., 817 Broadway, New York, New York 10003'; careers page lists all roles in New York, NY)",
+    "source": "https://supertake.com/terms",
+    "source_type": "other"
+   },
+   "careers_url": "https://supertake.com/careers",
+   "hiring": true,
+   "open_roles_sample": [],
+   "open_roles_count_text": null,
+   "focus": [
+    "ai_everyday"
+   ],
+   "sources": [
+    {
+     "label": "Company website",
+     "url": "https://supertake.com"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/company/supertake"
+    },
+    {
+     "label": "Funding / news source",
+     "url": "https://www.alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-30-2026/"
+    },
+    {
+     "label": "HQ source",
+     "url": "https://supertake.com/terms"
+    }
+   ],
+   "origin": "manual research",
+   "last_verified": "2026-12-03",
+   "round": "seed",
+   "round_name": "Seed"
   },
   {
    "id": "supper",
@@ -17394,7 +17656,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -17454,7 +17716,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -17489,8 +17751,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Senior Backend Engineer - Team Optimize",
-     "meta": "Berlin Office, Iasi Office, London Office, Dublin · Nov 30, 2026"
+     "title": "Senior Account Strategist",
+     "meta": "New York Office · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -17514,7 +17776,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -17570,7 +17832,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -17625,7 +17887,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "acquired",
    "round_name": null
   },
@@ -17680,7 +17942,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -17715,8 +17977,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Senior ML Infrastructure Engineer",
-     "meta": "New York City Office · Nov 25, 2026"
+     "title": "Senior People Operations Associate",
+     "meta": "New York City Office · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -17736,7 +17998,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -17787,7 +18049,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -17842,7 +18104,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -17897,7 +18159,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -17948,7 +18210,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -18000,7 +18262,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -18055,7 +18317,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -18115,7 +18377,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -18171,7 +18433,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -18222,7 +18484,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -18257,8 +18519,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Regional Sales Manager, MSSP Sales - San Francisco/LA/Denver",
-     "meta": "United States · Nov 24, 2026"
+     "title": "Major Accounts Regional Sales Manager - Florida",
+     "meta": "United States · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -18282,7 +18544,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series D",
    "round_name": "Series D"
   },
@@ -18335,7 +18597,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -18395,7 +18657,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -18452,7 +18714,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -18487,8 +18749,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Technical Executive Recruiter",
-     "meta": "United States · Nov 20, 2026"
+     "title": "GTM Enablement Lead",
+     "meta": "United States · Nov 30, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -18508,7 +18770,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -18559,7 +18821,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -18619,7 +18881,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -18672,7 +18934,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -18719,7 +18981,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -18754,8 +19016,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Senior Product Manager, Product Infrastructure",
-     "meta": "New York, San Francisco · Nov 24, 2026"
+     "title": "Workplace Experience Manager (SF) Part-Time",
+     "meta": "San Francisco · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -18779,7 +19041,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series D",
    "round_name": "Series D"
   },
@@ -18834,7 +19096,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -18890,7 +19152,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -18945,7 +19207,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -19000,7 +19262,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -19056,7 +19318,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -19091,8 +19353,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Account Executive, New Initiatives",
-     "meta": "New York City · Nov 24, 2026"
+     "title": "Sales Manager",
+     "meta": "New York City · Dec 1, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -19108,7 +19370,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -19163,7 +19425,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -19218,7 +19480,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "public",
    "round_name": null
   },
@@ -19278,7 +19540,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series C",
    "round_name": "Series C"
   },
@@ -19333,7 +19595,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "acquired",
    "round_name": null
   },
@@ -19384,7 +19646,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -19438,7 +19700,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -19492,7 +19754,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   },
@@ -19548,7 +19810,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -19608,7 +19870,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -19663,7 +19925,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series D",
    "round_name": "Series D"
   },
@@ -19714,7 +19976,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -19749,8 +20011,8 @@
    "hiring": true,
    "open_roles_sample": [
     {
-     "title": "Influencer Marketing Manager",
-     "meta": "New York City · Nov 20, 2026"
+     "title": "Claims Support Specialist - Dallas",
+     "meta": "Dallas, TX · Dec 2, 2026"
     }
    ],
    "open_roles_count_text": "1 roles listed on startups.gallery",
@@ -19774,7 +20036,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -19830,7 +20092,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series B",
    "round_name": "Series B"
   },
@@ -19889,7 +20151,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "unknown",
    "round_name": null
   },
@@ -19944,7 +20206,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -19995,7 +20257,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "acquired",
    "round_name": null
   },
@@ -20051,7 +20313,7 @@
     }
    ],
    "origin": "manual research",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "Series A",
    "round_name": "Series A"
   },
@@ -20104,7 +20366,7 @@
     }
    ],
    "origin": "startups.gallery",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-03",
    "round": "seed",
    "round_name": "Seed"
   }

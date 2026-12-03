@@ -1,9 +1,59 @@
 {
  "meta": {
-  "last_updated": "2026-11-30",
-  "count": 290
+  "last_updated": "2026-12-03",
+  "count": 295
  },
  "items": [
+  {
+   "id": "onedosh-funding-2026-12-02",
+   "date": "2026-12-02",
+   "startup_id": "onedosh",
+   "type": "funding",
+   "headline": "OneDosh raised $6.7M (SEC filing; round type not named, $24.2M total offering)",
+   "summary": "Stablecoin-powered app with multi-currency accounts, cards and low-fee cross-border transfers for the African diaspora.",
+   "source_url": "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-2-2026/",
+   "round": "unknown"
+  },
+  {
+   "id": "harness-wealth-funding-2026-12-02",
+   "date": "2026-12-02",
+   "startup_id": "harness-wealth",
+   "type": "funding",
+   "headline": "Harness raised $3.2M (SEC filing; round type not named)",
+   "summary": "Platform that runs the back office for tax and accounting advisory firms (AI tax prep, client support, shared data layer); formerly Harness Wealth.",
+   "source_url": "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-2-2026/",
+   "round": "unknown"
+  },
+  {
+   "id": "narrative-funding-2026-12-02",
+   "date": "2026-12-02",
+   "startup_id": "narrative",
+   "type": "funding",
+   "headline": "Narrative emerges from stealth with $30M, including a $25M Series A led by Threshold Ventures",
+   "summary": "AI 'judgment layer' for risk and compliance teams at banks and fintechs; seed led by Slow Ventures. Customers include Lead Bank, Rain and Happen Bank.",
+   "source_url": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-$30-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses",
+   "round": "Series A"
+  },
+  {
+   "id": "eon-funding-2026-12-01",
+   "date": "2026-12-01",
+   "startup_id": "eon",
+   "type": "funding",
+   "headline": "Eon raised $250M at a $7B valuation",
+   "summary": "Led by Georgian with Swish Ventures, Sequoia, Lightspeed and Greenoaks; comes a year after its $300M Series D. Round type not named.",
+   "source_url": "https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era",
+   "round": "unknown"
+  },
+  {
+   "id": "supertake-funding-2026-11-30",
+   "date": "2026-11-30",
+   "startup_id": "supertake",
+   "type": "funding",
+   "headline": "Supertake raised $20M Seed",
+   "summary": "AI investing app that turns a person's views on the market (\"takes\") into real, shareable stock portfolios run by trading agents.",
+   "source_url": "https://www.alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-30-2026/",
+   "round": "seed"
+  },
   {
    "id": "every-funding-2026-11-25",
    "date": "2026-11-25",
@@ -1350,7 +1400,7 @@
    "startup_id": "manifest-os",
    "type": "funding",
    "headline": "Manifest OS raised $60M Series A",
-   "summary": "Manifest OS powers AI-native law firms built to redefine how legal services are delivered.",
+   "summary": "Manifest OS is the leading AI-native company on a mission to replace the billable hour and make legal services more accessible for American businesses and consumers.",
    "source_url": "https://manifestos.com/series-a",
    "round": "Series A"
   },
@@ -1710,7 +1760,7 @@
    "startup_id": "phia",
    "type": "funding",
    "headline": "Phia raised $35M Series A",
-   "summary": "Phia is building the AI alignment layer between consumers and brands.",
+   "summary": "Phia is building the AI alignment layer between consumers and brands (AI shopping assistant). Kept as a manual entry after startups.gallery removed its profile (404 on 2026-12-03).",
    "source_url": "https://www.streetinsider.com/Globe+Newswire/Phia+Raises+%2435M+Series+A+to+Build+the+AI+Alignment+Layer+for+Commerce/25898163.html",
    "round": "Series A"
   },

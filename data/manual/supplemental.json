@@ -1948,5 +1948,107 @@
   "linkedin": "https://www.linkedin.com/company/aivaluecreation",
   "careers_url": "https://aivc.com/careers",
   "focus": []
+ },
+ {
+  "id": "supertake",
+  "name": "Supertake",
+  "website": "https://supertake.com",
+  "description": "AI investing app that turns a person's views on the market (\"takes\") into real, shareable stock portfolios run by trading agents.",
+  "sectors": [
+   "Fintech",
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$20M Seed",
+   "date": "2026-11-30",
+   "url": "https://www.alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-30-2026/"
+  },
+  "hq_hint": "New York, NY (company terms of service: 'Supertake, Inc., 817 Broadway, New York, New York 10003'; careers page lists all roles in New York, NY)",
+  "hq_hint_url": "https://supertake.com/terms",
+  "linkedin": "https://www.linkedin.com/company/supertake",
+  "careers_url": "https://supertake.com/careers",
+  "focus": [
+   "ai_everyday"
+  ]
+ },
+ {
+  "id": "onedosh",
+  "name": "OneDosh",
+  "website": "https://onedosh.com",
+  "description": "Stablecoin-powered app with multi-currency accounts, cards and low-fee cross-border transfers for the African diaspora.",
+  "sectors": [
+   "Fintech"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$6.7M (SEC filing; round type not named, $24.2M total offering)",
+   "date": "2026-12-02",
+   "url": "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-2-2026/"
+  },
+  "linkedin": "https://www.linkedin.com/company/onedosh",
+  "careers_url": null,
+  "focus": [
+   "fair_finance"
+  ]
+ },
+ {
+  "id": "harness-wealth",
+  "name": "Harness",
+  "website": "https://www.harness.co",
+  "description": "Platform that runs the back office for tax and accounting advisory firms (AI tax prep, client support, shared data layer); formerly Harness Wealth.",
+  "sectors": [
+   "Fintech"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$3.2M (SEC filing; round type not named)",
+   "date": "2026-12-02",
+   "url": "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-2-2026/"
+  },
+  "linkedin": "https://www.linkedin.com/company/harnesswealth",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "qnetic",
+  "name": "Qnetic",
+  "website": "https://qnetic.energy",
+  "description": "Long-duration grid energy storage using large flywheels (its 200-kWh 'Pulsar' prototype); raising from retail investors through a Regulation A offering.",
+  "sectors": [
+   "Climate",
+   "Energy"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "unknown",
+   "date": null,
+   "url": null
+  },
+  "linkedin": "https://www.linkedin.com/company/qnetic",
+  "careers_url": null,
+  "focus": [
+   "climate"
+  ]
+ },
+ {
+  "id": "phia",
+  "name": "Phia",
+  "website": "https://phia.com/",
+  "description": "Phia is building the AI alignment layer between consumers and brands (AI shopping assistant). Kept as a manual entry after startups.gallery removed its profile (404 on 2026-12-03).",
+  "sectors": [
+   "Consumer"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$35M Series A",
+   "date": "2026-01-27",
+   "url": "https://www.streetinsider.com/Globe+Newswire/Phia+Raises+%2435M+Series+A+to+Build+the+AI+Alignment+Layer+for+Commerce/25898163.html"
+  },
+  "linkedin": "https://www.linkedin.com/company/phia-co",
+  "careers_url": "https://jobs.ashbyhq.com/phia/",
+  "focus": [
+   "ai_everyday"
+  ]
  }
 ]

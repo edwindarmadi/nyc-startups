@@ -1,22 +1,42 @@
 {
- "checked_at": "2026-11-30T08:54:25",
- "total": 1531,
+ "checked_at": "2026-12-03T08:58:58",
+ "total": 1549,
  "summary": {
-  "ok": 1475,
-  "blocked": 55,
-  "dead": 1
+  "ok": 1488,
+  "blocked": 58,
+  "error": 3
  },
- "dead": {
-  "https://jobs.ashbyhq.com/espresso": {
-   "status": 404,
-   "final_url": "https://jobs.ashbyhq.com/espresso",
-   "state": "dead",
+ "dead": {},
+ "errors": {
+  "https://www.superblocks.com/": {
+   "status": null,
+   "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1029)",
+   "final_url": "https://www.superblocks.com/",
+   "state": "error",
    "used_by": [
-    "espresso-ai:careers_url"
+    "superblocks:website",
+    "superblocks:source:Company website"
+   ]
+  },
+  "https://www.superblocks.com/careers#roles": {
+   "status": null,
+   "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1029)",
+   "final_url": "https://www.superblocks.com/careers#roles",
+   "state": "error",
+   "used_by": [
+    "superblocks:careers_url"
+   ]
+  },
+  "https://job-boards.greenhouse.io/humeai": {
+   "status": null,
+   "error": "timed out",
+   "final_url": "https://job-boards.greenhouse.io/humeai",
+   "state": "error",
+   "used_by": [
+    "hume-ai:careers_url"
    ]
   }
  },
- "errors": {},
  "blocked": {
   "https://www.businesswire.com/news/home/20250602787210/en/AgentSmyth-Raises-%248.7M-Seed-Round-From-FinTech-Collective-Thomson-Reuters-and-Others-to-Scale-Autonomous-Agent-Platform-for-Trading-and-Investment": {
    "status": 403,
@@ -58,16 +78,6 @@
     "news:august-funding-2025-08-05"
    ]
   },
-  "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation": {
-   "status": 403,
-   "final_url": "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation",
-   "state": "blocked",
-   "used_by": [
-    "bevado:source:Funding / news source",
-    "bevado:last_round.source",
-    "news:bevado-funding-2026-11-16"
-   ]
-  },
   "https://www.globenewswire.com/news-release/2025/09/16/3150865/0/en/Birches-Health-Announces-20M-Investment-From-AlleyCorp-General-Catalyst-and-Will-Ventures-to-Lead-Fight-Against-Gambling-Addiction.html": {
    "status": 403,
    "final_url": "https://www.globenewswire.com/news-release/2025/09/16/3150865/0/en/Birches-Health-Announces-20M-Investment-From-AlleyCorp-General-Catalyst-and-Will-Ventures-to-Lead-Fight-Against-Gambling-Addiction.html",
@@ -76,6 +86,16 @@
     "birches-health:source:Funding announcement",
     "birches-health:last_round.source",
     "news:birches-health-funding-2025-09-16"
+   ]
+  },
+  "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation": {
+   "status": 403,
+   "final_url": "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation",
+   "state": "blocked",
+   "used_by": [
+    "bevado:source:Funding / news source",
+    "bevado:last_round.source",
+    "news:bevado-funding-2026-11-16"
    ]
   },
   "https://www.businesswire.com/news/home/20241029778071/en/Brightwave-Secures-15M-Series-A-to-Scale-AI-Powered-Financial-Research-Platform": {
@@ -216,6 +236,16 @@
     "kalshi:source:Company website"
    ]
   },
+  "https://news.crunchbase.com/fintech/kashable-secures-60m-seriesc-goldman-sachs/": {
+   "status": 403,
+   "final_url": "https://news.crunchbase.com/fintech/kashable-secures-60m-seriesc-goldman-sachs/",
+   "state": "blocked",
+   "used_by": [
+    "kashable:source:Funding / news source",
+    "kashable:last_round.source",
+    "news:kashable-funding-2026-04-27"
+   ]
+  },
   "https://www.keychain.com/": {
    "status": 403,
    "final_url": "https://www.keychain.com/",
@@ -252,6 +282,17 @@
     "mura:source:Funding announcement",
     "mura:last_round.source",
     "news:mura-funding-2025-05-20"
+   ]
+  },
+  "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-$30-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses": {
+   "status": 403,
+   "final_url": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-$30-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses",
+   "state": "blocked",
+   "used_by": [
+    "narrative:source:Funding announcement (press release)",
+    "narrative:last_round.source",
+    "narrative:hq.source",
+    "news:narrative-funding-2026-12-02"
    ]
   },
   "https://www.businesswire.com/news/home/20260209595778/en/NineDot-Energy-Completes-%24431-Million-Financing-With-Natixis-Corporate-Investment-Banking-For-28-Battery-Energy-Storage-Projects-In-New-York-City": {
@@ -302,24 +343,24 @@
     "news:parable-funding-2025-11-04"
    ]
   },
-  "https://www.businesswire.com/news/home/20251202551013/en/PermitFlow-Raises-%2454-Million-to-Solve-Constructions-Biggest-Bottlenecks-With-AI": {
-   "status": 403,
-   "final_url": "https://www.businesswire.com/news/home/20251202551013/en/PermitFlow-Raises-%2454-Million-to-Solve-Constructions-Biggest-Bottlenecks-With-AI",
-   "state": "blocked",
-   "used_by": [
-    "permitflow:source:Funding announcement",
-    "permitflow:last_round.source",
-    "news:permitflow-funding-2025-12-02"
-   ]
-  },
   "https://www.streetinsider.com/Globe+Newswire/Phia+Raises+%2435M+Series+A+to+Build+the+AI+Alignment+Layer+for+Commerce/25898163.html": {
    "status": 403,
    "final_url": "https://www.streetinsider.com/Globe+Newswire/Phia+Raises+%2435M+Series+A+to+Build+the+AI+Alignment+Layer+for+Commerce/25898163.html",
    "state": "blocked",
    "used_by": [
-    "phia:source:Funding announcement",
+    "phia:source:Funding / news source",
     "phia:last_round.source",
     "news:phia-funding-2026-01-27"
+   ]
+  },
+  "https://www.businesswire.com/news/home/20250709269358/en/Polimorphic-Announces-%2418.6-Million-Series-A-Led-by-General-Catalyst-to-Drive-Government-Efficiency-with-AI": {
+   "status": 403,
+   "final_url": "https://www.businesswire.com/news/home/20250709269358/en/Polimorphic-Announces-%2418.6-Million-Series-A-Led-by-General-Catalyst-to-Drive-Government-Efficiency-with-AI",
+   "state": "blocked",
+   "used_by": [
+    "polimorphic:source:Funding / news source",
+    "polimorphic:last_round.source",
+    "news:polimorphic-funding-2025-07-09"
    ]
   },
   "https://posh.vip/": {
@@ -376,14 +417,6 @@
     "news:reflection-funding-2025-10-10"
    ]
   },
-  "https://www.rho.co/careers#Career-Roles": {
-   "status": 429,
-   "final_url": "https://www.rho.co/careers#Career-Roles",
-   "state": "blocked",
-   "used_by": [
-    "rho:careers_url"
-   ]
-  },
   "https://www.rho.co/": {
    "status": 429,
    "final_url": "https://www.rho.co/",
@@ -391,6 +424,14 @@
    "used_by": [
     "rho:website",
     "rho:source:Company website"
+   ]
+  },
+  "https://www.rho.co/careers#Career-Roles": {
+   "status": 429,
+   "final_url": "https://www.rho.co/careers#Career-Roles",
+   "state": "blocked",
+   "used_by": [
+    "rho:careers_url"
    ]
   },
   "https://www.forbes.com/sites/zoyahasan/2026/03/03/hinge-alums-raise-85-million-to-turn-social-media-scrolling-into-real-world-meetups/": {
@@ -403,14 +444,14 @@
     "news:rodeo-friends-funding-2026-03-03"
    ]
   },
-  "https://www.businesswire.com/news/home/20250709269358/en/Polimorphic-Announces-%2418.6-Million-Series-A-Led-by-General-Catalyst-to-Drive-Government-Efficiency-with-AI": {
+  "https://news.crunchbase.com/venture/nurx-journey-clinical-founders-raise-mental-health-startup-siggy/": {
    "status": 403,
-   "final_url": "https://www.businesswire.com/news/home/20250709269358/en/Polimorphic-Announces-%2418.6-Million-Series-A-Led-by-General-Catalyst-to-Drive-Government-Efficiency-with-AI",
+   "final_url": "https://news.crunchbase.com/venture/nurx-journey-clinical-founders-raise-mental-health-startup-siggy/",
    "state": "blocked",
    "used_by": [
-    "polimorphic:source:Funding / news source",
-    "polimorphic:last_round.source",
-    "news:polimorphic-funding-2025-07-09"
+    "siggy:source:Funding / news source",
+    "siggy:last_round.source",
+    "news:siggy-funding-2026-11-05"
    ]
   },
   "https://www.axios.com/pro/health-tech-deals/2025/03/25/silna-health-raises-27m-revenue-automation-rcm": {
@@ -433,12 +474,14 @@
     "news:spade-funding-2026-03-24"
    ]
   },
-  "https://sunsethq.com/careers#open-roles": {
+  "https://www.businesswire.com/news/home/20251202551013/en/PermitFlow-Raises-%2454-Million-to-Solve-Constructions-Biggest-Bottlenecks-With-AI": {
    "status": 403,
-   "final_url": "https://sunsethq.com/careers#open-roles",
+   "final_url": "https://www.businesswire.com/news/home/20251202551013/en/PermitFlow-Raises-%2454-Million-to-Solve-Constructions-Biggest-Bottlenecks-With-AI",
    "state": "blocked",
    "used_by": [
-    "sunset:careers_url"
+    "permitflow:source:Funding announcement",
+    "permitflow:last_round.source",
+    "news:permitflow-funding-2025-12-02"
    ]
   },
   "https://www.sunsethq.com/": {
@@ -448,6 +491,14 @@
    "used_by": [
     "sunset:website",
     "sunset:source:Company website"
+   ]
+  },
+  "https://sunsethq.com/careers#open-roles": {
+   "status": 403,
+   "final_url": "https://sunsethq.com/careers#open-roles",
+   "state": "blocked",
+   "used_by": [
+    "sunset:careers_url"
    ]
   },
   "https://www.businesswire.com/news/home/20250915745370/en/Tabs-Raises-%2455M-Series-B-Led-by-Lightspeed-to-Bring-AI-Agents-to-the-CFOs-Office": {

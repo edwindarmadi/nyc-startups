@@ -45,5 +45,52 @@
   "stage_detail": "Seed",
   "acquired_by": null,
   "careers_url": null
+ },
+ "narrative": {
+  "hq": {
+   "location": "New York, NY (company press release: 'Narrative is based in New York City')",
+   "source": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-$30-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses",
+   "source_type": "other"
+  },
+  "stage": "Series A",
+  "stage_detail": "Series A",
+  "last_round": {
+   "amount": "$25M Series A ($30M total with seed)",
+   "stage": "Series A",
+   "date": "2026-12-02",
+   "source": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-$30-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses"
+  },
+  "sources": [
+   {
+    "label": "startups.gallery profile",
+    "url": "https://startups.gallery/companies/narrative"
+   },
+   {
+    "label": "Company website",
+    "url": "https://narrative.co/"
+   },
+   {
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/company/thenarrative"
+   },
+   {
+    "label": "Funding announcement (press release)",
+    "url": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-$30-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses"
+   },
+   {
+    "label": "Series A detail (lead seed investor)",
+    "url": "https://99d.substack.com/p/narrative"
+   }
+  ]
+ },
+ "eon": {
+  "stage": "Series C+",
+  "stage_detail": "Series D",
+  "last_round": {
+   "amount": "$250M at a $7B valuation (round type not named; follows a $300M Series D)",
+   "stage": "unnamed round after Series D",
+   "date": "2026-12-01",
+   "source": "https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era"
+  }
  }
 }

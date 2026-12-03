@@ -183,8 +183,10 @@ def main():
             typ = 'acquisition' if st == 'acquired' else ('other' if st == 'public' else 'funding')
             head = {'acquisition': f"{s['name']} {lr['amount'][0].lower()+lr['amount'][1:]}", 'other': f"{s['name']} goes public: {lr['amount']}"}.get(typ, f"{s['name']} raised {lr['amount']}")
             news.append({'id': f"{cid}-{typ}-{lr['date']}", 'date': lr['date'], 'startup_id': cid, 'type': typ, 'headline': head, 'summary': s['description'], 'source_url': lr['url']})
-    for n in load('data/manual/news.json', []):
-        news.append(n)
+    # data/manual/news.json items replace auto-generated items with the same id (e.g. to correct a gallery headline)
+    manual_news = load('data/manual/news.json', []) or []
+    mids = {n['id'] for n in manual_news}
+    news = [n for n in news if n['id'] not in mids] + list(manual_news)
 
     for c in companies:
         o = overrides.get(c['id'])
