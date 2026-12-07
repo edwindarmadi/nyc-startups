@@ -1,9 +1,29 @@
 {
  "meta": {
-  "last_updated": "2026-12-03",
-  "count": 295
+  "last_updated": "2026-12-07",
+  "count": 301
  },
  "items": [
+  {
+   "id": "pangram-funding-2026-12-03",
+   "date": "2026-12-03",
+   "startup_id": "pangram",
+   "type": "funding",
+   "headline": "Pangram raised $50M Series A",
+   "summary": "Pangram Labs’ mission is to protect authenticity and preserve human connection in the context of the generative AI era.",
+   "source_url": "https://www.pangram.com/blog/series-a",
+   "round": "Series A"
+  },
+  {
+   "id": "method-security-funding-2026-12-03",
+   "date": "2026-12-03",
+   "startup_id": "method-security",
+   "type": "funding",
+   "headline": "Method Security raised $140M Series B",
+   "summary": "AI cyber-defense platform that lets banks, energy providers and government agencies pressure-test their own systems the way attackers would, automate fixes and hunt for threats.",
+   "source_url": "https://www.method.security/blog/series-b",
+   "round": "Series B"
+  },
   {
    "id": "onedosh-funding-2026-12-02",
    "date": "2026-12-02",
@@ -33,6 +53,26 @@
    "summary": "AI 'judgment layer' for risk and compliance teams at banks and fintechs; seed led by Slow Ventures. Customers include Lead Bank, Rain and Happen Bank.",
    "source_url": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-$30-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses",
    "round": "Series A"
+  },
+  {
+   "id": "manifest-os-other-2026-12-02",
+   "date": "2026-12-02",
+   "startup_id": "manifest-os",
+   "type": "other",
+   "headline": "Manifest buys immigration law firm DiRaimondo & Schroeder in its first AI-native law-firm roll-up",
+   "summary": "The New York corporate immigration firm's founders and team join Manifest Law, which runs on Manifest OS; reported value about $5M, mostly in equity.",
+   "source_url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+   "round": "unknown"
+  },
+  {
+   "id": "hoop-acquisition-2026-12-01",
+   "date": "2026-12-01",
+   "startup_id": "hoop",
+   "type": "acquisition",
+   "headline": "Hoop acquired by Superhuman (terms not disclosed)",
+   "summary": "AI to-do list that captured tasks automatically from email, Slack and meetings, built by early Trello leaders; acquired by Superhuman in December 2026 to become Superhuman Tasks.",
+   "source_url": "https://blog.superhuman.com/superhuman-acquires-hoop/",
+   "round": "acquired"
   },
   {
    "id": "eon-funding-2026-12-01",
@@ -493,6 +533,16 @@
    "summary": "Traversal is the AI site reliability engineer (AI SRE) for the enterprise, helping engineering teams autonomously diagnose, remediate, and prevent production incidents, even in the largest, most complex systems.",
    "source_url": "https://x.com/traversal_ai/status/2117665706355433963?a=IwblBjjTOiQuJaHgtQU&s=20",
    "round": "Series B"
+  },
+  {
+   "id": "hevo-funding-2026-11-03",
+   "date": "2026-11-03",
+   "startup_id": "hevo",
+   "type": "funding",
+   "headline": "HEVO raised $671K Regulation Crowdfunding (Wefunder; SEC progress update, subject to final accounting)",
+   "summary": "Brooklyn company building wireless (pad-based) charging for electric vehicles and fleets; raised from retail investors on Wefunder.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1587317/0001587317-26-000008.txt",
+   "round": "unknown"
   },
   {
    "id": "zenlytic-acq-2026-11-03",
@@ -1453,6 +1503,16 @@
    "summary": "Brand monitoring for the age of AI.",
    "source_url": "https://www.finsmes.com/2026/04/bluefish-raises-43m-in-series-b-funding.html",
    "round": "Series B"
+  },
+  {
+   "id": "standard-carbon-funding-2026-04-14",
+   "date": "2026-04-14",
+   "startup_id": "standard-carbon",
+   "type": "funding",
+   "headline": "Standard Carbon opens a Regulation Crowdfunding raise to scale its carbon-to-renewable-gas systems",
+   "summary": "Public offering to retail investors; amount raised so far not reported.",
+   "source_url": "https://www.globenewswire.com/news-release/2026/04/14/3273791/0/en/standard-carbon-launches-reg-cf-raise-to-scale-clean-energy-systems-nationwide.html",
+   "round": "unknown"
   },
   {
    "id": "yuzu-funding-2026-04-07",

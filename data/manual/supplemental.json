@@ -2050,5 +2050,111 @@
   "focus": [
    "ai_everyday"
   ]
+ },
+ {
+  "id": "method-security",
+  "name": "Method Security",
+  "website": "https://www.method.security",
+  "description": "AI cyber-defense platform that lets banks, energy providers and government agencies pressure-test their own systems the way attackers would, automate fixes and hunt for threats.",
+  "sectors": [
+   "Cybersecurity",
+   "AI"
+  ],
+  "stage": "Series B",
+  "last_round": {
+   "amount": "$140M Series B",
+   "date": "2026-12-03",
+   "url": "https://www.method.security/blog/series-b"
+  },
+  "hq_hint": "New York, NY (company press release dateline 'NEW YORK CITY, NY'; LinkedIn lists New York, NY)",
+  "hq_hint_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/method-security-raises-140-million-to-shift-the-balance-of-cyber-1548130",
+  "linkedin": "https://www.linkedin.com/company/method-security",
+  "careers_url": "https://www.method.security/careers",
+  "focus": []
+ },
+ {
+  "id": "hevo",
+  "name": "HEVO",
+  "website": "https://hevo.com",
+  "description": "Brooklyn company building wireless (pad-based) charging for electric vehicles and fleets; raised from retail investors on Wefunder.",
+  "sectors": [
+   "Climate",
+   "Transportation"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$671K Regulation Crowdfunding (Wefunder; SEC progress update, subject to final accounting)",
+   "date": "2026-11-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1587317/0001587317-26-000008.txt"
+  },
+  "linkedin": "https://www.linkedin.com/company/hevo-inc-",
+  "careers_url": null,
+  "focus": [
+   "climate"
+  ]
+ },
+ {
+  "id": "standard-carbon",
+  "name": "Standard Carbon",
+  "website": "https://www.standardcarbon.com",
+  "description": "Climate company converting captured carbon dioxide and surplus renewable electricity into pipeline-grade renewable natural gas with its 'Carbon Bridge' systems.",
+  "sectors": [
+   "Climate",
+   "Energy"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "unknown (Regulation Crowdfunding offering launched; amount raised not reported)",
+   "date": "2026-04-14",
+   "url": "https://www.globenewswire.com/news-release/2026/04/14/3273791/0/en/standard-carbon-launches-reg-cf-raise-to-scale-clean-energy-systems-nationwide.html"
+  },
+  "linkedin": "https://www.linkedin.com/company/standardcarbon",
+  "careers_url": null,
+  "focus": [
+   "climate"
+  ]
+ },
+ {
+  "id": "hoop",
+  "name": "Hoop",
+  "website": "https://www.hoop.app",
+  "description": "AI to-do list that captured tasks automatically from email, Slack and meetings, built by early Trello leaders; acquired by Superhuman in December 2026 to become Superhuman Tasks.",
+  "sectors": [
+   "Productivity",
+   "AI"
+  ],
+  "stage": "acquired",
+  "acquired_by": "Superhuman",
+  "last_round": {
+   "amount": "Acquired by Superhuman (terms not disclosed)",
+   "date": "2026-12-01",
+   "url": "https://blog.superhuman.com/superhuman-acquires-hoop/"
+  },
+  "hq_hint": "New York, NY (Hoop terms of use address: 69 Madison Ave #2270, New York, NY 10016; AlleyWatch: 'a New York-based' startup)",
+  "hq_hint_url": "https://www.hoop.app/terms",
+  "linkedin": "https://www.linkedin.com/company/hoopinc",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "civic-government",
+  "name": "Civic",
+  "website": "https://get-civic.com",
+  "description": "AI-native constituent-services software for government offices (Revere): triages mail and calls, manages casework and keeps searchable records; founded by former public servants.",
+  "sectors": [
+   "GovTech",
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "Seed (amount unknown; public sources disagree)",
+   "date": null,
+   "url": "https://www.vcbacked.co/company/civic-new-york"
+  },
+  "linkedin": "https://www.linkedin.com/company/get-civic",
+  "careers_url": null,
+  "focus": [
+   "civic"
+  ]
  }
 ]

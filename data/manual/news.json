@@ -179,5 +179,23 @@
   "headline": "Eon raised $70M Series C",
   "summary": "Eon is a next-generation cloud backup platform that introduces the first backup autopilot for cloud infrastructure.",
   "source_url": "https://www.prnewswire.com/il/news-releases/eons-valuation-reaches-1-4-billion-in-under-a-year-becoming-the-fastest-growing-company-in-cloud-infrastructure-302316568.html"
+ },
+ {
+  "id": "manifest-os-other-2026-12-02",
+  "date": "2026-12-02",
+  "startup_id": "manifest-os",
+  "type": "other",
+  "headline": "Manifest buys immigration law firm DiRaimondo & Schroeder in its first AI-native law-firm roll-up",
+  "summary": "The New York corporate immigration firm's founders and team join Manifest Law, which runs on Manifest OS; reported value about $5M, mostly in equity.",
+  "source_url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"
+ },
+ {
+  "id": "standard-carbon-funding-2026-04-14",
+  "date": "2026-04-14",
+  "startup_id": "standard-carbon",
+  "type": "funding",
+  "headline": "Standard Carbon opens a Regulation Crowdfunding raise to scale its carbon-to-renewable-gas systems",
+  "summary": "Public offering to retail investors; amount raised so far not reported.",
+  "source_url": "https://www.globenewswire.com/news-release/2026/04/14/3273791/0/en/standard-carbon-launches-reg-cf-raise-to-scale-clean-energy-systems-nationwide.html"
  }
 ]
