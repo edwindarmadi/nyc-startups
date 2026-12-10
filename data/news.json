@@ -1,9 +1,79 @@
 {
  "meta": {
-  "last_updated": "2026-12-07",
-  "count": 301
+  "last_updated": "2026-12-10",
+  "count": 307
  },
  "items": [
+  {
+   "id": "valkai-funding-2026-12-09",
+   "date": "2026-12-09",
+   "startup_id": "valkai",
+   "type": "funding",
+   "headline": "Valkai raised Series B (amount not disclosed; more than $250M raised to date, $1.5B valuation)",
+   "summary": "AI agent platform for life sciences teams that automates clinical development, regulatory, safety, manufacturing-quality and commercial work, with every output linked to its source.",
+   "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "round": "Series B"
+  },
+  {
+   "id": "alloy-health-funding-2026-12-09",
+   "date": "2026-12-09",
+   "startup_id": "alloy-health",
+   "type": "funding",
+   "headline": "Alloy Health raised $13M Series B",
+   "summary": "Telehealth platform for women over 40 offering menopause and midlife care, including prescription hormone therapy, from menopause-certified doctors.",
+   "source_url": "https://www.fiercehealthcare.com/finance/alloy-health-secures-13m-series-b",
+   "round": "Series B"
+  },
+  {
+   "id": "starlight-other-2026-12-09",
+   "date": "2026-12-09",
+   "startup_id": "starlight",
+   "type": "other",
+   "headline": "Starlight receives a Capital One resident services grant to expand benefits access for affordable-housing residents",
+   "summary": "Grant (amount not disclosed) supports public-benefit access, rent credit reporting, savings incentives and financial education in the Washington, D.C. area.",
+   "source_url": "https://www.finsmes.com/2026/12/starlight-receives-grant-from-capital-one.html",
+   "round": "unknown"
+  },
+  {
+   "id": "mecka-funding-2026-12-08",
+   "date": "2026-12-08",
+   "startup_id": "mecka",
+   "type": "funding",
+   "headline": "Mecka raised $126M Series C",
+   "summary": "Mecka AI is building the data infrastructure layer for robotics and embodied AI.",
+   "source_url": "https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/",
+   "round": "Series C"
+  },
+  {
+   "id": "reflexivity-funding-2026-12-08",
+   "date": "2026-12-08",
+   "startup_id": "reflexivity",
+   "type": "funding",
+   "headline": "Reflexivity raised $52M Series C",
+   "summary": "AI investment research engine for institutional investors: a proprietary market Knowledge Graph plus 'Alfred', an AI analyst that runs research and scenario analysis (formerly Toggle AI).",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html",
+   "round": "Series C"
+  },
+  {
+   "id": "obin-funding-2026-12-08",
+   "date": "2026-12-08",
+   "startup_id": "obin",
+   "type": "funding",
+   "headline": "Obin raised $28M Series A ($35M total)",
+   "summary": "Enterprise AI platform that deploys governed, auditable AI agents inside financial institutions for workflows like underwriting, portfolio monitoring, claims and risk detection.",
+   "source_url": "https://www.obin.ai/blog/obin-raises-35m-series-a",
+   "round": "Series A"
+  },
+  {
+   "id": "zo-computer-funding-2026-12-07",
+   "date": "2026-12-07",
+   "startup_id": "zo-computer",
+   "type": "funding",
+   "headline": "Zo Computer raised $20M Series A",
+   "summary": "The shared, API-first cloud for agents, code, and your team, combining compute, durable state, background automation, and your existing tools behind one API and policy layer.",
+   "source_url": "https://www.zo.computer/blog/series-a",
+   "round": "Series A"
+  },
   {
    "id": "pangram-funding-2026-12-03",
    "date": "2026-12-03",
@@ -873,16 +943,6 @@
    "summary": "Customers rely on Modal for instant GPU access, sub-second container starts, and native storage, so it's simple to serve low-latency inference, fine-tune models, and access production-ready sandboxes at scale.",
    "source_url": "https://modal.com/blog/1-billion-annualized-run-rate-series-d",
    "round": "Series D"
-  },
-  {
-   "id": "mecka-funding-2026-10-08",
-   "date": "2026-10-08",
-   "startup_id": "mecka",
-   "type": "funding",
-   "headline": "Mecka raised $60M Series B",
-   "summary": "Mecka AI is building the data infrastructure layer for robotics and embodied AI.",
-   "source_url": "https://www.mecka.ai/news/series-b",
-   "round": "Series B"
   },
   {
    "id": "stuut-funding-2026-10-07",

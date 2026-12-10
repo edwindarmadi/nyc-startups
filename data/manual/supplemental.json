@@ -2156,5 +2156,112 @@
   "focus": [
    "civic"
   ]
+ },
+ {
+  "id": "reflexivity",
+  "name": "Reflexivity",
+  "website": "https://reflexivity.com",
+  "description": "AI investment research engine for institutional investors: a proprietary market Knowledge Graph plus 'Alfred', an AI analyst that runs research and scenario analysis (formerly Toggle AI).",
+  "sectors": [
+   "FinTech",
+   "AI"
+  ],
+  "stage": "Series C+",
+  "stage_detail": "Series C",
+  "last_round": {
+   "amount": "$52M Series C",
+   "date": "2026-12-08",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html"
+  },
+  "hq_hint": "New York, NY (press release: 'headquartered in New York, with offices in London and Tokyo')",
+  "hq_hint_url": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html",
+  "linkedin": "https://www.linkedin.com/company/reflexivityai",
+  "careers_url": "https://reflexivity.com/careers",
+  "focus": []
+ },
+ {
+  "id": "obin",
+  "name": "Obin",
+  "website": "https://www.obin.ai",
+  "description": "Enterprise AI platform that deploys governed, auditable AI agents inside financial institutions for workflows like underwriting, portfolio monitoring, claims and risk detection.",
+  "sectors": [
+   "FinTech",
+   "AI"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$28M Series A ($35M total)",
+   "date": "2026-12-08",
+   "url": "https://www.obin.ai/blog/obin-raises-35m-series-a"
+  },
+  "hq_hint": "New York, NY (Business Wire release dateline 'NEW YORK')",
+  "hq_hint_url": "https://www.businesswire.com/news/home/20261208931832/en/Obin-Raises-%2435-Million-to-Scale-Agentic-Transformation-Across-Financial-Services",
+  "linkedin": "https://www.linkedin.com/company/obin-ai",
+  "careers_url": "https://www.obin.ai/careers",
+  "focus": []
+ },
+ {
+  "id": "valkai",
+  "name": "Valkai",
+  "website": "https://www.valkai.com",
+  "description": "AI agent platform for life sciences teams that automates clinical development, regulatory, safety, manufacturing-quality and commercial work, with every output linked to its source.",
+  "sectors": [
+   "Healthcare",
+   "AI"
+  ],
+  "stage": "Series B",
+  "last_round": {
+   "amount": "Series B (amount not disclosed; more than $250M raised to date, $1.5B valuation)",
+   "date": "2026-12-09",
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+  },
+  "hq_hint": "New York City, NY (Y Combinator company profile location)",
+  "hq_hint_url": "https://www.ycombinator.com/companies/valkai",
+  "linkedin": "https://www.linkedin.com/company/valk-ai",
+  "careers_url": "https://jobs.ashbyhq.com/valkai",
+  "focus": []
+ },
+ {
+  "id": "alloy-health",
+  "name": "Alloy Health",
+  "website": "https://www.myalloy.com",
+  "description": "Telehealth platform for women over 40 offering menopause and midlife care, including prescription hormone therapy, from menopause-certified doctors.",
+  "sectors": [
+   "Healthcare",
+   "Consumer"
+  ],
+  "stage": "Series B",
+  "last_round": {
+   "amount": "$13M Series B",
+   "date": "2026-12-09",
+   "url": "https://www.fiercehealthcare.com/finance/alloy-health-secures-13m-series-b"
+  },
+  "linkedin": "https://www.linkedin.com/company/alloyhealth",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "starlight",
+  "name": "Starlight",
+  "website": "https://www.get-starlight.com",
+  "description": "Financial-resilience platform embedded in bank and credit union apps that matches people with local, state and federal benefits (SNAP, Medicaid, childcare, rent and utility help) and guides them through applying.",
+  "sectors": [
+   "FinTech",
+   "GovTech"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "unknown",
+   "date": null,
+   "url": "https://www.get-starlight.com/"
+  },
+  "hq_hint": "Brooklyn, NY (LinkedIn HQ Brooklyn; FinSMEs: 'a NYC-based provider')",
+  "hq_hint_url": "https://www.finsmes.com/2026/12/starlight-receives-grant-from-capital-one.html",
+  "linkedin": "https://www.linkedin.com/company/get-starlight",
+  "careers_url": null,
+  "focus": [
+   "fair_finance",
+   "civic"
+  ]
  }
 ]

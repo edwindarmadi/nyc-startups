@@ -1,13 +1,23 @@
 {
- "checked_at": "2026-12-07T08:58:25",
- "total": 1573,
+ "checked_at": "2026-12-10T08:53:05",
+ "total": 1595,
  "summary": {
-  "ok": 1511,
-  "blocked": 59,
-  "error": 3
+  "ok": 1529,
+  "blocked": 62,
+  "error": 4
  },
  "dead": {},
  "errors": {
+  "https://hevo.com": {
+   "status": null,
+   "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)",
+   "final_url": "https://hevo.com",
+   "state": "error",
+   "used_by": [
+    "hevo:website",
+    "hevo:source:Company website"
+   ]
+  },
   "https://www.superblocks.com/": {
    "status": null,
    "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1029)",
@@ -27,15 +37,15 @@
     "superblocks:careers_url"
    ]
   },
-  "https://www.forbes.com/sites/charliefink/2025/11/04/parable-raises-165-million-to-power-ai-transformation-with-real-data/": {
+  "https://www.businesswire.com/news/home/20260527047143/en/Pace-Raises-%2446-Million-Series-B-to-Build-the-Next-Century-of-Insurance": {
    "status": null,
    "error": "timed out",
-   "final_url": "https://www.forbes.com/sites/charliefink/2025/11/04/parable-raises-165-million-to-power-ai-transformation-with-real-data/",
+   "final_url": "https://www.businesswire.com/news/home/20260527047143/en/Pace-Raises-%2446-Million-Series-B-to-Build-the-Next-Century-of-Insurance",
    "state": "error",
    "used_by": [
-    "parable:source:Funding announcement",
-    "parable:last_round.source",
-    "news:parable-funding-2025-11-04"
+    "pace:source:Funding announcement",
+    "pace:last_round.source",
+    "news:pace-funding-2026-05-27"
    ]
   }
  },
@@ -98,6 +108,15 @@
     "birches-health:source:Funding announcement",
     "birches-health:last_round.source",
     "news:birches-health-funding-2025-09-16"
+   ]
+  },
+  "https://board.fun/": {
+   "status": 429,
+   "final_url": "https://board.fun/",
+   "state": "blocked",
+   "used_by": [
+    "board:website",
+    "board:source:Company website"
    ]
   },
   "https://www.businesswire.com/news/home/20241029778071/en/Brightwave-Secures-15M-Series-A-to-Scale-AI-Powered-Financial-Research-Platform": {
@@ -257,6 +276,15 @@
     "kalshi:source:Company website"
    ]
   },
+  "https://www.linkedin.com/company/kashable": {
+   "status": 429,
+   "final_url": "https://www.linkedin.com/company/kashable",
+   "state": "blocked",
+   "used_by": [
+    "kashable:source:LinkedIn",
+    "kashable:hq.source"
+   ]
+  },
   "https://www.keychain.com/": {
    "status": 403,
    "final_url": "https://www.keychain.com/",
@@ -273,6 +301,16 @@
    "used_by": [
     "logos:source:HQ source",
     "news:logos-launch-2026-11-02"
+   ]
+  },
+  "https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/": {
+   "status": 403,
+   "final_url": "https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/",
+   "state": "blocked",
+   "used_by": [
+    "mecka:source:Funding announcement",
+    "mecka:last_round.source",
+    "news:mecka-funding-2026-12-08"
    ]
   },
   "https://app.dealroom.co/news/feed/melius-raises-25m-for-ai-agents-lab-handling-creative-production-busywork?__cf_chl_tk=ilwaL31Ak4vWFnauWGIuJTKJB4HQw43b.SYuo4H6NFQ-1791311275-1.0.1.1-d_i7JzjpQoMQPsE7JH2ebzzj8vThyW7B5Y73QI5vvE8": {
@@ -316,6 +354,14 @@
     "news:ninedot-energy-funding-2026-02-09"
    ]
   },
+  "https://www.businesswire.com/news/home/20261208931832/en/Obin-Raises-%2435-Million-to-Scale-Agentic-Transformation-Across-Financial-Services": {
+   "status": 403,
+   "final_url": "https://www.businesswire.com/news/home/20261208931832/en/Obin-Raises-%2435-Million-to-Scale-Agentic-Transformation-Across-Financial-Services",
+   "state": "blocked",
+   "used_by": [
+    "obin:source:HQ source"
+   ]
+  },
   "https://www.businesswire.com/news/home/20261029104545/en/Opentrons-Announces-%2440M-Series-E-Round-to-Standardize-AI-Driven-Science-on-Its-Robots": {
    "status": 403,
    "final_url": "https://www.businesswire.com/news/home/20261029104545/en/Opentrons-Announces-%2440M-Series-E-Round-to-Standardize-AI-Driven-Science-on-Its-Robots",
@@ -334,14 +380,14 @@
     "pacagen:careers_url"
    ]
   },
-  "https://www.businesswire.com/news/home/20260527047143/en/Pace-Raises-%2446-Million-Series-B-to-Build-the-Next-Century-of-Insurance": {
+  "https://www.forbes.com/sites/charliefink/2025/11/04/parable-raises-165-million-to-power-ai-transformation-with-real-data/": {
    "status": 403,
-   "final_url": "https://www.businesswire.com/news/home/20260527047143/en/Pace-Raises-%2446-Million-Series-B-to-Build-the-Next-Century-of-Insurance",
+   "final_url": "https://www.forbes.com/sites/charliefink/2025/11/04/parable-raises-165-million-to-power-ai-transformation-with-real-data/",
    "state": "blocked",
    "used_by": [
-    "pace:source:Funding announcement",
-    "pace:last_round.source",
-    "news:pace-funding-2026-05-27"
+    "parable:source:Funding announcement",
+    "parable:last_round.source",
+    "news:parable-funding-2025-11-04"
    ]
   },
   "https://www.businesswire.com/news/home/20251202551013/en/PermitFlow-Raises-%2454-Million-to-Solve-Constructions-Biggest-Bottlenecks-With-AI": {
@@ -428,21 +474,14 @@
     "news:reflection-funding-2025-10-10"
    ]
   },
-  "https://www.rho.co/": {
-   "status": 429,
-   "final_url": "https://www.rho.co/",
+  "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html": {
+   "status": 403,
+   "final_url": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html",
    "state": "blocked",
    "used_by": [
-    "rho:website",
-    "rho:source:Company website"
-   ]
-  },
-  "https://www.rho.co/careers#Career-Roles": {
-   "status": 429,
-   "final_url": "https://www.rho.co/careers#Career-Roles",
-   "state": "blocked",
-   "used_by": [
-    "rho:careers_url"
+    "reflexivity:source:Funding / news source",
+    "reflexivity:last_round.source",
+    "news:reflexivity-funding-2026-12-08"
    ]
   },
   "https://www.forbes.com/sites/zoyahasan/2026/03/03/hinge-alums-raise-85-million-to-turn-social-media-scrolling-into-real-world-meetups/": {
@@ -485,6 +524,14 @@
     "news:standard-carbon-funding-2026-04-14"
    ]
   },
+  "https://sunsethq.com/careers#open-roles": {
+   "status": 403,
+   "final_url": "https://sunsethq.com/careers#open-roles",
+   "state": "blocked",
+   "used_by": [
+    "sunset:careers_url"
+   ]
+  },
   "https://www.sunsethq.com/": {
    "status": 403,
    "final_url": "https://www.sunsethq.com/",
@@ -492,14 +539,6 @@
    "used_by": [
     "sunset:website",
     "sunset:source:Company website"
-   ]
-  },
-  "https://sunsethq.com/careers#open-roles": {
-   "status": 403,
-   "final_url": "https://sunsethq.com/careers#open-roles",
-   "state": "blocked",
-   "used_by": [
-    "sunset:careers_url"
    ]
   },
   "https://www.businesswire.com/news/home/20250915745370/en/Tabs-Raises-%2455M-Series-B-Led-by-Lightspeed-to-Bring-AI-Agents-to-the-CFOs-Office": {
@@ -578,20 +617,20 @@
     "news:finchlegal-funding-2026-11-18"
    ]
   },
-  "https://www.inc.com/sam-blum/exclusive-the-founder-of-acorns-wants-to-unfck-americans-taxes/91436566": {
-   "status": 403,
-   "final_url": "https://www.inc.com/sam-blum/exclusive-the-founder-of-acorns-wants-to-unfck-americans-taxes/91436566",
-   "state": "blocked",
-   "used_by": [
-    "news:accountable-launch-2026-11-16"
-   ]
-  },
   "https://www.businesswire.com/news/home/20261111924315/en/Imprint-Raises-%24130-Million-to-Help-Brands-Build-Customer-Loyalty-as-AI-Reshapes-Commerce": {
    "status": 403,
    "final_url": "https://www.businesswire.com/news/home/20261111924315/en/Imprint-Raises-%24130-Million-to-Help-Brands-Build-Customer-Loyalty-as-AI-Reshapes-Commerce",
    "state": "blocked",
    "used_by": [
     "news:imprint-access-launch-2026-11-11"
+   ]
+  },
+  "https://www.inc.com/sam-blum/exclusive-the-founder-of-acorns-wants-to-unfck-americans-taxes/91436566": {
+   "status": 403,
+   "final_url": "https://www.inc.com/sam-blum/exclusive-the-founder-of-acorns-wants-to-unfck-americans-taxes/91436566",
+   "state": "blocked",
+   "used_by": [
+    "news:accountable-launch-2026-11-16"
    ]
   },
   "https://www.fintechfutures.com/venture-capital-funding/prism-data-lands-20m-series-a-funding": {
