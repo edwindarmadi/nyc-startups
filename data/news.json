@@ -1,9 +1,49 @@
 {
  "meta": {
-  "last_updated": "2026-12-10",
-  "count": 307
+  "last_updated": "2026-12-14",
+  "count": 311
  },
  "items": [
+  {
+   "id": "rogo-funding-2026-12-10",
+   "date": "2026-12-10",
+   "startup_id": "rogo",
+   "type": "funding",
+   "headline": "Rogo raised $400M Series E",
+   "summary": "Rogo is the AI operating system for finance.",
+   "source_url": "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
+   "round": "Series E+"
+  },
+  {
+   "id": "runlayer-funding-2026-12-10",
+   "date": "2026-12-10",
+   "startup_id": "runlayer",
+   "type": "funding",
+   "headline": "Runlayer raised $90M Series B",
+   "summary": "Runlayer is one platform for MCPs, Skills, and Agents.",
+   "source_url": "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella",
+   "round": "Series B"
+  },
+  {
+   "id": "ascertain-funding-2026-12-10",
+   "date": "2026-12-10",
+   "startup_id": "ascertain",
+   "type": "funding",
+   "headline": "Ascertain raises $24M strategic round co-led by Deerfield Management and Alive VC",
+   "summary": "Healthcare agentic-AI company automating prior authorizations, eligibility, referrals and care transitions; round type not named (follows a $10M Series A in Apr 2025).",
+   "source_url": "https://www.prnewswire.com/news-releases/ascertain-announces-24-million-investment-to-scale-agentic-ai-platform-and-expand-commercial-deployments-302963409.html",
+   "round": "unknown"
+  },
+  {
+   "id": "lenora-health-funding-2026-12-10",
+   "date": "2026-12-10",
+   "startup_id": "lenora-health",
+   "type": "funding",
+   "headline": "Lenora Health raises $7.5M led by Edison Partners",
+   "summary": "Runs employer health plans for mid-market companies and is paid only from delivered savings; round type not named.",
+   "source_url": "https://hitconsultant.net/2026/12/10/lenora-health-raises-7-5-million-edison-partners-first-party-healthcare/",
+   "round": "unknown"
+  },
   {
    "id": "valkai-funding-2026-12-09",
    "date": "2026-12-09",
@@ -25,6 +65,16 @@
    "round": "Series B"
   },
   {
+   "id": "tapstitch-funding-2026-12-09",
+   "date": "2026-12-09",
+   "startup_id": "tapstitch",
+   "type": "funding",
+   "headline": "Tapstitch raised $42M Series A",
+   "summary": "Fashion-on-demand commerce platform that lets apparel brands and creators design, launch and sell clothing with no inventory, connecting storefronts to on-demand manufacturing and fulfillment.",
+   "source_url": "https://www.prnewswire.com/news-releases/tapstitch-raises-42m-in-series-a-funding-surpasses-150m-in-annualized-revenue-302961637.html",
+   "round": "Series A"
+  },
+  {
    "id": "starlight-other-2026-12-09",
    "date": "2026-12-09",
    "startup_id": "starlight",
@@ -32,6 +82,16 @@
    "headline": "Starlight receives a Capital One resident services grant to expand benefits access for affordable-housing residents",
    "summary": "Grant (amount not disclosed) supports public-benefit access, rent credit reporting, savings incentives and financial education in the Washington, D.C. area.",
    "source_url": "https://www.finsmes.com/2026/12/starlight-receives-grant-from-capital-one.html",
+   "round": "unknown"
+  },
+  {
+   "id": "miso-funding-2026-12-09",
+   "date": "2026-12-09",
+   "startup_id": "miso",
+   "type": "funding",
+   "headline": "Miso raises $4.8M led by Adjacent and Valar Ventures for its iMessage AI travel agent",
+   "summary": "Text-based travel agent that books and manages flights and hotels, backed by human specialists; round type not disclosed.",
+   "source_url": "https://techfundingnews.com/adjacent-and-valar-ventures-back-misos-4-8m-bid-to-put-an-ai-travel-agent-in-imessage/",
    "round": "unknown"
   },
   {
@@ -1305,16 +1365,6 @@
    "round": "Series B"
   },
   {
-   "id": "runlayer-funding-2026-06-24",
-   "date": "2026-06-24",
-   "startup_id": "runlayer",
-   "type": "funding",
-   "headline": "Runlayer raised $30M Series A",
-   "summary": "Runlayer is one platform for MCPs, Skills, and Agents.",
-   "source_url": "https://x.com/berman66/status/2069787264654156194?s=20",
-   "round": "Series A"
-  },
-  {
    "id": "taktile-funding-2026-06-24",
    "date": "2026-06-24",
    "startup_id": "taktile",
@@ -1493,16 +1543,6 @@
    "summary": "Actively transforms revenue teams from human-led execution to Intelligence-Led Revenue — a new way of running revenue where AI agents do the work humans cannot sustain at scale.",
    "source_url": "https://www.linkedin.com/posts/actively-ai_we-just-raised-a-45m-series-b-because-the-activity-7454884706635894784-tK8W?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAVW6K4BmlBkZifhsLVjLJJRFyrJJsrdIAc",
    "round": "Series B"
-  },
-  {
-   "id": "rogo-funding-2026-04-29",
-   "date": "2026-04-29",
-   "startup_id": "rogo",
-   "type": "funding",
-   "headline": "Rogo raised $160M Series D",
-   "summary": "Rogo is the AI operating system for finance.",
-   "source_url": "https://www.finsmes.com/2026/04/rogo-raises-160m-in-series-d-funding.html",
-   "round": "Series D"
   },
   {
    "id": "manifest-os-funding-2026-04-28",
@@ -2430,7 +2470,7 @@
    "startup_id": "sola-ai",
    "type": "funding",
    "headline": "Sola raised $17M Series A",
-   "summary": "Sola is the AI-native platform redefining automation, enabling the enterprises of tomorrow to automate workflows with intelligent agents beyond the limits of traditional RPA.",
+   "summary": "Sola is an AI-native platform reinventing enterprise process automation and disrupting legacy RPA tools.",
    "source_url": "https://x.com/NeilDeshmukh/status/1956013918532325742",
    "round": "Series A"
   },
@@ -2980,7 +3020,7 @@
    "startup_id": "mirage",
    "type": "funding",
    "headline": "Mirage raised $100M Series C",
-   "summary": "Mirage (fka Captions) is the leading AI short-form video company.",
+   "summary": "Mirage (fka Captions) is an AI video company focused on making creation dramatically easier.",
    "source_url": "https://www.captions.ai/blog-post/captions-announces-series-c-to-invest-100m-in-ai-video-research-in-new-york",
    "round": "Series C"
   },

@@ -2263,5 +2263,67 @@
    "fair_finance",
    "civic"
   ]
+ },
+ {
+  "id": "ascertain",
+  "name": "Ascertain",
+  "website": "https://www.ascertain.com",
+  "description": "Agentic AI plus embedded operations staff that run prior authorizations, eligibility checks, referrals and care transitions for specialty provider groups and health systems, inside their existing systems.",
+  "sectors": [
+   "Healthcare",
+   "AI"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$24M strategic financing (round type not named; follows a $10M Series A in Apr 2025)",
+   "date": "2026-12-10",
+   "url": "https://www.prnewswire.com/news-releases/ascertain-announces-24-million-investment-to-scale-agentic-ai-platform-and-expand-commercial-deployments-302963409.html"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ New York, NY; press release dateline 'NEW YORK'; FinSMEs: 'a NYC-based provider')",
+  "hq_hint_url": "https://www.finsmes.com/2026/12/ascertain-raises-24m-in-funding.html",
+  "linkedin": "https://www.linkedin.com/company/ascertain-ai",
+  "careers_url": "https://jobs.ashbyhq.com/ascertain",
+  "focus": []
+ },
+ {
+  "id": "tapstitch",
+  "name": "Tapstitch",
+  "website": "https://www.tapstitch.com",
+  "description": "Fashion-on-demand commerce platform that lets apparel brands and creators design, launch and sell clothing with no inventory, connecting storefronts to on-demand manufacturing and fulfillment.",
+  "sectors": [
+   "E-commerce",
+   "Fashion"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$42M Series A",
+   "date": "2026-12-09",
+   "url": "https://www.prnewswire.com/news-releases/tapstitch-raises-42m-in-series-a-funding-surpasses-150m-in-annualized-revenue-302961637.html"
+  },
+  "hq_hint": "New York (LinkedIn HQ New York; New York Business Journal NYC VC deals roundup Dec 11, 2026)",
+  "hq_hint_url": "https://www.bizjournals.com/newyork/news/2026/12/11/reflex-raises-52m-plus-other-nyc-fundraising-news.html",
+  "linkedin": "https://www.linkedin.com/company/tapstitch",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "lenora-health",
+  "name": "Lenora Health",
+  "website": "https://www.lenorahealth.com",
+  "description": "Runs employer health plans for mid-market companies (plan design, claims, pharmacy and clinician-led care) and is paid only from the savings it delivers.",
+  "sectors": [
+   "Healthcare"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$7.5M (round type not named; led by Edison Partners)",
+   "date": "2026-12-10",
+   "url": "https://hitconsultant.net/2026/12/10/lenora-health-raises-7-5-million-edison-partners-first-party-healthcare/"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ New York, NY; AlleyWatch NYC daily funding report 12/10/2026)",
+  "hq_hint_url": "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-10-2026/",
+  "linkedin": "https://www.linkedin.com/company/lenorahealth",
+  "careers_url": null,
+  "focus": []
  }
 ]

@@ -1,21 +1,20 @@
 {
- "checked_at": "2026-12-10T08:53:05",
- "total": 1595,
+ "checked_at": "2026-12-14T08:54:01",
+ "total": 1610,
  "summary": {
-  "ok": 1529,
-  "blocked": 62,
-  "error": 4
+  "ok": 1543,
+  "blocked": 64,
+  "error": 3
  },
  "dead": {},
  "errors": {
-  "https://hevo.com": {
+  "https://www.superblocks.com/careers#roles": {
    "status": null,
-   "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)",
-   "final_url": "https://hevo.com",
+   "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1029)",
+   "final_url": "https://www.superblocks.com/careers#roles",
    "state": "error",
    "used_by": [
-    "hevo:website",
-    "hevo:source:Company website"
+    "superblocks:careers_url"
    ]
   },
   "https://www.superblocks.com/": {
@@ -28,24 +27,14 @@
     "superblocks:source:Company website"
    ]
   },
-  "https://www.superblocks.com/careers#roles": {
+  "https://hevo.com": {
    "status": null,
-   "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1029)",
-   "final_url": "https://www.superblocks.com/careers#roles",
+   "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)",
+   "final_url": "https://hevo.com",
    "state": "error",
    "used_by": [
-    "superblocks:careers_url"
-   ]
-  },
-  "https://www.businesswire.com/news/home/20260527047143/en/Pace-Raises-%2446-Million-Series-B-to-Build-the-Next-Century-of-Insurance": {
-   "status": null,
-   "error": "timed out",
-   "final_url": "https://www.businesswire.com/news/home/20260527047143/en/Pace-Raises-%2446-Million-Series-B-to-Build-the-Next-Century-of-Insurance",
-   "state": "error",
-   "used_by": [
-    "pace:source:Funding announcement",
-    "pace:last_round.source",
-    "news:pace-funding-2026-05-27"
+    "hevo:website",
+    "hevo:source:Company website"
    ]
   }
  },
@@ -108,15 +97,6 @@
     "birches-health:source:Funding announcement",
     "birches-health:last_round.source",
     "news:birches-health-funding-2025-09-16"
-   ]
-  },
-  "https://board.fun/": {
-   "status": 429,
-   "final_url": "https://board.fun/",
-   "state": "blocked",
-   "used_by": [
-    "board:website",
-    "board:source:Company website"
    ]
   },
   "https://www.businesswire.com/news/home/20241029778071/en/Brightwave-Secures-15M-Series-A-to-Scale-AI-Powered-Financial-Research-Platform": {
@@ -209,14 +189,6 @@
     "fora:source:Company website"
    ]
   },
-  "https://www.foratravel.com/careers/jobs": {
-   "status": 429,
-   "final_url": "https://www.foratravel.com/careers/jobs",
-   "state": "blocked",
-   "used_by": [
-    "fora:careers_url"
-   ]
-  },
   "https://www.businesswire.com/news/home/20260908463918/en/Forus-Raises-%24150M-at-a-%243B-Valuation-as-Its-AI-Network-Becomes-How-Medicine-Reaches-Patients": {
    "status": 403,
    "final_url": "https://www.businesswire.com/news/home/20260908463918/en/Forus-Raises-%24150M-at-a-%243B-Valuation-as-Its-AI-Network-Becomes-How-Medicine-Reaches-Patients",
@@ -225,6 +197,14 @@
     "forus:source:Funding announcement",
     "forus:last_round.source",
     "news:forus-funding-2026-09-08"
+   ]
+  },
+  "https://www.foratravel.com/careers/jobs": {
+   "status": 429,
+   "final_url": "https://www.foratravel.com/careers/jobs",
+   "state": "blocked",
+   "used_by": [
+    "fora:careers_url"
    ]
   },
   "https://www.globenewswire.com/news-release/2022/09/12/2513846/0/en/Gotham-Greens-Raises-310-Million-in-Fresh-Funding-To-Accelerate-National-Greenhouse-Expansion.html": {
@@ -276,15 +256,6 @@
     "kalshi:source:Company website"
    ]
   },
-  "https://www.linkedin.com/company/kashable": {
-   "status": 429,
-   "final_url": "https://www.linkedin.com/company/kashable",
-   "state": "blocked",
-   "used_by": [
-    "kashable:source:LinkedIn",
-    "kashable:hq.source"
-   ]
-  },
   "https://www.keychain.com/": {
    "status": 403,
    "final_url": "https://www.keychain.com/",
@@ -321,6 +292,15 @@
     "melius:source:Funding announcement",
     "melius:last_round.source",
     "news:melius-funding-2026-10-06"
+   ]
+  },
+  "https://techfundingnews.com/adjacent-and-valar-ventures-back-misos-4-8m-bid-to-put-an-ai-travel-agent-in-imessage/": {
+   "status": 403,
+   "final_url": "https://techfundingnews.com/adjacent-and-valar-ventures-back-misos-4-8m-bid-to-put-an-ai-travel-agent-in-imessage/",
+   "state": "blocked",
+   "used_by": [
+    "miso:last_round.source",
+    "news:miso-funding-2026-12-09"
    ]
   },
   "https://www.businesswire.com/news/home/20250520307500/en/Mura-Emerges-From-Stealth-with-%246-Million-in-Seed-Funding-to-Automate-Commercial-Field-Service-Operations-with-AI": {
@@ -370,6 +350,16 @@
     "opentrons:source:Funding / news source",
     "opentrons:last_round.source",
     "news:opentrons-funding-2026-10-29"
+   ]
+  },
+  "https://www.businesswire.com/news/home/20260527047143/en/Pace-Raises-%2446-Million-Series-B-to-Build-the-Next-Century-of-Insurance": {
+   "status": 403,
+   "final_url": "https://www.businesswire.com/news/home/20260527047143/en/Pace-Raises-%2446-Million-Series-B-to-Build-the-Next-Century-of-Insurance",
+   "state": "blocked",
+   "used_by": [
+    "pace:source:Funding announcement",
+    "pace:last_round.source",
+    "news:pace-funding-2026-05-27"
    ]
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSew2Gn79YaC2J1GUXYo9tfkmfmmtfa-igryl6Rut-9e85D_KA/viewform?usp=sharing&ouid=106708986754664555461&urp=gmail_link": {
@@ -484,16 +474,6 @@
     "news:reflexivity-funding-2026-12-08"
    ]
   },
-  "https://www.forbes.com/sites/zoyahasan/2026/03/03/hinge-alums-raise-85-million-to-turn-social-media-scrolling-into-real-world-meetups/": {
-   "status": 403,
-   "final_url": "https://www.forbes.com/sites/zoyahasan/2026/03/03/hinge-alums-raise-85-million-to-turn-social-media-scrolling-into-real-world-meetups/",
-   "state": "blocked",
-   "used_by": [
-    "rodeo-friends:source:Funding announcement",
-    "rodeo-friends:last_round.source",
-    "news:rodeo-friends-funding-2026-03-03"
-   ]
-  },
   "https://www.axios.com/pro/health-tech-deals/2025/03/25/silna-health-raises-27m-revenue-automation-rcm": {
    "status": 403,
    "final_url": "https://www.axios.com/pro/health-tech-deals/2025/03/25/silna-health-raises-27m-revenue-automation-rcm",
@@ -502,6 +482,16 @@
     "silna:source:Funding announcement",
     "silna:last_round.source",
     "news:silna-funding-2025-03-25"
+   ]
+  },
+  "https://www.forbes.com/sites/zoyahasan/2026/03/03/hinge-alums-raise-85-million-to-turn-social-media-scrolling-into-real-world-meetups/": {
+   "status": 403,
+   "final_url": "https://www.forbes.com/sites/zoyahasan/2026/03/03/hinge-alums-raise-85-million-to-turn-social-media-scrolling-into-real-world-meetups/",
+   "state": "blocked",
+   "used_by": [
+    "rodeo-friends:source:Funding announcement",
+    "rodeo-friends:last_round.source",
+    "news:rodeo-friends-funding-2026-03-03"
    ]
   },
   "https://www.businesswire.com/news/home/20260324472369/en/Spade-Announces-%2440m-Series-B-Raise-to-Build-The-Data-and-AI-Platform-for-Modern-Finance": {
@@ -524,12 +514,13 @@
     "news:standard-carbon-funding-2026-04-14"
    ]
   },
-  "https://sunsethq.com/careers#open-roles": {
+  "https://www.stash.com": {
    "status": 403,
-   "final_url": "https://sunsethq.com/careers#open-roles",
+   "final_url": "https://www.stash.com",
    "state": "blocked",
    "used_by": [
-    "sunset:careers_url"
+    "stash:website",
+    "stash:source:Company website"
    ]
   },
   "https://www.sunsethq.com/": {
@@ -541,6 +532,14 @@
     "sunset:source:Company website"
    ]
   },
+  "https://sunsethq.com/careers#open-roles": {
+   "status": 403,
+   "final_url": "https://sunsethq.com/careers#open-roles",
+   "state": "blocked",
+   "used_by": [
+    "sunset:careers_url"
+   ]
+  },
   "https://www.businesswire.com/news/home/20250915745370/en/Tabs-Raises-%2455M-Series-B-Led-by-Lightspeed-to-Bring-AI-Agents-to-the-CFOs-Office": {
    "status": 403,
    "final_url": "https://www.businesswire.com/news/home/20250915745370/en/Tabs-Raises-%2455M-Series-B-Led-by-Lightspeed-to-Bring-AI-Agents-to-the-CFOs-Office",
@@ -549,6 +548,14 @@
     "tabs:source:Funding announcement",
     "tabs:last_round.source",
     "news:tabs-funding-2025-09-16"
+   ]
+  },
+  "https://www.bizjournals.com/newyork/news/2026/12/11/reflex-raises-52m-plus-other-nyc-fundraising-news.html": {
+   "status": 403,
+   "final_url": "https://www.bizjournals.com/newyork/news/2026/12/11/reflex-raises-52m-plus-other-nyc-fundraising-news.html",
+   "state": "blocked",
+   "used_by": [
+    "tapstitch:source:HQ source"
    ]
   },
   "https://jobs.gusto.com/boards/veris-technologies-inc-dadc87fc-640c-4bff-837d-fa65c392e997": {
@@ -625,20 +632,20 @@
     "news:imprint-access-launch-2026-11-11"
    ]
   },
-  "https://www.inc.com/sam-blum/exclusive-the-founder-of-acorns-wants-to-unfck-americans-taxes/91436566": {
-   "status": 403,
-   "final_url": "https://www.inc.com/sam-blum/exclusive-the-founder-of-acorns-wants-to-unfck-americans-taxes/91436566",
-   "state": "blocked",
-   "used_by": [
-    "news:accountable-launch-2026-11-16"
-   ]
-  },
   "https://www.fintechfutures.com/venture-capital-funding/prism-data-lands-20m-series-a-funding": {
    "status": 403,
    "final_url": "https://www.fintechfutures.com/venture-capital-funding/prism-data-lands-20m-series-a-funding",
    "state": "blocked",
    "used_by": [
     "news:prism-data-launch-2026-10-19"
+   ]
+  },
+  "https://www.inc.com/sam-blum/exclusive-the-founder-of-acorns-wants-to-unfck-americans-taxes/91436566": {
+   "status": 403,
+   "final_url": "https://www.inc.com/sam-blum/exclusive-the-founder-of-acorns-wants-to-unfck-americans-taxes/91436566",
+   "state": "blocked",
+   "used_by": [
+    "news:accountable-launch-2026-11-16"
    ]
   }
  }
