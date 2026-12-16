@@ -93,6 +93,16 @@ Checks after a run:
   role snapshot on their company page instead, clearly labelled.
 - Then commit `data/jobs.json data/jobs-coverage.json public/data/jobs.json` and push (Vercel auto-deploys).
 
+## Discovery with Exa (added 2026-12-15, requested by Edwin via Chihiro)
+
+Besides startups.gallery, search with the Exa connector (`web_search_exa`; read pages with `web_fetch_exa`, not the billable agent tool).
+Write queries that describe the page wanted, e.g. "announcement of a New York City-based startup raising a seed or Series A round",
+"AlleyWatch NYC daily funding report <month year>", "New York climate tech startup raises funding", "NYC fintech startup expanding financial access raises round",
+"New York government technology startup funding", "New York consumer AI app startup raises seed". Objective: rank funding news from the last ~2 months first and pull
+company name, what it does, HQ, round, amount, date and source URL. Also read the latest AlleyWatch "New York Tech Daily Funding Report" pages.
+Treat results as leads: confirm NYC HQ (LinkedIn Headquarters field, or a press/site statement; a bare "NEW YORK" dateline is weak), check startups.json/dropped.json/UPDATE.md skip notes for duplicates,
+and add via `data/manual/supplemental.json` as described below.
+
 ## Adding a company by hand
 
 Append to `data/manual/supplemental.json`:
