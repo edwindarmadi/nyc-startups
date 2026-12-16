@@ -1,22 +1,13 @@
 {
- "checked_at": "2026-12-14T08:54:01",
- "total": 1610,
+ "checked_at": "2026-12-15T22:55:36",
+ "total": 1671,
  "summary": {
-  "ok": 1543,
-  "blocked": 64,
-  "error": 3
+  "ok": 1601,
+  "blocked": 68,
+  "error": 2
  },
  "dead": {},
  "errors": {
-  "https://www.superblocks.com/careers#roles": {
-   "status": null,
-   "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1029)",
-   "final_url": "https://www.superblocks.com/careers#roles",
-   "state": "error",
-   "used_by": [
-    "superblocks:careers_url"
-   ]
-  },
   "https://www.superblocks.com/": {
    "status": null,
    "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1029)",
@@ -27,14 +18,13 @@
     "superblocks:source:Company website"
    ]
   },
-  "https://hevo.com": {
+  "https://www.superblocks.com/careers#roles": {
    "status": null,
-   "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)",
-   "final_url": "https://hevo.com",
+   "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1029)",
+   "final_url": "https://www.superblocks.com/careers#roles",
    "state": "error",
    "used_by": [
-    "hevo:website",
-    "hevo:source:Company website"
+    "superblocks:careers_url"
    ]
   }
  },
@@ -89,6 +79,16 @@
     "news:bevado-funding-2026-11-16"
    ]
   },
+  "https://www.businesswire.com/news/home/20261028277814/en/Birch-Hill-Raises-%244-Million-Seed-Round-Led-by-Multicoin-Capital-to-Bring-U.S.-Credit-Onchain": {
+   "status": 403,
+   "final_url": "https://www.businesswire.com/news/home/20261028277814/en/Birch-Hill-Raises-%244-Million-Seed-Round-Led-by-Multicoin-Capital-to-Bring-U.S.-Credit-Onchain",
+   "state": "blocked",
+   "used_by": [
+    "birch-hill:source:Funding / news source",
+    "birch-hill:last_round.source",
+    "news:birch-hill-funding-2026-10-28"
+   ]
+  },
   "https://www.globenewswire.com/news-release/2025/09/16/3150865/0/en/Birches-Health-Announces-20M-Investment-From-AlleyCorp-General-Catalyst-and-Will-Ventures-to-Lead-Fight-Against-Gambling-Addiction.html": {
    "status": 403,
    "final_url": "https://www.globenewswire.com/news-release/2025/09/16/3150865/0/en/Birches-Health-Announces-20M-Investment-From-AlleyCorp-General-Catalyst-and-Will-Ventures-to-Lead-Fight-Against-Gambling-Addiction.html",
@@ -99,16 +99,6 @@
     "news:birches-health-funding-2025-09-16"
    ]
   },
-  "https://www.businesswire.com/news/home/20241029778071/en/Brightwave-Secures-15M-Series-A-to-Scale-AI-Powered-Financial-Research-Platform": {
-   "status": 403,
-   "final_url": "https://www.businesswire.com/news/home/20241029778071/en/Brightwave-Secures-15M-Series-A-to-Scale-AI-Powered-Financial-Research-Platform",
-   "state": "blocked",
-   "used_by": [
-    "brightwave:source:Funding announcement",
-    "brightwave:last_round.source",
-    "news:brightwave-funding-2024-10-29"
-   ]
-  },
   "https://investor.upbound.com/news-releases/news-release-details/upbound-group-closes-acquisition-brigit-leading-financial-health": {
    "status": 403,
    "final_url": "https://investor.upbound.com/news-releases/news-release-details/upbound-group-closes-acquisition-brigit-leading-financial-health",
@@ -117,6 +107,16 @@
     "brigit:source:Funding / news source",
     "brigit:last_round.source",
     "news:brigit-acquisition-2025-01-31"
+   ]
+  },
+  "https://www.businesswire.com/news/home/20241029778071/en/Brightwave-Secures-15M-Series-A-to-Scale-AI-Powered-Financial-Research-Platform": {
+   "status": 403,
+   "final_url": "https://www.businesswire.com/news/home/20241029778071/en/Brightwave-Secures-15M-Series-A-to-Scale-AI-Powered-Financial-Research-Platform",
+   "state": "blocked",
+   "used_by": [
+    "brightwave:source:Funding announcement",
+    "brightwave:last_round.source",
+    "news:brightwave-funding-2024-10-29"
    ]
   },
   "https://www.axios.com/pro/health-tech-deals/2025/02/26/camber-raises-30m-medical-claims-automation-billing-rcm": {
@@ -158,6 +158,25 @@
     "news:confido-funding-2026-09-22"
    ]
   },
+  "https://www.startcoral.com/blog/coral-seed-funding-announcement": {
+   "status": 429,
+   "final_url": "https://www.startcoral.com/blog/coral-seed-funding-announcement",
+   "state": "blocked",
+   "used_by": [
+    "coral:source:Funding / news source",
+    "coral:last_round.source",
+    "news:coral-funding-2026-03-06"
+   ]
+  },
+  "https://www.startcoral.com": {
+   "status": 429,
+   "final_url": "https://www.startcoral.com",
+   "state": "blocked",
+   "used_by": [
+    "coral:website",
+    "coral:source:Company website"
+   ]
+  },
   "https://www.businesswire.com/news/home/20261104730692/en/Cowboy-Raises-%245-Million-in-Seed-Funding-to-Help-Developers-Own-Control-and-Monetize-AI": {
    "status": 403,
    "final_url": "https://www.businesswire.com/news/home/20261104730692/en/Cowboy-Raises-%245-Million-in-Seed-Funding-to-Help-Developers-Own-Control-and-Monetize-AI",
@@ -180,6 +199,15 @@
     "news:duet-funding-2026-11-12"
    ]
   },
+  "https://endex.ai/": {
+   "status": 403,
+   "final_url": "https://endex.ai/",
+   "state": "blocked",
+   "used_by": [
+    "endex:website",
+    "endex:source:Company website"
+   ]
+  },
   "https://www.foratravel.com": {
    "status": 429,
    "final_url": "https://www.foratravel.com",
@@ -187,6 +215,14 @@
    "used_by": [
     "fora:website",
     "fora:source:Company website"
+   ]
+  },
+  "https://www.foratravel.com/careers/jobs": {
+   "status": 429,
+   "final_url": "https://www.foratravel.com/careers/jobs",
+   "state": "blocked",
+   "used_by": [
+    "fora:careers_url"
    ]
   },
   "https://www.businesswire.com/news/home/20260908463918/en/Forus-Raises-%24150M-at-a-%243B-Valuation-as-Its-AI-Network-Becomes-How-Medicine-Reaches-Patients": {
@@ -197,14 +233,6 @@
     "forus:source:Funding announcement",
     "forus:last_round.source",
     "news:forus-funding-2026-09-08"
-   ]
-  },
-  "https://www.foratravel.com/careers/jobs": {
-   "status": 429,
-   "final_url": "https://www.foratravel.com/careers/jobs",
-   "state": "blocked",
-   "used_by": [
-    "fora:careers_url"
    ]
   },
   "https://www.globenewswire.com/news-release/2022/09/12/2513846/0/en/Gotham-Greens-Raises-310-Million-in-Fresh-Funding-To-Accelerate-National-Greenhouse-Expansion.html": {
@@ -427,16 +455,6 @@
     "prism-data:source:HQ source"
    ]
   },
-  "https://www.theblock.co/news/deals/2025-03-19-privy-raises-15-million-usd-round-led-by-ribbit-capital-investment-in-web3-wallet-infrastructure-heats-up-347110": {
-   "status": 403,
-   "final_url": "https://www.theblock.co/news/deals/2025-03-19-privy-raises-15-million-usd-round-led-by-ribbit-capital-investment-in-web3-wallet-infrastructure-heats-up-347110",
-   "state": "blocked",
-   "used_by": [
-    "privy:source:Funding announcement",
-    "privy:last_round.source",
-    "news:privy-funding-2025-03-19"
-   ]
-  },
   "https://medium.com/@JoinPropel/propel-raises-50m-series-b-to-help-americans-with-low-income-make-it-through-the-month-every-3b7ea2ad3d54": {
    "status": 403,
    "final_url": "https://medium.com/@JoinPropel/propel-raises-50m-series-b-to-help-americans-with-low-income-make-it-through-the-month-every-3b7ea2ad3d54",
@@ -444,6 +462,16 @@
    "used_by": [
     "propel:source:Funding / news source",
     "propel:last_round.source"
+   ]
+  },
+  "https://www.businesswire.com/news/home/20261201000685/en/Quadrillion-Accelerates-Autoresearch-to-make-World-Class-RD-Accessible-to-All": {
+   "status": 403,
+   "final_url": "https://www.businesswire.com/news/home/20261201000685/en/Quadrillion-Accelerates-Autoresearch-to-make-World-Class-RD-Accessible-to-All",
+   "state": "blocked",
+   "used_by": [
+    "quadrillion:source:Funding / news source",
+    "quadrillion:last_round.source",
+    "news:quadrillion-funding-2026-12-01"
    ]
   },
   "https://www.bizjournals.com/newyork/news/2026/10/22/qualitate-raises-25m.html": {
@@ -474,16 +502,6 @@
     "news:reflexivity-funding-2026-12-08"
    ]
   },
-  "https://www.axios.com/pro/health-tech-deals/2025/03/25/silna-health-raises-27m-revenue-automation-rcm": {
-   "status": 403,
-   "final_url": "https://www.axios.com/pro/health-tech-deals/2025/03/25/silna-health-raises-27m-revenue-automation-rcm",
-   "state": "blocked",
-   "used_by": [
-    "silna:source:Funding announcement",
-    "silna:last_round.source",
-    "news:silna-funding-2025-03-25"
-   ]
-  },
   "https://www.forbes.com/sites/zoyahasan/2026/03/03/hinge-alums-raise-85-million-to-turn-social-media-scrolling-into-real-world-meetups/": {
    "status": 403,
    "final_url": "https://www.forbes.com/sites/zoyahasan/2026/03/03/hinge-alums-raise-85-million-to-turn-social-media-scrolling-into-real-world-meetups/",
@@ -492,6 +510,16 @@
     "rodeo-friends:source:Funding announcement",
     "rodeo-friends:last_round.source",
     "news:rodeo-friends-funding-2026-03-03"
+   ]
+  },
+  "https://www.axios.com/pro/health-tech-deals/2025/03/25/silna-health-raises-27m-revenue-automation-rcm": {
+   "status": 403,
+   "final_url": "https://www.axios.com/pro/health-tech-deals/2025/03/25/silna-health-raises-27m-revenue-automation-rcm",
+   "state": "blocked",
+   "used_by": [
+    "silna:source:Funding announcement",
+    "silna:last_round.source",
+    "news:silna-funding-2025-03-25"
    ]
   },
   "https://www.businesswire.com/news/home/20260324472369/en/Spade-Announces-%2440m-Series-B-Raise-to-Build-The-Data-and-AI-Platform-for-Modern-Finance": {
@@ -576,16 +604,6 @@
     "news:verra-funding-2026-11-24"
    ]
   },
-  "https://www.reuters.com/technology/via-transportation-raises-493-million-us-ipo-valued-365-billion-2025-09-12/": {
-   "status": 401,
-   "final_url": "https://www.reuters.com/technology/via-transportation-raises-493-million-us-ipo-valued-365-billion-2025-09-12/",
-   "state": "blocked",
-   "used_by": [
-    "via:source:Funding / news source",
-    "via:last_round.source",
-    "news:via-other-2025-09-12"
-   ]
-  },
   "https://techfundingnews.com/vycarb-raises-5m-scale-sensor-driven-carbon-storage/": {
    "status": 403,
    "final_url": "https://techfundingnews.com/vycarb-raises-5m-scale-sensor-driven-carbon-storage/",
@@ -604,6 +622,16 @@
     "whop:source:Funding announcement",
     "whop:last_round.source",
     "news:whop-funding-2026-10-21"
+   ]
+  },
+  "https://www.reuters.com/technology/via-transportation-raises-493-million-us-ipo-valued-365-billion-2025-09-12/": {
+   "status": 401,
+   "final_url": "https://www.reuters.com/technology/via-transportation-raises-493-million-us-ipo-valued-365-billion-2025-09-12/",
+   "state": "blocked",
+   "used_by": [
+    "via:source:Funding / news source",
+    "via:last_round.source",
+    "news:via-other-2025-09-12"
    ]
   },
   "https://www.businesswire.com/news/home/20261124091381/en/Zipher-Raises-%2453M-to-Rebuild-Data-Infrastructure-for-Agents-by-Agents": {
@@ -632,20 +660,20 @@
     "news:imprint-access-launch-2026-11-11"
    ]
   },
-  "https://www.fintechfutures.com/venture-capital-funding/prism-data-lands-20m-series-a-funding": {
-   "status": 403,
-   "final_url": "https://www.fintechfutures.com/venture-capital-funding/prism-data-lands-20m-series-a-funding",
-   "state": "blocked",
-   "used_by": [
-    "news:prism-data-launch-2026-10-19"
-   ]
-  },
   "https://www.inc.com/sam-blum/exclusive-the-founder-of-acorns-wants-to-unfck-americans-taxes/91436566": {
    "status": 403,
    "final_url": "https://www.inc.com/sam-blum/exclusive-the-founder-of-acorns-wants-to-unfck-americans-taxes/91436566",
    "state": "blocked",
    "used_by": [
     "news:accountable-launch-2026-11-16"
+   ]
+  },
+  "https://www.fintechfutures.com/venture-capital-funding/prism-data-lands-20m-series-a-funding": {
+   "status": 403,
+   "final_url": "https://www.fintechfutures.com/venture-capital-funding/prism-data-lands-20m-series-a-funding",
+   "state": "blocked",
+   "used_by": [
+    "news:prism-data-launch-2026-10-19"
    ]
   }
  }

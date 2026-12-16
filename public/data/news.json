@@ -1,9 +1,39 @@
 {
  "meta": {
-  "last_updated": "2026-12-14",
-  "count": 311
+  "last_updated": "2026-12-15",
+  "count": 327
  },
  "items": [
+  {
+   "id": "plastic-labs-funding-2026-12-15",
+   "date": "2026-12-15",
+   "startup_id": "plastic-labs",
+   "type": "funding",
+   "headline": "Plastic Labs raised $10M Series Seed",
+   "summary": "Maker of Honcho, a memory and continual-learning layer that builds an evolving model of the people and organizations an AI agent works with and carries it across tools.",
+   "source_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/plastic-labs-raises-10-million-series-seed-co-led-by-four-rivers-1552129",
+   "round": "seed"
+  },
+  {
+   "id": "scaledown-funding-2026-12-15",
+   "date": "2026-12-15",
+   "startup_id": "scaledown",
+   "type": "funding",
+   "headline": "ScaleDown raised $5M Pre-Seed",
+   "summary": "Applied AI research lab building small, task-specific 'constrained decoding' models for classification, extraction and summarization to cut AI inference costs.",
+   "source_url": "https://www.morningstar.com/news/business-wire/20261215296687/scaledown-raises-5m-pre-seed-from-menlo-ventures",
+   "round": "pre-seed"
+  },
+  {
+   "id": "netbox-labs-funding-2026-12-14",
+   "date": "2026-12-14",
+   "startup_id": "netbox-labs",
+   "type": "funding",
+   "headline": "NetBox Labs raised $85M Series C",
+   "summary": "Commercial steward of the open-source NetBox platform, providing infrastructure management and automation software that acts as a system of record for networks and datacenters.",
+   "source_url": "https://netboxlabs.com/blog/netbox-labs-85m-series-c-funding/",
+   "round": "Series C"
+  },
   {
    "id": "rogo-funding-2026-12-10",
    "date": "2026-12-10",
@@ -73,6 +103,16 @@
    "summary": "Fashion-on-demand commerce platform that lets apparel brands and creators design, launch and sell clothing with no inventory, connecting storefronts to on-demand manufacturing and fulfillment.",
    "source_url": "https://www.prnewswire.com/news-releases/tapstitch-raises-42m-in-series-a-funding-surpasses-150m-in-annualized-revenue-302961637.html",
    "round": "Series A"
+  },
+  {
+   "id": "fight-app-funding-2026-12-09",
+   "date": "2026-12-09",
+   "startup_id": "fight-app",
+   "type": "funding",
+   "headline": "Fight App raised $3M Pre-Seed",
+   "summary": "Peer-to-peer prediction market built exclusively for MMA and combat sports outcomes, launching in the US on January 1, 2027.",
+   "source_url": "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-10-2026/",
+   "round": "pre-seed"
   },
   {
    "id": "starlight-other-2026-12-09",
@@ -155,6 +195,16 @@
    "round": "Series B"
   },
   {
+   "id": "resolvd-funding-2026-12-03",
+   "date": "2026-12-03",
+   "startup_id": "resolvd",
+   "type": "funding",
+   "headline": "Resolvd raised $7M Seed",
+   "summary": "AI workforce for hospital supply chains that finds cost-savings opportunities (contract compliance, rebates, purchasing), does the reconciliation and supplier follow-up work, and measures the financial result.",
+   "source_url": "https://www.resolvd.ai/blog/resolvd-raises-7m-seed",
+   "round": "seed"
+  },
+  {
    "id": "onedosh-funding-2026-12-02",
    "date": "2026-12-02",
    "startup_id": "onedosh",
@@ -205,6 +255,16 @@
    "round": "acquired"
   },
   {
+   "id": "quadrillion-funding-2026-12-01",
+   "date": "2026-12-01",
+   "startup_id": "quadrillion",
+   "type": "funding",
+   "headline": "Quadrillion raised $18.5M Seed",
+   "summary": "Research lab whose autonomous AI researcher, Qualia, runs long research loops on a user's own data and problems, aiming to make expert-level research available to individuals and companies.",
+   "source_url": "https://www.businesswire.com/news/home/20261201000685/en/Quadrillion-Accelerates-Autoresearch-to-make-World-Class-RD-Accessible-to-All",
+   "round": "seed"
+  },
+  {
    "id": "eon-funding-2026-12-01",
    "date": "2026-12-01",
    "startup_id": "eon",
@@ -233,6 +293,16 @@
    "summary": "AI media and software company: publishes writing on AI and builds consumer AI apps (such as the Cora email assistant and Monologue dictation), plus training and consulting for teams.",
    "source_url": "https://fortune.com/2026/11/25/every-raises-17-5-million-110-million-valuation-betting-venture-backed-media-can-work/",
    "round": "Series A"
+  },
+  {
+   "id": "ulys-funding-2026-11-25",
+   "date": "2026-11-25",
+   "startup_id": "ulys",
+   "type": "funding",
+   "headline": "Ulys raised $4M Seed ($17M total)",
+   "summary": "Consumer AI investing app: users describe what they believe in plain language, and Ulys researches and builds a self-custodied basket of crypto, tokenized stocks, digital ETFs and commodities for them to approve.",
+   "source_url": "https://dealroom.co/news/175707-ulys-raises-4m-seed-for-ai-assistant-that-trades-tokenised-stocks/",
+   "round": "seed"
   },
   {
    "id": "zipher-funding-2026-11-24",
@@ -765,6 +835,16 @@
    "round": "seed"
   },
   {
+   "id": "crux-labs-funding-2026-10-29",
+   "date": "2026-10-29",
+   "startup_id": "crux-labs",
+   "type": "funding",
+   "headline": "Crux Labs raised $6M+ Seed",
+   "summary": "Evaluation platform that captures a company's expert judgment, turns it into custom evals for enterprise AI agents, monitors production traffic and ships agent improvements.",
+   "source_url": "https://dealroom.co/news/168156-crux-labs-exits-stealth-with-6m-seed-to-audit-ai-agents-against-expert-j/",
+   "round": "seed"
+  },
+  {
    "id": "predicate-funding-2026-10-28",
    "date": "2026-10-28",
    "startup_id": "predicate",
@@ -783,6 +863,26 @@
    "summary": "CareOS: AI agents that handle outpatient practices' scheduling, insurance verification, prior auth, refills and patient balances across phone, text, email and fax.",
    "source_url": "https://www.alleywatch.com/2026/10/confido-health-agentic-ai-healthcare-operations-patient-access-automation-revenue-cycle-careos-chetan-reddy/",
    "round": "Series A"
+  },
+  {
+   "id": "sava-funding-2026-10-28",
+   "date": "2026-10-28",
+   "startup_id": "sava",
+   "type": "funding",
+   "headline": "Sava raised $10M Seed",
+   "summary": "AI-native, Nevada-chartered trust company building software for modern trust administration and estate planning.",
+   "source_url": "https://www.prnewswire.com/news-releases/sava-raises-10-million-and-launches-sava-trust-company-an-ai-native-nevada-chartered-trust-company-302921562.html",
+   "round": "seed"
+  },
+  {
+   "id": "birch-hill-funding-2026-10-28",
+   "date": "2026-10-28",
+   "startup_id": "birch-hill",
+   "type": "funding",
+   "headline": "Birch Hill raised $4M Seed",
+   "summary": "Financial services firm that assesses, structures and distributes US credit such as multifamily, agriculture and energy loans on public blockchains.",
+   "source_url": "https://www.businesswire.com/news/home/20261028277814/en/Birch-Hill-Raises-%244-Million-Seed-Round-Led-by-Multicoin-Capital-to-Bring-U.S.-Credit-Onchain",
+   "round": "seed"
   },
   {
    "id": "dalet-labs-launch-2026-10-28",
@@ -885,6 +985,26 @@
    "round": "seed"
   },
   {
+   "id": "marc-funding-2026-10-22",
+   "date": "2026-10-22",
+   "startup_id": "marc",
+   "type": "funding",
+   "headline": "MARC raised $5M Seed",
+   "summary": "Operating-expense control platform for institutional real estate owners that uses AI to catch vendor billing errors and hidden costs across apartment portfolios.",
+   "source_url": "https://commercialobserver.com/2026/10/marc-seed-round/",
+   "round": "seed"
+  },
+  {
+   "id": "tenix-health-funding-2026-10-22",
+   "date": "2026-10-22",
+   "startup_id": "tenix-health",
+   "type": "funding",
+   "headline": "Tenix Health raised $4M Seed",
+   "summary": "Healthcare finance services company whose AI revenue-cycle analyst finds payer contract underpayments for hospitals and recovers the money owed.",
+   "source_url": "https://dealroom.co/news/165199-tenix-health-raises-4m-to-claw-back-hospitals-unpaid-revenue/",
+   "round": "seed"
+  },
+  {
    "id": "whop-funding-2026-10-21",
    "date": "2026-10-21",
    "startup_id": "whop",
@@ -893,6 +1013,16 @@
    "summary": "Whop is building a platform to service the internet economy.",
    "source_url": "https://www.marketwatch.com/story/whop-raises-200m-in-series-d-round-at-5-1b-valuation-aeefb0b6?mod=markets",
    "round": "Series D"
+  },
+  {
+   "id": "estatemin-funding-2026-10-21",
+   "date": "2026-10-21",
+   "startup_id": "estatemin",
+   "type": "funding",
+   "headline": "EstateMin raised EUR 1M Pre-Seed (about $1.1M)",
+   "summary": "Trust and estate software for law firms that takes each matter from client intake to court filing, synced with the Clio practice-management system.",
+   "source_url": "https://www.estatemin.com/blog-post/estatemin-raises-1-million-pre-seed-round",
+   "round": "pre-seed"
   },
   {
    "id": "baba-funding-2026-10-20",
@@ -913,6 +1043,26 @@
    "summary": "AI-native primary-intelligence platform that autonomously runs long-form expert interviews and turns them into structured, queryable evidence for investors and businesses.",
    "source_url": "https://www.qualitate.io/news/qualitate-announces-25m-series-a",
    "round": "Series A"
+  },
+  {
+   "id": "asymptote-labs-funding-2026-10-20",
+   "date": "2026-10-20",
+   "startup_id": "asymptote-labs",
+   "type": "funding",
+   "headline": "Asymptote Labs raised $5.5M Seed",
+   "summary": "Runtime visibility, detection and control infrastructure for enterprise AI agents, built on its open-source Beacon project.",
+   "source_url": "https://asymptotelabs.ai/blog/asymptote-labs-raises-5-5m-seed-round",
+   "round": "seed"
+  },
+  {
+   "id": "truagents-funding-2026-10-20",
+   "date": "2026-10-20",
+   "startup_id": "truagents",
+   "type": "funding",
+   "headline": "TruAgents raised $3.4M Seed",
+   "summary": "AI communications platform for regulated companies such as insurers, generating individual, compliant conversations with customers across email, SMS and phone, with compliance review and an audit trail.",
+   "source_url": "https://truagents.com/news/truagents-seed-round",
+   "round": "seed"
   },
   {
    "id": "prism-data-funding-2026-10-19",
@@ -1003,6 +1153,16 @@
    "summary": "Customers rely on Modal for instant GPU access, sub-second container starts, and native storage, so it's simple to serve low-latency inference, fine-tune models, and access production-ready sandboxes at scale.",
    "source_url": "https://modal.com/blog/1-billion-annualized-run-rate-series-d",
    "round": "Series D"
+  },
+  {
+   "id": "othello-funding-2026-10-14",
+   "date": "2026-10-14",
+   "startup_id": "othello",
+   "type": "funding",
+   "headline": "Othello raised $8M Seed",
+   "summary": "Applied AI lab building models for live sales calls; its Hamlet model gives sales reps real-time coaching suggestions during calls.",
+   "source_url": "https://www.prnewswire.com/news-releases/othello-raises-8-million-for-real-time-ai-sales-coaching-during-live-calls-302908716.html",
+   "round": "seed"
   },
   {
    "id": "stuut-funding-2026-10-07",

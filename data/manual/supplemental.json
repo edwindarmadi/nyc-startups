@@ -2325,5 +2325,337 @@
   "linkedin": "https://www.linkedin.com/company/lenorahealth",
   "careers_url": null,
   "focus": []
+ },
+ {
+  "id": "plastic-labs",
+  "name": "Plastic Labs",
+  "website": "https://plasticlabs.ai",
+  "description": "Maker of Honcho, a memory and continual-learning layer that builds an evolving model of the people and organizations an AI agent works with and carries it across tools.",
+  "sectors": [
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$10M Series Seed",
+   "date": "2026-12-15",
+   "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/plastic-labs-raises-10-million-series-seed-co-led-by-four-rivers-1552129"
+  },
+  "hq_hint": "New York City, NY (press release dateline 'NEW YORK CITY, NY'; 'the New York team behind Honcho')",
+  "hq_hint_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/plastic-labs-raises-10-million-series-seed-co-led-by-four-rivers-1552129",
+  "linkedin": "https://www.linkedin.com/company/plasticlabs",
+  "careers_url": "https://plasticlabs.ai/blog/careers/Working-at-Plastic",
+  "focus": []
+ },
+ {
+  "id": "resolvd",
+  "name": "Resolvd",
+  "website": "https://www.resolvd.ai",
+  "description": "AI workforce for hospital supply chains that finds cost-savings opportunities (contract compliance, rebates, purchasing), does the reconciliation and supplier follow-up work, and measures the financial result.",
+  "sectors": [
+   "Healthcare",
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$7M Seed",
+   "date": "2026-12-03",
+   "url": "https://www.resolvd.ai/blog/resolvd-raises-7m-seed"
+  },
+  "hq_hint": "New York, NY (company announcement dateline 'NEW YORK, NY'; site footer 'New York, NY')",
+  "hq_hint_url": "https://www.resolvd.ai/blog/resolvd-raises-7m-seed",
+  "linkedin": "https://www.linkedin.com/company/resolvdai",
+  "careers_url": "https://www.resolvd.ai/careers",
+  "focus": []
+ },
+ {
+  "id": "asymptote-labs",
+  "name": "Asymptote Labs",
+  "website": "https://asymptotelabs.ai",
+  "description": "Runtime visibility, detection and control infrastructure for enterprise AI agents, built on its open-source Beacon project.",
+  "sectors": [
+   "AI",
+   "Security"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$5.5M Seed",
+   "date": "2026-10-20",
+   "url": "https://asymptotelabs.ai/blog/asymptote-labs-raises-5-5m-seed-round"
+  },
+  "hq_hint": "New York City (company announcement: 'headquartered in New York City')",
+  "hq_hint_url": "https://asymptotelabs.ai/blog/asymptote-labs-raises-5-5m-seed-round",
+  "linkedin": "https://www.linkedin.com/company/asymptotelabs",
+  "careers_url": "https://jobs.ashbyhq.com/asymptotelabs",
+  "focus": []
+ },
+ {
+  "id": "crux-labs",
+  "name": "Crux Labs",
+  "website": "https://crux-labs.ai",
+  "description": "Evaluation platform that captures a company's expert judgment, turns it into custom evals for enterprise AI agents, monitors production traffic and ships agent improvements.",
+  "sectors": [
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$6M+ Seed",
+   "date": "2026-10-29",
+   "url": "https://dealroom.co/news/168156-crux-labs-exits-stealth-with-6m-seed-to-audit-ai-agents-against-expert-j/"
+  },
+  "hq_hint": "New York (Dealroom: 'Crux Labs, a New York-based startup'; press release dateline 'NEW YORK')",
+  "hq_hint_url": "https://dealroom.co/news/168156-crux-labs-exits-stealth-with-6m-seed-to-audit-ai-agents-against-expert-j/",
+  "linkedin": "https://www.linkedin.com/company/crux-labs-ai",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "marc",
+  "name": "MARC",
+  "website": "https://marcprop.com",
+  "description": "Operating-expense control platform for institutional real estate owners that uses AI to catch vendor billing errors and hidden costs across apartment portfolios.",
+  "sectors": [
+   "Real Estate",
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$5M Seed",
+   "date": "2026-10-22",
+   "url": "https://commercialobserver.com/2026/10/marc-seed-round/"
+  },
+  "hq_hint": "Manhattan, NY (Commercial Observer: 'the Manhattan-based startup')",
+  "hq_hint_url": "https://commercialobserver.com/2026/10/marc-seed-round/",
+  "linkedin": "https://www.linkedin.com/company/marcproptech",
+  "careers_url": "https://marcprop.com/careers",
+  "focus": []
+ },
+ {
+  "id": "truagents",
+  "name": "TruAgents",
+  "website": "https://truagents.com",
+  "description": "AI communications platform for regulated companies such as insurers, generating individual, compliant conversations with customers across email, SMS and phone, with compliance review and an audit trail.",
+  "sectors": [
+   "InsurTech",
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$3.4M Seed",
+   "date": "2026-10-20",
+   "url": "https://truagents.com/news/truagents-seed-round"
+  },
+  "hq_hint": "New York (company announcement dateline 'NEW YORK')",
+  "hq_hint_url": "https://truagents.com/news/truagents-seed-round",
+  "linkedin": "https://www.linkedin.com/company/truagents",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "othello",
+  "name": "Othello",
+  "website": "https://www.othello.ai",
+  "description": "Applied AI lab building models for live sales calls; its Hamlet model gives sales reps real-time coaching suggestions during calls.",
+  "sectors": [
+   "AI",
+   "Sales"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$8M Seed",
+   "date": "2026-10-14",
+   "url": "https://www.prnewswire.com/news-releases/othello-raises-8-million-for-real-time-ai-sales-coaching-during-live-calls-302908716.html"
+  },
+  "hq_hint": "New York (press release: 'Othello is headquartered in New York')",
+  "hq_hint_url": "https://www.prnewswire.com/news-releases/othello-raises-8-million-for-real-time-ai-sales-coaching-during-live-calls-302908716.html",
+  "linkedin": "https://www.linkedin.com/company/othelloai",
+  "careers_url": "https://www.othello.ai/careers",
+  "focus": []
+ },
+ {
+  "id": "quadrillion",
+  "name": "Quadrillion",
+  "website": "https://quadrillion.ai",
+  "description": "Research lab whose autonomous AI researcher, Qualia, runs long research loops on a user's own data and problems, aiming to make expert-level research available to individuals and companies.",
+  "sectors": [
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$18.5M Seed",
+   "date": "2026-12-01",
+   "url": "https://www.businesswire.com/news/home/20261201000685/en/Quadrillion-Accelerates-Autoresearch-to-make-World-Class-RD-Accessible-to-All"
+  },
+  "hq_hint": "New York City (Business Wire: 'headquartered in New York City')",
+  "hq_hint_url": "https://www.businesswire.com/news/home/20261201000685/en/Quadrillion-Accelerates-Autoresearch-to-make-World-Class-RD-Accessible-to-All",
+  "linkedin": "https://www.linkedin.com/company/quadrillion-labs",
+  "careers_url": "https://jobs.ashbyhq.com/quadrillion-labs",
+  "focus": []
+ },
+ {
+  "id": "sava",
+  "name": "Sava",
+  "website": "https://www.savatrustcompany.com",
+  "description": "AI-native, Nevada-chartered trust company building software for modern trust administration and estate planning.",
+  "sectors": [
+   "FinTech",
+   "WealthTech"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$10M Seed",
+   "date": "2026-10-28",
+   "url": "https://www.prnewswire.com/news-releases/sava-raises-10-million-and-launches-sava-trust-company-an-ai-native-nevada-chartered-trust-company-302921562.html"
+  },
+  "hq_hint": "New York City (press release: 'Sava is headquartered in New York City')",
+  "hq_hint_url": "https://www.prnewswire.com/news-releases/sava-raises-10-million-and-launches-sava-trust-company-an-ai-native-nevada-chartered-trust-company-302921562.html",
+  "linkedin": "https://www.linkedin.com/company/savatrust",
+  "careers_url": "https://jobs.gem.com/sava",
+  "focus": []
+ },
+ {
+  "id": "ulys",
+  "name": "Ulys",
+  "website": "https://ulys.ai",
+  "description": "Consumer AI investing app: users describe what they believe in plain language, and Ulys researches and builds a self-custodied basket of crypto, tokenized stocks, digital ETFs and commodities for them to approve.",
+  "sectors": [
+   "FinTech",
+   "AI"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$4M Seed ($17M total)",
+   "date": "2026-11-25",
+   "url": "https://dealroom.co/news/175707-ulys-raises-4m-seed-for-ai-assistant-that-trades-tokenised-stocks/"
+  },
+  "hq_hint": "New York (company press release on The Block: 'Ulys is an AI investing app based in New York')",
+  "hq_hint_url": "https://www.theblock.co/press-releases/ai-investing-app-ulys-reaches-17-million-in-total-funding-446731",
+  "linkedin": "https://www.linkedin.com/company/ulysholdings",
+  "careers_url": null,
+  "focus": [
+   "ai_everyday"
+  ]
+ },
+ {
+  "id": "scaledown",
+  "name": "ScaleDown",
+  "website": "https://www.scaledown.ai",
+  "description": "Applied AI research lab building small, task-specific 'constrained decoding' models for classification, extraction and summarization to cut AI inference costs.",
+  "sectors": [
+   "AI"
+  ],
+  "stage": "pre-seed",
+  "last_round": {
+   "amount": "$5M Pre-Seed",
+   "date": "2026-12-15",
+   "url": "https://www.morningstar.com/news/business-wire/20261215296687/scaledown-raises-5m-pre-seed-from-menlo-ventures"
+  },
+  "hq_hint": "New York (Business Wire release: 'ScaleDown is a New York-based applied AI research lab')",
+  "hq_hint_url": "https://www.morningstar.com/news/business-wire/20261215296687/scaledown-raises-5m-pre-seed-from-menlo-ventures",
+  "linkedin": "https://www.linkedin.com/company/scaledown-ai",
+  "careers_url": "https://scaledown.ai/careers",
+  "focus": []
+ },
+ {
+  "id": "netbox-labs",
+  "name": "NetBox Labs",
+  "website": "https://netboxlabs.com",
+  "description": "Commercial steward of the open-source NetBox platform, providing infrastructure management and automation software that acts as a system of record for networks and datacenters.",
+  "sectors": [
+   "Infrastructure",
+   "Enterprise"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$85M Series C",
+   "date": "2026-12-14",
+   "url": "https://netboxlabs.com/blog/netbox-labs-85m-series-c-funding/"
+  },
+  "hq_hint": "New York City (Business Insider, 2025: 'New York City-based NetBox Labs'; careers page says the team is fully remote)",
+  "hq_hint_url": "https://www.businessinsider.com/netbox-labs-raises-35m-ai-infrastructure-boom-pitch-deck-2025-8",
+  "linkedin": "https://www.linkedin.com/company/netboxlabs",
+  "careers_url": "https://jobs.ashbyhq.com/netboxlabs",
+  "focus": []
+ },
+ {
+  "id": "fight-app",
+  "name": "Fight App",
+  "website": "https://www.fightapp.com",
+  "description": "Peer-to-peer prediction market built exclusively for MMA and combat sports outcomes, launching in the US on January 1, 2027.",
+  "sectors": [
+   "Sports",
+   "Consumer"
+  ],
+  "stage": "pre-seed",
+  "last_round": {
+   "amount": "$3M Pre-Seed",
+   "date": "2026-12-09",
+   "url": "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-10-2026/"
+  },
+  "hq_hint": "New York, NY (company terms page: 'Fight App, Inc., a Delaware corporation at 12 East 14th Street, New York, NY 10003')",
+  "hq_hint_url": "https://www.fightapp.com/terms",
+  "linkedin": "https://www.linkedin.com/company/fight-app",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "estatemin",
+  "name": "EstateMin",
+  "website": "https://www.estatemin.com",
+  "description": "Trust and estate software for law firms that takes each matter from client intake to court filing, synced with the Clio practice-management system.",
+  "sectors": [
+   "LegalTech"
+  ],
+  "stage": "pre-seed",
+  "last_round": {
+   "amount": "EUR 1M Pre-Seed (about $1.1M)",
+   "date": "2026-10-21",
+   "url": "https://www.estatemin.com/blog-post/estatemin-raises-1-million-pre-seed-round"
+  },
+  "hq_hint": "Manhattan, New York (LinkedIn HQ)",
+  "hq_hint_url": "https://www.linkedin.com/company/estatemin",
+  "linkedin": "https://www.linkedin.com/company/estatemin",
+  "careers_url": "https://www.estatemin.com/careers",
+  "focus": []
+ },
+ {
+  "id": "tenix-health",
+  "name": "Tenix Health",
+  "website": "https://tenixhealth.com",
+  "description": "Healthcare finance services company whose AI revenue-cycle analyst finds payer contract underpayments for hospitals and recovers the money owed.",
+  "sectors": [
+   "Healthcare"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$4M Seed",
+   "date": "2026-10-22",
+   "url": "https://dealroom.co/news/165199-tenix-health-raises-4m-to-claw-back-hospitals-unpaid-revenue/"
+  },
+  "hq_hint": "Brooklyn, NY (company About page: 'Tenix Health is a Brooklyn-based healthcare finance services company')",
+  "hq_hint_url": "https://tenixhealth.com/about/",
+  "linkedin": "https://linkedin.com/company/tenix-health",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "birch-hill",
+  "name": "Birch Hill",
+  "website": "https://www.birchhill.io",
+  "description": "Financial services firm that assesses, structures and distributes US credit such as multifamily, agriculture and energy loans on public blockchains.",
+  "sectors": [
+   "FinTech",
+   "Crypto"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$4M Seed",
+   "date": "2026-10-28",
+   "url": "https://www.businesswire.com/news/home/20261028277814/en/Birch-Hill-Raises-%244-Million-Seed-Round-Led-by-Multicoin-Capital-to-Bring-U.S.-Credit-Onchain"
+  },
+  "hq_hint": "New York (Business Wire: 'a New York-based financial services firm')",
+  "hq_hint_url": "https://www.businesswire.com/news/home/20261028277814/en/Birch-Hill-Raises-%244-Million-Seed-Round-Led-by-Multicoin-Capital-to-Bring-U.S.-Credit-Onchain",
+  "linkedin": "https://www.linkedin.com/company/birch-hill-holdings",
+  "careers_url": null,
+  "focus": []
  }
 ]
