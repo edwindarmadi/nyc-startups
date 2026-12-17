@@ -1,9 +1,99 @@
 {
  "meta": {
-  "last_updated": "2026-12-15",
-  "count": 327
+  "last_updated": "2026-12-17",
+  "count": 338
  },
  "items": [
+  {
+   "id": "launchpoint-funding-2026-12-16",
+   "date": "2026-12-16",
+   "startup_id": "launchpoint",
+   "type": "funding",
+   "headline": "Launchpoint raised $45M Series A",
+   "summary": "AI platform that automates creator and UGC marketing campaigns for brands: creator discovery, outreach, contracting, payments and content review.",
+   "source_url": "https://www.businesswire.com/news/home/20261216569926/en/Launchpoint-Announces-%2445M-in-Series-A-Funding-Co-Led-by-Goodwater-and-GV",
+   "round": "Series A"
+  },
+  {
+   "id": "cyera-funding-2026-12-16",
+   "date": "2026-12-16",
+   "startup_id": "cyera",
+   "type": "funding",
+   "headline": "Cyera raised $1B Series H at $20B valuation",
+   "summary": "AI-native data security platform that discovers and protects enterprise data and governs what AI agents can access and do.",
+   "source_url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
+   "round": "Series E+"
+  },
+  {
+   "id": "polyphron-funding-2026-12-16",
+   "date": "2026-12-16",
+   "startup_id": "polyphron",
+   "type": "funding",
+   "headline": "Polyphron raised $82M Series A",
+   "summary": "Trains AI models to manufacture and simulate donor-specific human tissue in its NYC tissue foundry, so drug candidates can be tested on human biology before trials.",
+   "source_url": "https://www.polyphron.com/news-and-updates/polyphrons-82m-series-a",
+   "round": "Series A"
+  },
+  {
+   "id": "brightplace-funding-2026-12-16",
+   "date": "2026-12-16",
+   "startup_id": "brightplace",
+   "type": "funding",
+   "headline": "brightplace raised $2M Pre-Seed",
+   "summary": "Free AI-native apartment search for renters: true monthly cost and fees, affordability, resident reviews, comparisons and tour booking, including via ChatGPT and other AI agents.",
+   "source_url": "https://www.brightplace.ai/news/brightplace-raises-2m-pre-seed",
+   "round": "pre-seed"
+  },
+  {
+   "id": "episteme-prognostics-funding-2026-12-16",
+   "date": "2026-12-16",
+   "startup_id": "episteme-prognostics",
+   "type": "funding",
+   "headline": "Episteme Prognostics raised $5.4M Series Seed-3",
+   "summary": "Precision-oncology company developing epigenetic tests that predict chemotherapy response in pancreatic cancer (PancEpistemeDx).",
+   "source_url": "https://www.prnewswire.com/news-releases/episteme-prognostics-announces-5-4-million-financing-to-advance-commercialization-of-pancepistemedx-302969872.html",
+   "round": "seed"
+  },
+  {
+   "id": "freckle-funding-2026-12-16",
+   "date": "2026-12-16",
+   "startup_id": "freckle",
+   "type": "funding",
+   "headline": "Freckle closes seed round led by Reach Capital, bringing total raised to $6.7M",
+   "summary": "Maker of a $199 kids' phone with no browser, app store or social media (ClayOS) plus a $25/month plan.",
+   "source_url": "https://alleywatch.com/2026/12/freckle-first-phone-for-kids-clayos-sam-terris/",
+   "round": "seed"
+  },
+  {
+   "id": "fun-acquisition-2026-12-16",
+   "date": "2026-12-16",
+   "startup_id": "fun",
+   "type": "acquisition",
+   "headline": "Fun acquires Otim in its first acquisition",
+   "summary": "Payments-infrastructure company Fun buys onchain money-orchestration startup Otim; terms not disclosed, Otim's CEO joins as head of orchestration.",
+   "source_url": "https://www.axios.com/pro/fintech-deals/2026/12/16/fun-acquires-otim-payments-infrastructure",
+   "round": "acquired"
+  },
+  {
+   "id": "ramp-funding-2026-12-16",
+   "date": "2026-12-16",
+   "startup_id": "ramp",
+   "type": "funding",
+   "headline": "Ramp raises $3B at a $78B valuation",
+   "summary": "Primary round led by Coatue with Thrive, Founders Fund and TPG co-leading; Ramp's third raise of 2026 (round letter not named).",
+   "source_url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
+   "round": "unknown"
+  },
+  {
+   "id": "starlight-funding-2026-12-16",
+   "date": "2026-12-16",
+   "startup_id": "starlight",
+   "type": "funding",
+   "headline": "Starlight raises $5.3M seed led by Castle Creek Launchpad",
+   "summary": "Brings government benefits and financial assistance into bank and credit union apps; Capital One Ventures and Robin Hood Foundation participated.",
+   "source_url": "https://www.businesswire.com/news/home/20261216225458/en/Starlight-Raises-%245.3-Million-to-Expand-Financial-Assistance-Access-Through-Banks-and-Credit-Unions",
+   "round": "seed"
+  },
   {
    "id": "plastic-labs-funding-2026-12-15",
    "date": "2026-12-15",
@@ -25,6 +115,26 @@
    "round": "pre-seed"
   },
   {
+   "id": "converge-funding-2026-12-15",
+   "date": "2026-12-15",
+   "startup_id": "converge",
+   "type": "funding",
+   "headline": "Converge raised $25M Series B",
+   "summary": "Cyber insurtech that underwrites cyber insurance for wholesale brokers using its own risk data, threat modeling and machine learning.",
+   "source_url": "https://www.convergeins.com/blog/converge-raises-25-million-series-b-on-path-to-become-industrys-leading-profitable-cyber-insurtech",
+   "round": "Series B"
+  },
+  {
+   "id": "ajax-funding-2026-12-15",
+   "date": "2026-12-15",
+   "startup_id": "ajax",
+   "type": "funding",
+   "headline": "Ajax raises $13M led by Fika Ventures",
+   "summary": "AI timekeeping for law firms; 14 customers invested personally. Round type not disclosed.",
+   "source_url": "https://www.businesswire.com/news/home/20261215169282/en/Ajax-Raises-%2413-Million-Led-by-Fika-Ventures-with-14-Customers-Among-Its-Investors",
+   "round": "unknown"
+  },
+  {
    "id": "netbox-labs-funding-2026-12-14",
    "date": "2026-12-14",
    "startup_id": "netbox-labs",
@@ -33,6 +143,16 @@
    "summary": "Commercial steward of the open-source NetBox platform, providing infrastructure management and automation software that acts as a system of record for networks and datacenters.",
    "source_url": "https://netboxlabs.com/blog/netbox-labs-85m-series-c-funding/",
    "round": "Series C"
+  },
+  {
+   "id": "hesper-ai-funding-2026-12-14",
+   "date": "2026-12-14",
+   "startup_id": "hesper-ai",
+   "type": "funding",
+   "headline": "Hesper AI raised $1.5M Pre-Seed",
+   "summary": "AI claims investigator for property & casualty insurers: agents gather evidence, check documents and statements, rebuild timelines and write regulator-ready reports.",
+   "source_url": "https://www.finsmes.com/2026/12/hesper-ai-raises-1-5m-in-pre-seed-funding.html",
+   "round": "pre-seed"
   },
   {
    "id": "rogo-funding-2026-12-10",
@@ -1125,16 +1245,6 @@
    "round": "unknown"
   },
   {
-   "id": "ramp-funding-2026-10-15",
-   "date": "2026-10-15",
-   "startup_id": "ramp",
-   "type": "funding",
-   "headline": "Ramp raised $1.85B Series G",
-   "summary": "Finance operations platform: corporate cards, expense management, bill pay and AI spend tools that help businesses save time and money.",
-   "source_url": "https://ramp.com/blog/ramp-at-60-billion",
-   "round": "Series E+"
-  },
-  {
    "id": "fragment-funding-2026-10-14",
    "date": "2026-10-14",
    "startup_id": "fragment",
@@ -1293,6 +1403,16 @@
    "summary": "Hundreds of millions of consumers are now using AI Search like ChatGPT or Perplexity to discover brands and products.",
    "source_url": "https://techcrunch.com/2026/09/15/aeo-startup-profound-hits-unicorn-valuation-raises-180m-series-d-7-months-after-last-round/",
    "round": "Series D"
+  },
+  {
+   "id": "itselectric-funding-2026-09-15",
+   "date": "2026-09-15",
+   "startup_id": "itselectric",
+   "type": "funding",
+   "headline": "itselectric closes bridge round led by Halogen Ventures and wins NYC's permanent curbside charging network",
+   "summary": "Round size not disclosed; brings total funding to $15M. Selected by NYC and NYPA to build ~700 curbside chargers across all five boroughs.",
+   "source_url": "https://www.prnewswire.com/news-releases/nycs-latest-bet-lets-just-say-its-electric-the-long-awaited-curbside-charging-network-is-here-302879095.html",
+   "round": "unknown"
   },
   {
    "id": "highstock-funding-2026-09-10",
@@ -3153,16 +3273,6 @@
    "summary": "Coast is a Visa fleet fuel and gas card plus expense management solution that helps fleets control and track employee spending on fuel and other expenses.",
    "source_url": "https://coastpay.com/blog/announcing-coast-series-b-funding/",
    "round": "Series B"
-  },
-  {
-   "id": "itselectric-funding-2024-07-16",
-   "date": "2024-07-16",
-   "startup_id": "itselectric",
-   "type": "funding",
-   "headline": "itselectric raised $6.5M Seed",
-   "summary": "Curbside Level-2 EV chargers that draw spare power from adjacent buildings, installed at no cost to cities or property owners.",
-   "source_url": "https://www.prnewswire.com/news-releases/itselectric-announces-6-5m-seed-to-accelerate-deployment-of-curbside-ev-charging-in-cities-across-the-us-302197767.html",
-   "round": "seed"
   },
   {
    "id": "adaptive-funding-2024-07-15",

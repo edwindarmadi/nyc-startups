@@ -74,9 +74,9 @@
   ],
   "stage": "seed",
   "last_round": {
-   "amount": "$6.5M Seed",
-   "date": "2024-07-16",
-   "url": "https://www.prnewswire.com/news-releases/itselectric-announces-6-5m-seed-to-accelerate-deployment-of-curbside-ev-charging-in-cities-across-the-us-302197767.html"
+   "amount": "Undisclosed bridge round led by Halogen Ventures (total raised $15M)",
+   "date": "2026-09-15",
+   "url": "https://www.prnewswire.com/news-releases/nycs-latest-bet-lets-just-say-its-electric-the-long-awaited-curbside-charging-network-is-here-302879095.html"
   },
   "hq_hint": "Brooklyn, NY (press release: 'a Brooklyn-based electric vehicle curbside charging company')",
   "hq_hint_url": "https://www.prnewswire.com/news-releases/itselectric-announces-6-5m-seed-to-accelerate-deployment-of-curbside-ev-charging-in-cities-across-the-us-302197767.html",
@@ -1169,9 +1169,9 @@
   ],
   "stage": "Series C+",
   "last_round": {
-   "amount": "$1.85B Series G",
-   "date": "2026-10-15",
-   "url": "https://ramp.com/blog/ramp-at-60-billion"
+   "amount": "$3B primary round at $78B valuation (round type not named; follows $1.85B Series G)",
+   "date": "2026-12-16",
+   "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
   },
   "hq_hint": "New York, NY (LinkedIn HQ: New York; 28 West 23rd Street per company blog)",
   "hq_hint_url": "https://ramp.com/blog/ramp-at-60-billion",
@@ -2249,11 +2249,11 @@
    "FinTech",
    "GovTech"
   ],
-  "stage": "unknown",
+  "stage": "seed",
   "last_round": {
-   "amount": "unknown",
-   "date": null,
-   "url": "https://www.get-starlight.com/"
+   "amount": "$5.3M Seed",
+   "date": "2026-12-16",
+   "url": "https://www.businesswire.com/news/home/20261216225458/en/Starlight-Raises-%245.3-Million-to-Expand-Financial-Assistance-Access-Through-Banks-and-Credit-Unions"
   },
   "hq_hint": "Brooklyn, NY (LinkedIn HQ Brooklyn; FinSMEs: 'a NYC-based provider')",
   "hq_hint_url": "https://www.finsmes.com/2026/12/starlight-receives-grant-from-capital-one.html",
@@ -2655,6 +2655,177 @@
   "hq_hint": "New York (Business Wire: 'a New York-based financial services firm')",
   "hq_hint_url": "https://www.businesswire.com/news/home/20261028277814/en/Birch-Hill-Raises-%244-Million-Seed-Round-Led-by-Multicoin-Capital-to-Bring-U.S.-Credit-Onchain",
   "linkedin": "https://www.linkedin.com/company/birch-hill-holdings",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "launchpoint",
+  "name": "Launchpoint",
+  "website": "https://www.launchpointhq.com",
+  "description": "AI platform that automates creator and UGC marketing campaigns for brands: creator discovery, outreach, contracting, payments and content review.",
+  "sectors": [
+   "Marketing",
+   "AI"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$45M Series A",
+   "date": "2026-12-16",
+   "url": "https://www.businesswire.com/news/home/20261216569926/en/Launchpoint-Announces-%2445M-in-Series-A-Funding-Co-Led-by-Goodwater-and-GV"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ New York, NY; FinSMEs: 'a NYC-based provider')",
+  "hq_hint_url": "https://www.finsmes.com/2026/12/launchpoint-raises-45m-in-series-a-funding.html",
+  "linkedin": "https://www.linkedin.com/company/launchpointhq",
+  "careers_url": "https://www.launchpointhq.com/careers",
+  "focus": []
+ },
+ {
+  "id": "converge",
+  "name": "Converge",
+  "website": "https://www.convergeins.com",
+  "description": "Cyber insurtech that underwrites cyber insurance for wholesale brokers using its own risk data, threat modeling and machine learning.",
+  "sectors": [
+   "Insurtech",
+   "Cybersecurity"
+  ],
+  "stage": "Series B",
+  "last_round": {
+   "amount": "$25M Series B",
+   "date": "2026-12-15",
+   "url": "https://www.convergeins.com/blog/converge-raises-25-million-series-b-on-path-to-become-industrys-leading-profitable-cyber-insurtech"
+  },
+  "hq_hint": "New York, NY (company release: 'Converge is headquartered in New York', 26 Broadway; LinkedIn HQ New York)",
+  "hq_hint_url": "https://www.convergeins.com/blog/converge-raises-25-million-series-b-on-path-to-become-industrys-leading-profitable-cyber-insurtech",
+  "linkedin": "https://www.linkedin.com/company/convergeinsurance",
+  "careers_url": "https://www.convergeins.com/careers",
+  "focus": []
+ },
+ {
+  "id": "ajax",
+  "name": "Ajax",
+  "website": "https://joinajax.com",
+  "description": "AI timekeeping and firm-intelligence platform for law firms that drafts attorney time entries in the background and syncs them to billing.",
+  "sectors": [
+   "LegalTech",
+   "AI"
+  ],
+  "stage": "unknown",
+  "last_round": {
+   "amount": "$13M (round type not disclosed; led by Fika Ventures)",
+   "date": "2026-12-15",
+   "url": "https://www.businesswire.com/news/home/20261215169282/en/Ajax-Raises-%2413-Million-Led-by-Fika-Ventures-with-14-Customers-Among-Its-Investors"
+  },
+  "hq_hint": "New York, NY (Business Wire: 'Ajax is based in New York'; LinkedIn HQ New York City)",
+  "hq_hint_url": "https://www.businesswire.com/news/home/20261215169282/en/Ajax-Raises-%2413-Million-Led-by-Fika-Ventures-with-14-Customers-Among-Its-Investors",
+  "linkedin": "https://www.linkedin.com/company/ajax-ai",
+  "careers_url": "https://joinajax.com/careers",
+  "focus": []
+ },
+ {
+  "id": "cyera",
+  "name": "Cyera",
+  "website": "https://www.cyera.com",
+  "description": "AI-native data security platform that discovers and protects enterprise data and governs what AI agents can access and do.",
+  "sectors": [
+   "Cybersecurity",
+   "AI"
+  ],
+  "stage": "Series C+",
+  "last_round": {
+   "amount": "$1B Series H at $20B valuation",
+   "date": "2026-12-16",
+   "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise"
+  },
+  "hq_hint": "New York, NY (TechCrunch: 'headquartered in New York'; LinkedIn HQ New York; R&D center in Israel)",
+  "hq_hint_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+  "linkedin": "https://www.linkedin.com/company/cyera",
+  "careers_url": "https://www.cyera.com/careers",
+  "focus": []
+ },
+ {
+  "id": "polyphron",
+  "name": "Polyphron",
+  "website": "https://www.polyphron.com",
+  "description": "Trains AI models to manufacture and simulate donor-specific human tissue in its NYC tissue foundry, so drug candidates can be tested on human biology before trials.",
+  "sectors": [
+   "Biotech",
+   "AI"
+  ],
+  "stage": "Series A",
+  "last_round": {
+   "amount": "$82M Series A",
+   "date": "2026-12-16",
+   "url": "https://www.polyphron.com/news-and-updates/polyphrons-82m-series-a"
+  },
+  "hq_hint": "New York, NY (LinkedIn HQ New York City; Oak HC/FT: 'the New York-based company')",
+  "hq_hint_url": "https://www.oakhcft.com/blog-post/closing-the-verification-gap-why-we-led-polyphrons-81-5m-series-a",
+  "linkedin": "https://www.linkedin.com/company/polyphron",
+  "careers_url": "https://job-boards.greenhouse.io/polyphron",
+  "focus": []
+ },
+ {
+  "id": "hesper-ai",
+  "name": "Hesper AI",
+  "website": "https://www.hesperai.com",
+  "description": "AI claims investigator for property & casualty insurers: agents gather evidence, check documents and statements, rebuild timelines and write regulator-ready reports.",
+  "sectors": [
+   "Insurtech",
+   "AI"
+  ],
+  "stage": "pre-seed",
+  "last_round": {
+   "amount": "$1.5M Pre-Seed",
+   "date": "2026-12-14",
+   "url": "https://www.finsmes.com/2026/12/hesper-ai-raises-1-5m-in-pre-seed-funding.html"
+  },
+  "hq_hint": "New York, NY (YC profile location 'New York City, NY'; LinkedIn HQ New York)",
+  "hq_hint_url": "https://www.ycombinator.com/companies/hesper-ai",
+  "linkedin": "https://www.linkedin.com/company/hesperai",
+  "careers_url": null,
+  "focus": []
+ },
+ {
+  "id": "brightplace",
+  "name": "brightplace",
+  "website": "https://www.brightplace.ai",
+  "description": "Free AI-native apartment search for renters: true monthly cost and fees, affordability, resident reviews, comparisons and tour booking, including via ChatGPT and other AI agents.",
+  "sectors": [
+   "Real Estate",
+   "AI",
+   "Consumer"
+  ],
+  "stage": "pre-seed",
+  "last_round": {
+   "amount": "$2M Pre-Seed",
+   "date": "2026-12-16",
+   "url": "https://www.brightplace.ai/news/brightplace-raises-2m-pre-seed"
+  },
+  "hq_hint": "New York, NY (company release: 'Based in New York City')",
+  "hq_hint_url": "https://www.brightplace.ai/news/brightplace-raises-2m-pre-seed",
+  "linkedin": "https://www.linkedin.com/company/brightplace-ai",
+  "careers_url": null,
+  "focus": [
+   "ai_everyday"
+  ]
+ },
+ {
+  "id": "episteme-prognostics",
+  "name": "Episteme Prognostics",
+  "website": "https://epistemedx.com",
+  "description": "Precision-oncology company developing epigenetic tests that predict chemotherapy response in pancreatic cancer (PancEpistemeDx).",
+  "sectors": [
+   "Healthcare",
+   "Biotech"
+  ],
+  "stage": "seed",
+  "last_round": {
+   "amount": "$5.4M Series Seed-3",
+   "date": "2026-12-16",
+   "url": "https://www.prnewswire.com/news-releases/episteme-prognostics-announces-5-4-million-financing-to-advance-commercialization-of-pancepistemedx-302969872.html"
+  },
+  "hq_hint": "Brooklyn, NY (press release dateline BROOKLYN, N.Y.; LinkedIn HQ Brooklyn, NY)",
+  "hq_hint_url": "https://www.prnewswire.com/news-releases/episteme-prognostics-announces-5-4-million-financing-to-advance-commercialization-of-pancepistemedx-302969872.html",
+  "linkedin": "https://www.linkedin.com/company/episteme-prognostics",
   "careers_url": null,
   "focus": []
  }

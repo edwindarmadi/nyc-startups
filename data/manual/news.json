@@ -233,5 +233,59 @@
   "headline": "Lenora Health raises $7.5M led by Edison Partners",
   "summary": "Runs employer health plans for mid-market companies and is paid only from delivered savings; round type not named.",
   "source_url": "https://hitconsultant.net/2026/12/10/lenora-health-raises-7-5-million-edison-partners-first-party-healthcare/"
+ },
+ {
+  "id": "freckle-funding-2026-12-16",
+  "date": "2026-12-16",
+  "startup_id": "freckle",
+  "type": "funding",
+  "headline": "Freckle closes seed round led by Reach Capital, bringing total raised to $6.7M",
+  "summary": "Maker of a $199 kids' phone with no browser, app store or social media (ClayOS) plus a $25/month plan.",
+  "source_url": "https://alleywatch.com/2026/12/freckle-first-phone-for-kids-clayos-sam-terris/"
+ },
+ {
+  "id": "fun-acquisition-2026-12-16",
+  "date": "2026-12-16",
+  "startup_id": "fun",
+  "type": "acquisition",
+  "headline": "Fun acquires Otim in its first acquisition",
+  "summary": "Payments-infrastructure company Fun buys onchain money-orchestration startup Otim; terms not disclosed, Otim's CEO joins as head of orchestration.",
+  "source_url": "https://www.axios.com/pro/fintech-deals/2026/12/16/fun-acquires-otim-payments-infrastructure"
+ },
+ {
+  "id": "itselectric-funding-2026-09-15",
+  "date": "2026-09-15",
+  "startup_id": "itselectric",
+  "type": "funding",
+  "headline": "itselectric closes bridge round led by Halogen Ventures and wins NYC's permanent curbside charging network",
+  "summary": "Round size not disclosed; brings total funding to $15M. Selected by NYC and NYPA to build ~700 curbside chargers across all five boroughs.",
+  "source_url": "https://www.prnewswire.com/news-releases/nycs-latest-bet-lets-just-say-its-electric-the-long-awaited-curbside-charging-network-is-here-302879095.html"
+ },
+ {
+  "id": "ramp-funding-2026-12-16",
+  "date": "2026-12-16",
+  "startup_id": "ramp",
+  "type": "funding",
+  "headline": "Ramp raises $3B at a $78B valuation",
+  "summary": "Primary round led by Coatue with Thrive, Founders Fund and TPG co-leading; Ramp's third raise of 2026 (round letter not named).",
+  "source_url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
+ },
+ {
+  "id": "starlight-funding-2026-12-16",
+  "date": "2026-12-16",
+  "startup_id": "starlight",
+  "type": "funding",
+  "headline": "Starlight raises $5.3M seed led by Castle Creek Launchpad",
+  "summary": "Brings government benefits and financial assistance into bank and credit union apps; Capital One Ventures and Robin Hood Foundation participated.",
+  "source_url": "https://www.businesswire.com/news/home/20261216225458/en/Starlight-Raises-%245.3-Million-to-Expand-Financial-Assistance-Access-Through-Banks-and-Credit-Unions"
+ },
+ {
+  "id": "ajax-funding-2026-12-15",
+  "date": "2026-12-15",
+  "startup_id": "ajax",
+  "type": "funding",
+  "headline": "Ajax raises $13M led by Fika Ventures",
+  "summary": "AI timekeeping for law firms; 14 customers invested personally. Round type not disclosed.",
+  "source_url": "https://www.businesswire.com/news/home/20261215169282/en/Ajax-Raises-%2413-Million-Led-by-Fika-Ventures-with-14-Customers-Among-Its-Investors"
  }
 ]

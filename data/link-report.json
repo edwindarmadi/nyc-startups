@@ -1,13 +1,31 @@
 {
- "checked_at": "2026-12-15T22:55:36",
- "total": 1671,
+ "checked_at": "2026-12-17T08:59:37",
+ "total": 1708,
  "summary": {
-  "ok": 1601,
-  "blocked": 68,
-  "error": 2
+  "ok": 1616,
+  "blocked": 86,
+  "error": 6
  },
  "dead": {},
  "errors": {
+  "https://www.hesperai.com": {
+   "status": null,
+   "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)",
+   "final_url": "https://www.hesperai.com",
+   "state": "error",
+   "used_by": [
+    "hesper-ai:website",
+    "hesper-ai:source:Company website"
+   ]
+  },
+  "https://www.comeet.com/jobs/echosoftware/9A.006": {
+   "status": 504,
+   "final_url": "https://www.comeet.com/jobs/echosoftware/9A.006",
+   "state": "error",
+   "used_by": [
+    "echo:careers_url"
+   ]
+  },
   "https://www.superblocks.com/": {
    "status": null,
    "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1029)",
@@ -26,6 +44,24 @@
    "used_by": [
     "superblocks:careers_url"
    ]
+  },
+  "https://www.linkedin.com/company/method-security": {
+   "status": null,
+   "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)",
+   "final_url": "https://www.linkedin.com/company/method-security",
+   "state": "error",
+   "used_by": [
+    "method-security:source:LinkedIn"
+   ]
+  },
+  "https://pitchbook.com/profiles/company/489781-00": {
+   "status": null,
+   "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)",
+   "final_url": "https://pitchbook.com/profiles/company/489781-00",
+   "state": "error",
+   "used_by": [
+    "prism-data:source:HQ source"
+   ]
   }
  },
  "blocked": {
@@ -37,6 +73,16 @@
     "agentsmyth:source:Funding announcement",
     "agentsmyth:last_round.source",
     "news:agentsmyth-funding-2025-06-02"
+   ]
+  },
+  "https://www.businesswire.com/news/home/20261215169282/en/Ajax-Raises-%2413-Million-Led-by-Fika-Ventures-with-14-Customers-Among-Its-Investors": {
+   "status": 403,
+   "final_url": "https://www.businesswire.com/news/home/20261215169282/en/Ajax-Raises-%2413-Million-Led-by-Fika-Ventures-with-14-Customers-Among-Its-Investors",
+   "state": "blocked",
+   "used_by": [
+    "ajax:source:Funding / news source",
+    "ajax:last_round.source",
+    "news:ajax-funding-2026-12-15"
    ]
   },
   "https://www.forbes.com/sites/davidprosser/2025/01/27/applied-labs-raises-42-million-to-cut-through-the-ai-hype/": {
@@ -99,14 +145,40 @@
     "news:birches-health-funding-2025-09-16"
    ]
   },
-  "https://investor.upbound.com/news-releases/news-release-details/upbound-group-closes-acquisition-brigit-leading-financial-health": {
-   "status": 403,
-   "final_url": "https://investor.upbound.com/news-releases/news-release-details/upbound-group-closes-acquisition-brigit-leading-financial-health",
+  "https://job-boards.greenhouse.io/bluefishai": {
+   "status": 406,
+   "final_url": "https://job-boards.greenhouse.io/bluefishai",
    "state": "blocked",
    "used_by": [
-    "brigit:source:Funding / news source",
-    "brigit:last_round.source",
-    "news:brigit-acquisition-2025-01-31"
+    "bluefish:careers_url"
+   ]
+  },
+  "https://www.brightplace.ai/news/brightplace-raises-2m-pre-seed": {
+   "status": 403,
+   "final_url": "https://www.brightplace.ai/news/brightplace-raises-2m-pre-seed",
+   "state": "blocked",
+   "used_by": [
+    "brightplace:source:Funding / news source",
+    "brightplace:last_round.source",
+    "brightplace:hq.source",
+    "news:brightplace-funding-2026-12-16"
+   ]
+  },
+  "https://www.brightplace.ai": {
+   "status": 403,
+   "final_url": "https://www.brightplace.ai",
+   "state": "blocked",
+   "used_by": [
+    "brightplace:website",
+    "brightplace:source:Company website"
+   ]
+  },
+  "https://job-boards.greenhouse.io/cakeai": {
+   "status": 406,
+   "final_url": "https://job-boards.greenhouse.io/cakeai",
+   "state": "blocked",
+   "used_by": [
+    "cake-ai:careers_url"
    ]
   },
   "https://www.businesswire.com/news/home/20241029778071/en/Brightwave-Secures-15M-Series-A-to-Scale-AI-Powered-Financial-Research-Platform": {
@@ -117,6 +189,16 @@
     "brightwave:source:Funding announcement",
     "brightwave:last_round.source",
     "news:brightwave-funding-2024-10-29"
+   ]
+  },
+  "https://investor.upbound.com/news-releases/news-release-details/upbound-group-closes-acquisition-brigit-leading-financial-health": {
+   "status": 403,
+   "final_url": "https://investor.upbound.com/news-releases/news-release-details/upbound-group-closes-acquisition-brigit-leading-financial-health",
+   "state": "blocked",
+   "used_by": [
+    "brigit:source:Funding / news source",
+    "brigit:last_round.source",
+    "news:brigit-acquisition-2025-01-31"
    ]
   },
   "https://www.axios.com/pro/health-tech-deals/2025/02/26/camber-raises-30m-medical-claims-automation-billing-rcm": {
@@ -148,6 +230,14 @@
     "civic-government:last_round.source"
    ]
   },
+  "https://job-boards.greenhouse.io/coast": {
+   "status": 406,
+   "final_url": "https://job-boards.greenhouse.io/coast",
+   "state": "blocked",
+   "used_by": [
+    "coast:careers_url"
+   ]
+  },
   "https://www.businesswire.com/news/home/20260922033622/en/Confido-Raises-%2455M-Series-B-to-Take-AI-Powered-Automation-Across-the-Entire-Consumer-Brand-Back-Office": {
    "status": 403,
    "final_url": "https://www.businesswire.com/news/home/20260922033622/en/Confido-Raises-%2455M-Series-B-to-Take-AI-Powered-Automation-Across-the-Entire-Consumer-Brand-Back-Office",
@@ -156,6 +246,15 @@
     "confido:source:Funding announcement",
     "confido:last_round.source",
     "news:confido-funding-2026-09-22"
+   ]
+  },
+  "https://www.startcoral.com": {
+   "status": 429,
+   "final_url": "https://www.startcoral.com",
+   "state": "blocked",
+   "used_by": [
+    "coral:website",
+    "coral:source:Company website"
    ]
   },
   "https://www.startcoral.com/blog/coral-seed-funding-announcement": {
@@ -168,15 +267,6 @@
     "news:coral-funding-2026-03-06"
    ]
   },
-  "https://www.startcoral.com": {
-   "status": 429,
-   "final_url": "https://www.startcoral.com",
-   "state": "blocked",
-   "used_by": [
-    "coral:website",
-    "coral:source:Company website"
-   ]
-  },
   "https://www.businesswire.com/news/home/20261104730692/en/Cowboy-Raises-%245-Million-in-Seed-Funding-to-Help-Developers-Own-Control-and-Monetize-AI": {
    "status": 403,
    "final_url": "https://www.businesswire.com/news/home/20261104730692/en/Cowboy-Raises-%245-Million-in-Seed-Funding-to-Help-Developers-Own-Control-and-Monetize-AI",
@@ -186,6 +276,14 @@
     "cowboy:last_round.source",
     "cowboy:hq.source",
     "news:cowboy-funding-2026-11-04"
+   ]
+  },
+  "https://job-boards.greenhouse.io/daylightsecurity": {
+   "status": 406,
+   "final_url": "https://job-boards.greenhouse.io/daylightsecurity",
+   "state": "blocked",
+   "used_by": [
+    "daylight-security:careers_url"
    ]
   },
   "https://www.businesswire.com/news/home/20261112435343/en/Duet-Raises-%2415M-to-Scale-Nurse-Practitioner-Owned-Clinics-Filling-Critical-Primary-Care-Gap": {
@@ -206,6 +304,14 @@
    "used_by": [
     "endex:website",
     "endex:source:Company website"
+   ]
+  },
+  "https://job-boards.eu.greenhouse.io/eonio": {
+   "status": 406,
+   "final_url": "https://job-boards.eu.greenhouse.io/eonio",
+   "state": "blocked",
+   "used_by": [
+    "eon:careers_url"
    ]
   },
   "https://www.foratravel.com": {
@@ -255,6 +361,15 @@
     "news:govdash-funding-2026-01-15"
    ]
   },
+  "https://www.linkedin.com/company/hesperai": {
+   "status": 429,
+   "final_url": "https://www.linkedin.com/company/hesperai",
+   "state": "blocked",
+   "used_by": [
+    "hesper-ai:source:LinkedIn",
+    "hesper-ai:hq.source"
+   ]
+  },
   "https://www.sec.gov/Archives/edgar/data/1587317/0001587317-26-000008.txt": {
    "status": 403,
    "final_url": "https://www.sec.gov/Archives/edgar/data/1587317/0001587317-26-000008.txt",
@@ -291,6 +406,24 @@
    "used_by": [
     "keychain:website",
     "keychain:source:Company website"
+   ]
+  },
+  "https://www.businesswire.com/news/home/20261216569926/en/Launchpoint-Announces-%2445M-in-Series-A-Funding-Co-Led-by-Goodwater-and-GV": {
+   "status": 403,
+   "final_url": "https://www.businesswire.com/news/home/20261216569926/en/Launchpoint-Announces-%2445M-in-Series-A-Funding-Co-Led-by-Goodwater-and-GV",
+   "state": "blocked",
+   "used_by": [
+    "launchpoint:source:Funding / news source",
+    "launchpoint:last_round.source",
+    "news:launchpoint-funding-2026-12-16"
+   ]
+  },
+  "https://job-boards.greenhouse.io/lithic": {
+   "status": 406,
+   "final_url": "https://job-boards.greenhouse.io/lithic",
+   "state": "blocked",
+   "used_by": [
+    "lithic:careers_url"
    ]
   },
   "https://www.fintechfutures.com/fintech-start-ups/ex-swift-cio-launches-digital-asset-evidence-layer-logos": {
@@ -362,6 +495,14 @@
     "news:ninedot-energy-funding-2026-02-09"
    ]
   },
+  "https://job-boards.greenhouse.io/usenourish": {
+   "status": 406,
+   "final_url": "https://job-boards.greenhouse.io/usenourish",
+   "state": "blocked",
+   "used_by": [
+    "nourish:careers_url"
+   ]
+  },
   "https://www.businesswire.com/news/home/20261208931832/en/Obin-Raises-%2435-Million-to-Scale-Agentic-Transformation-Across-Financial-Services": {
    "status": 403,
    "final_url": "https://www.businesswire.com/news/home/20261208931832/en/Obin-Raises-%2435-Million-to-Scale-Agentic-Transformation-Across-Financial-Services",
@@ -378,6 +519,14 @@
     "opentrons:source:Funding / news source",
     "opentrons:last_round.source",
     "news:opentrons-funding-2026-10-29"
+   ]
+  },
+  "https://job-boards.greenhouse.io/overwatch": {
+   "status": 406,
+   "final_url": "https://job-boards.greenhouse.io/overwatch",
+   "state": "blocked",
+   "used_by": [
+    "overwatch-data:careers_url"
    ]
   },
   "https://www.businesswire.com/news/home/20260527047143/en/Pace-Raises-%2446-Million-Series-B-to-Build-the-Next-Century-of-Insurance": {
@@ -428,6 +577,14 @@
     "news:phia-funding-2026-01-27"
    ]
   },
+  "https://job-boards.greenhouse.io/pinwheelapi": {
+   "status": 406,
+   "final_url": "https://job-boards.greenhouse.io/pinwheelapi",
+   "state": "blocked",
+   "used_by": [
+    "pinwheel:careers_url"
+   ]
+  },
   "https://www.businesswire.com/news/home/20250709269358/en/Polimorphic-Announces-%2418.6-Million-Series-A-Led-by-General-Catalyst-to-Drive-Government-Efficiency-with-AI": {
    "status": 403,
    "final_url": "https://www.businesswire.com/news/home/20250709269358/en/Polimorphic-Announces-%2418.6-Million-Series-A-Led-by-General-Catalyst-to-Drive-Government-Efficiency-with-AI",
@@ -445,14 +602,6 @@
    "used_by": [
     "posh:website",
     "posh:source:Company website"
-   ]
-  },
-  "https://pitchbook.com/profiles/company/489781-00": {
-   "status": 403,
-   "final_url": "https://pitchbook.com/profiles/company/489781-00",
-   "state": "blocked",
-   "used_by": [
-    "prism-data:source:HQ source"
    ]
   },
   "https://medium.com/@JoinPropel/propel-raises-50m-series-b-to-help-americans-with-low-income-make-it-through-the-month-every-3b7ea2ad3d54": {
@@ -542,6 +691,16 @@
     "news:standard-carbon-funding-2026-04-14"
    ]
   },
+  "https://www.businesswire.com/news/home/20261216225458/en/Starlight-Raises-%245.3-Million-to-Expand-Financial-Assistance-Access-Through-Banks-and-Credit-Unions": {
+   "status": 403,
+   "final_url": "https://www.businesswire.com/news/home/20261216225458/en/Starlight-Raises-%245.3-Million-to-Expand-Financial-Assistance-Access-Through-Banks-and-Credit-Unions",
+   "state": "blocked",
+   "used_by": [
+    "starlight:source:Funding / news source",
+    "starlight:last_round.source",
+    "news:starlight-funding-2026-12-16"
+   ]
+  },
   "https://www.stash.com": {
    "status": 403,
    "final_url": "https://www.stash.com",
@@ -586,6 +745,31 @@
     "tapstitch:source:HQ source"
    ]
   },
+  "https://job-boards.greenhouse.io/tollbit": {
+   "status": 406,
+   "final_url": "https://job-boards.greenhouse.io/tollbit",
+   "state": "blocked",
+   "used_by": [
+    "tollbit:careers_url"
+   ]
+  },
+  "https://job-boards.greenhouse.io/turnkeycareers": {
+   "status": 406,
+   "final_url": "https://job-boards.greenhouse.io/turnkeycareers",
+   "state": "blocked",
+   "used_by": [
+    "turnkey:careers_url"
+   ]
+  },
+  "https://www.linkedin.com/company/vantage-sh": {
+   "status": 429,
+   "final_url": "https://www.linkedin.com/company/vantage-sh",
+   "state": "blocked",
+   "used_by": [
+    "vantage:source:LinkedIn",
+    "vantage:hq.source"
+   ]
+  },
   "https://jobs.gusto.com/boards/veris-technologies-inc-dadc87fc-640c-4bff-837d-fa65c392e997": {
    "status": 403,
    "final_url": "https://jobs.gusto.com/boards/veris-technologies-inc-dadc87fc-640c-4bff-837d-fa65c392e997",
@@ -602,6 +786,16 @@
     "verra:source:Funding / news source",
     "verra:last_round.source",
     "news:verra-funding-2026-11-24"
+   ]
+  },
+  "https://www.reuters.com/technology/via-transportation-raises-493-million-us-ipo-valued-365-billion-2025-09-12/": {
+   "status": 401,
+   "final_url": "https://www.reuters.com/technology/via-transportation-raises-493-million-us-ipo-valued-365-billion-2025-09-12/",
+   "state": "blocked",
+   "used_by": [
+    "via:source:Funding / news source",
+    "via:last_round.source",
+    "news:via-other-2025-09-12"
    ]
   },
   "https://techfundingnews.com/vycarb-raises-5m-scale-sensor-driven-carbon-storage/": {
@@ -624,16 +818,6 @@
     "news:whop-funding-2026-10-21"
    ]
   },
-  "https://www.reuters.com/technology/via-transportation-raises-493-million-us-ipo-valued-365-billion-2025-09-12/": {
-   "status": 401,
-   "final_url": "https://www.reuters.com/technology/via-transportation-raises-493-million-us-ipo-valued-365-billion-2025-09-12/",
-   "state": "blocked",
-   "used_by": [
-    "via:source:Funding / news source",
-    "via:last_round.source",
-    "news:via-other-2025-09-12"
-   ]
-  },
   "https://www.businesswire.com/news/home/20261124091381/en/Zipher-Raises-%2453M-to-Rebuild-Data-Infrastructure-for-Agents-by-Agents": {
    "status": 403,
    "final_url": "https://www.businesswire.com/news/home/20261124091381/en/Zipher-Raises-%2453M-to-Rebuild-Data-Infrastructure-for-Agents-by-Agents",
@@ -644,20 +828,20 @@
     "news:zipher-funding-2026-11-24"
    ]
   },
+  "https://www.axios.com/pro/fintech-deals/2026/12/16/fun-acquires-otim-payments-infrastructure": {
+   "status": 403,
+   "final_url": "https://www.axios.com/pro/fintech-deals/2026/12/16/fun-acquires-otim-payments-infrastructure",
+   "state": "blocked",
+   "used_by": [
+    "news:fun-acquisition-2026-12-16"
+   ]
+  },
   "https://www.sec.gov/Archives/edgar/data/2073379/000123191926001591/0001231919-26-001591.txt": {
    "status": 403,
    "final_url": "https://www.sec.gov/Archives/edgar/data/2073379/000123191926001591/0001231919-26-001591.txt",
    "state": "blocked",
    "used_by": [
     "news:finchlegal-funding-2026-11-18"
-   ]
-  },
-  "https://www.businesswire.com/news/home/20261111924315/en/Imprint-Raises-%24130-Million-to-Help-Brands-Build-Customer-Loyalty-as-AI-Reshapes-Commerce": {
-   "status": 403,
-   "final_url": "https://www.businesswire.com/news/home/20261111924315/en/Imprint-Raises-%24130-Million-to-Help-Brands-Build-Customer-Loyalty-as-AI-Reshapes-Commerce",
-   "state": "blocked",
-   "used_by": [
-    "news:imprint-access-launch-2026-11-11"
    ]
   },
   "https://www.inc.com/sam-blum/exclusive-the-founder-of-acorns-wants-to-unfck-americans-taxes/91436566": {
@@ -674,6 +858,14 @@
    "state": "blocked",
    "used_by": [
     "news:prism-data-launch-2026-10-19"
+   ]
+  },
+  "https://www.businesswire.com/news/home/20261111924315/en/Imprint-Raises-%24130-Million-to-Help-Brands-Build-Customer-Loyalty-as-AI-Reshapes-Commerce": {
+   "status": 403,
+   "final_url": "https://www.businesswire.com/news/home/20261111924315/en/Imprint-Raises-%24130-Million-to-Help-Brands-Build-Customer-Loyalty-as-AI-Reshapes-Commerce",
+   "state": "blocked",
+   "used_by": [
+    "news:imprint-access-launch-2026-11-11"
    ]
   }
  }

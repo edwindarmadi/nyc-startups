@@ -75,6 +75,12 @@
   "candidates": [],
   "errors": []
  },
+ "ajax": {
+  "status": "api",
+  "ats": "ashby",
+  "slug": "Ajax",
+  "jobs": 6
+ },
  "aleph": {
   "status": "api",
   "ats": "ashby",
@@ -101,7 +107,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "ambrook",
-  "jobs": 5
+  "jobs": 6
  },
  "anterior": {
   "status": "api",
@@ -153,7 +159,7 @@
   "status": "api",
   "ats": "greenhouse",
   "slug": "array",
-  "jobs": 18
+  "jobs": 17
  },
  "arva-ai": {
   "status": "no_feed",
@@ -304,6 +310,11 @@
   "candidates": [],
   "errors": []
  },
+ "brightplace": {
+  "status": "no_feed",
+  "candidates": [],
+  "errors": []
+ },
  "brightwave": {
   "status": "no_feed",
   "candidates": [],
@@ -337,7 +348,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "campus",
-  "jobs": 25
+  "jobs": 24
  },
  "capitolis": {
   "status": "api",
@@ -359,7 +370,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "centari",
-  "jobs": 5
+  "jobs": 6
  },
  "charm": {
   "status": "no_feed",
@@ -404,7 +415,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "claylabs",
-  "jobs": 55
+  "jobs": 56
  },
  "clay": {
   "status": "no_feed",
@@ -432,7 +443,7 @@
   "status": "api",
   "ats": "greenhouse",
   "slug": "coast",
-  "jobs": 23
+  "jobs": 21
  },
  "codex": {
   "status": "api",
@@ -444,7 +455,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "concurrence",
-  "jobs": 15
+  "jobs": 14
  },
  "conduit-health": {
   "status": "api",
@@ -459,6 +470,11 @@
   "jobs": 31
  },
  "confido-health": {
+  "status": "no_feed",
+  "candidates": [],
+  "errors": []
+ },
+ "converge": {
   "status": "no_feed",
   "candidates": [],
   "errors": []
@@ -529,6 +545,11 @@
   "candidates": [],
   "errors": []
  },
+ "cyera": {
+  "status": "no_feed",
+  "candidates": [],
+  "errors": []
+ },
  "dalet-labs": {
   "status": "no_feed",
   "candidates": [],
@@ -538,7 +559,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "dash0",
-  "jobs": 8
+  "jobs": 7
  },
  "datalane": {
   "status": "api",
@@ -562,7 +583,7 @@
   "status": "api",
   "ats": "greenhouse",
   "slug": "daylightsecurity",
-  "jobs": 36
+  "jobs": 35
  },
  "didero-ai": {
   "status": "api",
@@ -596,7 +617,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "dualentry",
-  "jobs": 65
+  "jobs": 64
  },
  "duet": {
   "status": "api",
@@ -659,6 +680,11 @@
   "ats": "greenhouse",
   "slug": "eonio",
   "jobs": 28
+ },
+ "episteme-prognostics": {
+  "status": "no_feed",
+  "candidates": [],
+  "errors": []
  },
  "equals": {
   "status": "no_feed",
@@ -901,7 +927,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "hebbia-ai",
-  "jobs": 24
+  "jobs": 25
  },
  "henry-ai": {
   "status": "no_feed",
@@ -912,7 +938,12 @@
   "status": "api",
   "ats": "ashby",
   "slug": "hellohera",
-  "jobs": 11
+  "jobs": 12
+ },
+ "hesper-ai": {
+  "status": "no_feed",
+  "candidates": [],
+  "errors": []
  },
  "hevo": {
   "status": "no_feed",
@@ -925,10 +956,9 @@
   "errors": []
  },
  "hone-health": {
-  "status": "api",
-  "ats": "greenhouse",
-  "slug": "honehealth",
-  "jobs": 10
+  "status": "no_feed",
+  "candidates": [],
+  "errors": []
  },
  "honeyhive": {
   "status": "no_feed",
@@ -962,7 +992,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "imprint",
-  "jobs": 22
+  "jobs": 21
  },
  "infinite-machine": {
   "status": "api",
@@ -1012,7 +1042,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "kalshi",
-  "jobs": 44
+  "jobs": 43
  },
  "kashable": {
   "status": "no_feed",
@@ -1031,6 +1061,11 @@
   "jobs": 4
  },
  "landis": {
+  "status": "no_feed",
+  "candidates": [],
+  "errors": []
+ },
+ "launchpoint": {
   "status": "no_feed",
   "candidates": [],
   "errors": []
@@ -1093,7 +1128,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "manifest-os",
-  "jobs": 13
+  "jobs": 14
  },
  "mantis-biotech": {
   "status": "no_feed",
@@ -1130,13 +1165,13 @@
   "status": "api",
   "ats": "ashby",
   "slug": "maybern",
-  "jobs": 11
+  "jobs": 7
  },
  "mecka": {
   "status": "api",
   "ats": "ashby",
   "slug": "mecka.ai",
-  "jobs": 41
+  "jobs": 42
  },
  "melius": {
   "status": "api",
@@ -1177,7 +1212,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "modal",
-  "jobs": 64
+  "jobs": 65
  },
  "model-ml": {
   "status": "no_feed",
@@ -1254,7 +1289,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "netboxlabs",
-  "jobs": 17
+  "jobs": 18
  },
  "nevis": {
   "status": "api",
@@ -1303,13 +1338,13 @@
   "status": "api",
   "ats": "ashby",
   "slug": "NormalComputing",
-  "jobs": 32
+  "jobs": 31
  },
  "north-cloud": {
   "status": "api",
   "ats": "rippling",
   "slug": "north-cloud",
-  "jobs": 8
+  "jobs": 10
  },
  "notch-cx": {
   "status": "no_feed",
@@ -1320,7 +1355,7 @@
   "status": "api",
   "ats": "greenhouse",
   "slug": "usenourish",
-  "jobs": 82
+  "jobs": 85
  },
  "numica": {
   "status": "no_feed",
@@ -1331,7 +1366,7 @@
   "status": "api",
   "ats": "gem",
   "slug": "obin-ai",
-  "jobs": 24
+  "jobs": 23
  },
  "oboe": {
   "status": "no_feed",
@@ -1395,7 +1430,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "osmo",
-  "jobs": 49
+  "jobs": 48
  },
  "othello": {
   "status": "no_feed",
@@ -1531,6 +1566,12 @@
    "ashby/polimorphic: HTTP Error 404: Not Found"
   ]
  },
+ "polyphron": {
+  "status": "api",
+  "ats": "greenhouse",
+  "slug": "polyphron",
+  "jobs": 9
+ },
  "popcorn": {
   "status": "no_feed",
   "candidates": [],
@@ -1561,7 +1602,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "Profound",
-  "jobs": 110
+  "jobs": 115
  },
  "propel": {
   "status": "api",
@@ -1573,7 +1614,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "prosper-ai",
-  "jobs": 16
+  "jobs": 15
  },
  "pythag-tech": {
   "status": "no_feed",
@@ -1595,7 +1636,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "qualitate",
-  "jobs": 25
+  "jobs": 24
  },
  "radical-ai": {
   "status": "no_feed",
@@ -1606,7 +1647,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "rain",
-  "jobs": 45
+  "jobs": 46
  },
  "rally": {
   "status": "api",
@@ -1624,7 +1665,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "reflectionai",
-  "jobs": 40
+  "jobs": 41
  },
  "reflexivity": {
   "status": "no_feed",
@@ -1645,7 +1686,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "rho",
-  "jobs": 49
+  "jobs": 50
  },
  "ridero": {
   "status": "no_feed",
@@ -1677,7 +1718,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "runlayer",
-  "jobs": 21
+  "jobs": 22
  },
  "runwayml": {
   "status": "api",
@@ -1719,7 +1760,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "savvy",
-  "jobs": 38
+  "jobs": 39
  },
  "scaledown": {
   "status": "no_feed",
@@ -1812,7 +1853,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "SlingshotAI",
-  "jobs": 4
+  "jobs": 3
  },
  "snag": {
   "status": "no_feed",
@@ -1889,7 +1930,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "strella",
-  "jobs": 11
+  "jobs": 9
  },
  "structify-ai": {
   "status": "no_feed",
@@ -1900,7 +1941,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "stuut-ai",
-  "jobs": 24
+  "jobs": 23
  },
  "summer": {
   "status": "api",
@@ -1945,7 +1986,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "taktile",
-  "jobs": 45
+  "jobs": 46
  },
  "tapstitch": {
   "status": "no_feed",
@@ -1979,7 +2020,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "tennr",
-  "jobs": 27
+  "jobs": 28
  },
  "tensorzero": {
   "status": "feed_error",
@@ -2041,7 +2082,7 @@
   "status": "api",
   "ats": "greenhouse",
   "slug": "torq",
-  "jobs": 41
+  "jobs": 43
  },
  "toutix": {
   "status": "no_feed",
@@ -2052,7 +2093,7 @@
   "status": "api",
   "ats": "ashby",
   "slug": "traversal",
-  "jobs": 24
+  "jobs": 26
  },
  "tribe-ai": {
   "status": "api",
@@ -2147,7 +2188,7 @@
   "status": "api",
   "ats": "greenhouse",
   "slug": "via",
-  "jobs": 180
+  "jobs": 186
  },
  "viam": {
   "status": "api",
